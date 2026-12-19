@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:15:33+00:00",
+ "updated_at": "2026-12-19T13:19:56+00:00",
  "count": 123,
  "companies": {
   "100ms": {
@@ -68,6 +68,11 @@
    "ok": true,
    "fetched": 219,
    "matched": 0
+  },
+  "Agilent": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs"
   },
   "Agility Robotics": {
    "ats": "greenhouse",
@@ -350,6 +355,11 @@
    "ok": true,
    "fetched": 11,
    "matched": 0
+  },
+  "BorgWarner": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://borgwarner.wd5.myworkdayjobs.com/wday/cxs/borgwarner/BorgWarner_Careers/jobs"
   },
   "Bosch": {
    "ats": "smartrecruiters",
@@ -1064,6 +1074,11 @@
    "fetched": 65,
    "matched": 0
   },
+  "Goodyear": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://goodyear.wd1.myworkdayjobs.com/wday/cxs/goodyear/GoodyearCareers/jobs"
+  },
   "Gopuff": {
    "ats": "lever",
    "ok": true,
@@ -1274,8 +1289,9 @@
   },
   "Kantar": {
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP 429 for https://kantar.wd3.myworkdayjobs.com/wday/cxs/kantar/KANTAR/jobs"
+   "ok": true,
+   "fetched": 1,
+   "matched": 0
   },
   "Karat": {
    "ats": "greenhouse",
@@ -1324,6 +1340,11 @@
    "ok": true,
    "fetched": 43,
    "matched": 0
+  },
+  "LPL Financial": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://lplfinancial.wd1.myworkdayjobs.com/wday/cxs/lplfinancial/External/jobs"
   },
   "Labcorp": {
    "ats": "workday",
@@ -1389,6 +1410,11 @@
    "ok": true,
    "fetched": 1,
    "matched": 0
+  },
+  "Levi Strauss": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://levistraussandco.wd5.myworkdayjobs.com/wday/cxs/levistraussandco/External/jobs"
   },
   "Liftoff": {
    "ats": "greenhouse",
@@ -1469,6 +1495,11 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs"
+  },
+  "MUFG": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs"
   },
   "Maersk": {
    "ats": "workday",
@@ -1997,6 +2028,11 @@
    "ok": false,
    "error": "HTTP 429 for https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/relx/jobs"
   },
+  "RTX": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs"
+  },
   "Railway": {
    "ats": "ashby",
    "ok": true,
@@ -2357,6 +2393,11 @@
    "fetched": 741,
    "matched": 2
   },
+  "Stryker": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://stryker.wd1.myworkdayjobs.com/wday/cxs/stryker/StrykerCareers/jobs"
+  },
   "SumUp": {
    "ats": "greenhouse",
    "ok": true,
@@ -2443,6 +2484,11 @@
    "ok": true,
    "fetched": 103,
    "matched": 0
+  },
+  "Thermo Fisher": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://thermofisher.wd5.myworkdayjobs.com/wday/cxs/thermofisher/ThermoFisherCareers/jobs"
   },
   "Thomson Reuters": {
    "ats": "workday",
@@ -2603,6 +2649,11 @@
    "ok": true,
    "fetched": 4,
    "matched": 0
+  },
+  "Valeo": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs"
   },
   "Vanguard": {
    "ats": "workday",
