@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:15:08+00:00",
+ "updated_at": "2026-12-19T12:20:05+00:00",
  "count": 47,
  "companies": {
   "Atlan": {
@@ -46,9 +46,8 @@
   },
   "NVIDIA": {
    "ats": "workday",
-   "ok": true,
-   "fetched": 385,
-   "matched": 6
+   "ok": false,
+   "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
   },
   "Paytm": {
    "ats": "lever",
