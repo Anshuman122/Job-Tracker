@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T12:20:05+00:00",
- "count": 47,
+ "updated_at": "2026-12-19T12:35:39+00:00",
+ "count": 49,
  "companies": {
   "Atlan": {
    "ats": "ashby",
@@ -81,7 +81,7 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 93,
+   "fetched": 95,
    "matched": 15
   },
   "portal:linkedin": {
@@ -92,11 +92,37 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 80,
+   "fetched": 79,
    "matched": 9
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-cdfb083df109900e",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III - Fullstack Business Banking",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154576365",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:35:39+00:00",
+   "group": "portal:indeed"
+  },
+  {
+   "uid": "indeed:in-168a42bb36f527d4",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "KA, India",
+   "url": "https://careers.cisco.com/global/en/job/2032557",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:35:39+00:00",
+   "group": "portal:indeed"
+  },
   {
    "uid": "indeed:in-d9f3603d90113ccb",
    "company": "Stockizen Research",
@@ -142,19 +168,6 @@
    "title": "Backend Engineer",
    "location": "OR, India",
    "url": "https://in.indeed.com/viewjob?jk=7cc0e0e3cb571180",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-14a8d99a4ece0da3",
-   "company": "Dr Aravinds IVF Fertility centre",
-   "title": "Software Developer",
-   "location": "TN, India",
-   "url": "https://in.indeed.com/viewjob?jk=14a8d99a4ece0da3",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -280,6 +293,19 @@
    "group": "portal:naukri"
   },
   {
+   "uid": "indeed:in-14a8d99a4ece0da3",
+   "company": "Dr Aravinds IVF Fertility centre",
+   "title": "Software Developer",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=14a8d99a4ece0da3",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed"
+  },
+  {
    "uid": "glassdoor:gd-1010358150691",
    "company": "Product and Technology",
    "title": "Junior Software Engineer - Fullstack",
@@ -358,19 +384,6 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-1d9357935e7f481a",
-   "company": "SigFig",
-   "title": "Software Engineer (Fullstack)",
-   "location": "Remote, India",
-   "url": "https://jobs.lever.co/tandems/c12742d8-053d-4735-b7bd-7d6a5c7dfb80?lever-source=Indeed",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
    "uid": "indeed:in-8bcf5d8397add28e",
    "company": "Tantransh Solutions",
    "title": "Frontend software Engineer-React/Next.js (immediate Joiner)",
@@ -423,11 +436,11 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-c08cbae6986a5bc4",
-   "company": "Vestas",
-   "title": "Backend Engineer (.NET/C#)",
-   "location": "JK, India",
-   "url": "https://careers.vestas.com/job/Le%C3%A7a-do-Balio-Backend-Engineer-%28_NETC%29-Gran-4465-671/1459966833",
+   "uid": "indeed:in-f4c419f6f987df69",
+   "company": "Harman",
+   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
+   "location": "KA, India",
+   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
@@ -449,6 +462,19 @@
    "group": "portal:indeed"
   },
   {
+   "uid": "indeed:in-c08cbae6986a5bc4",
+   "company": "Vestas",
+   "title": "Backend Engineer (.NET/C#)",
+   "location": "JK, India",
+   "url": "https://careers.vestas.com/job/Le%C3%A7a-do-Balio-Backend-Engineer-%28_NETC%29-Gran-4465-671/1459966833",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed"
+  },
+  {
    "uid": "indeed:in-bebee75223191327",
    "company": "Radware",
    "title": "Software Engineer",
@@ -462,14 +488,14 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-f4c419f6f987df69",
-   "company": "Harman",
-   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
-   "location": "KA, India",
-   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
+   "uid": "indeed:in-1d9357935e7f481a",
+   "company": "SigFig",
+   "title": "Software Engineer (Fullstack)",
+   "location": "Remote, India",
+   "url": "https://jobs.lever.co/tandems/c12742d8-053d-4735-b7bd-7d6a5c7dfb80?lever-source=Indeed",
    "source": "indeed",
    "posted_at": "2026-12-18",
-   "remote": false,
+   "remote": true,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed"
