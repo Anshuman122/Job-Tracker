@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:19:56+00:00",
+ "updated_at": "2026-12-19T17:19:29+00:00",
  "count": 123,
  "companies": {
   "100ms": {
@@ -83,7 +83,7 @@
   "Agoda": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 301,
+   "fetched": 299,
    "matched": 0
   },
   "Airbnb": {
@@ -873,7 +873,7 @@
   "Experian": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 246,
+   "fetched": 245,
    "matched": 0
   },
   "F5": {
@@ -1094,7 +1094,7 @@
   "Grafana Labs": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 111,
+   "fetched": 110,
    "matched": 0
   },
   "Graphcore": {
@@ -1222,7 +1222,7 @@
   "Illumio": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 94,
+   "fetched": 95,
    "matched": 0
   },
   "InMobi": {
@@ -1289,9 +1289,8 @@
   },
   "Kantar": {
    "ats": "workday",
-   "ok": true,
-   "fetched": 1,
-   "matched": 0
+   "ok": false,
+   "error": "HTTP 429 for https://kantar.wd3.myworkdayjobs.com/wday/cxs/kantar/KANTAR/jobs"
   },
   "Karat": {
    "ats": "greenhouse",
@@ -1707,7 +1706,7 @@
   "Nextiva": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "matched": 0
   },
   "Nike": {
@@ -1788,7 +1787,7 @@
   "OpenAI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 908,
+   "fetched": 907,
    "matched": 0
   },
   "Optimism": {
@@ -1997,7 +1996,7 @@
   "Pure Storage": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 469,
+   "fetched": 468,
    "matched": 0
   },
   "PwC": {
@@ -2100,7 +2099,7 @@
   "Roblox": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 258,
+   "fetched": 256,
    "matched": 0
   },
   "Roboflow": {
@@ -2128,7 +2127,7 @@
   "Rubrik": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 241,
+   "fetched": 240,
    "matched": 3
   },
   "Runway": {
@@ -2179,7 +2178,7 @@
   "Samsara": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 312,
+   "fetched": 314,
    "matched": 0
   },
   "Sanity": {
@@ -2459,7 +2458,7 @@
   "Tamara": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "matched": 0
   },
   "Target": {
@@ -2710,7 +2709,7 @@
   "Waymo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 314,
+   "fetched": 313,
    "matched": 0
   },
   "Weaviate": {
