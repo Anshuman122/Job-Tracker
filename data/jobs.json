@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T20:21:38+00:00",
- "count": 133,
+ "updated_at": "2026-12-19T22:59:39+00:00",
+ "count": 136,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -2944,8 +2944,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 91,
-   "matched": 20
+   "fetched": 89,
+   "matched": 17
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -2956,8 +2956,8 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 62,
-   "matched": 9
+   "fetched": 66,
+   "matched": 8
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3010,31 +3010,45 @@
  },
  "jobs": [
   {
-   "uid": "indeed:in-cf1a56aa6da206d8",
-   "company": "Nexora Technologies",
-   "title": "Software Developer",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=cf1a56aa6da206d8",
+   "uid": "indeed:in-dd686843dbd8dec5",
+   "company": "JPMorganChase",
+   "title": "Software Engineer II - AWS",
+   "location": "MH, India",
+   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333915&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210817290%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520AWS%26utm_term%3D210817290%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210817290&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-19T18:20:55+00:00",
+   "first_seen": "2026-12-19T22:59:39+00:00",
    "group": "portal:indeed",
    "post_url": null
   },
   {
-   "uid": "indeed:in-f80e030d7dafeb8d",
-   "company": "Lobotus Technology Pvt Ltd",
-   "title": "Junior Software Developer",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=f80e030d7dafeb8d",
-   "source": "indeed",
+   "uid": "naukri:nk-201226000085",
+   "company": "Seacross Recruitment Services",
+   "title": "Software Developer",
+   "location": "Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-software-developer-seacross-recruitment-services-hyderabad-pune-chennai-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-201226000085",
+   "source": "naukri",
    "posted_at": "2026-12-19",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-19T18:20:55+00:00",
-   "group": "portal:indeed",
+   "first_seen": "2026-12-19T22:59:39+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-061026025128",
+   "company": "M2P Fintech",
+   "title": "SDE 1 - DevOps Engineer",
+   "location": "Chennai, India",
+   "url": "https://www.naukri.com/job-listings-sde-1-devops-engineer-m2p-fintech-chennai-1-to-3-years-061026025128",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T22:59:39+00:00",
+   "group": "portal:naukri",
    "post_url": null
   },
   {
@@ -3091,6 +3105,34 @@
    "department": null,
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-cf1a56aa6da206d8",
+   "company": "Nexora Technologies",
+   "title": "Software Developer",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=cf1a56aa6da206d8",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T18:20:55+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-f80e030d7dafeb8d",
+   "company": "Lobotus Technology Pvt Ltd",
+   "title": "Junior Software Developer",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=f80e030d7dafeb8d",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T18:20:55+00:00",
+   "group": "portal:indeed",
    "post_url": null
   },
   {
@@ -3570,20 +3612,6 @@
    "post_url": "https://news.ycombinator.com/item?id=50721228"
   },
   {
-   "uid": "indeed:in-7ec1d501f9e355ac",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III Java Springboot AWS",
-   "location": "KA, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24238673&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210800940%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520Java%2520Springboot%2520AWS%26utm_term%3D210800940%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210800940&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
    "uid": "indeed:in-a67955dbb3236815",
    "company": "JPMorganChase",
    "title": "Software Engineer III - JavaFullStack, React, AWS",
@@ -3598,11 +3626,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-cb2851441c541469",
+   "uid": "indeed:in-7ec1d501f9e355ac",
    "company": "JPMorganChase",
-   "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
-   "location": "TS, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333760&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210815081%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Java%2520Backend%2C%2520Kafka%2C%2520Cassandra%2C%2520Cloud%26utm_term%3D210815081%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210815081&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+   "title": "Software Engineer III Java Springboot AWS",
+   "location": "KA, India",
+   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24238673&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210800940%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520Java%2520Springboot%2520AWS%26utm_term%3D210800940%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210800940&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -3626,11 +3654,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-97625612cf4dfd9e",
+   "uid": "indeed:in-cb2851441c541469",
    "company": "JPMorganChase",
-   "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
-   "location": "KA, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333727&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210813496%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520Java%2520Automation%2520Engineer%2520(AI%2FML)%26utm_term%3D210813496%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210813496&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+   "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
+   "location": "TS, India",
+   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333760&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210815081%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Java%2520Backend%2C%2520Kafka%2C%2520Cassandra%2C%2520Cloud%26utm_term%3D210815081%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210815081&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -3645,6 +3673,20 @@
    "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka",
    "location": "TS, India",
    "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333798&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210815927%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Java%2C%2520Spring%2520Framework%2C%2520AWS%2C%2520Python%2C%2520Kafka%26utm_term%3D210815927%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210815927&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-97625612cf4dfd9e",
+   "company": "JPMorganChase",
+   "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
+   "location": "KA, India",
+   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333727&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210813496%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520Java%2520Automation%2520Engineer%2520(AI%2FML)%26utm_term%3D210813496%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210813496&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -4204,7 +4246,7 @@
    "company": "JPMorganChase",
    "title": "Software Engineer III - Fullstack Business Banking",
    "location": "TS, India",
-   "url": "https://JPMorganChase.contacthr.com/154576365",
+   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24047509&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210802831%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Fullstack%2520Business%2520Banking%26utm_term%3D210802831%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210802831&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -4228,11 +4270,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-7cc0e0e3cb571180",
-   "company": "Manikstu Agro Pvt Ltd",
-   "title": "Backend Engineer",
-   "location": "OR, India",
-   "url": "https://in.indeed.com/viewjob?jk=7cc0e0e3cb571180",
+   "uid": "indeed:in-a38278d26d657507",
+   "company": "Ksemya Infrastucture Pvt Ltd",
+   "title": "Software Engineer",
+   "location": "MP, India",
+   "url": "https://in.indeed.com/viewjob?jk=a38278d26d657507",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -4242,11 +4284,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-a38278d26d657507",
-   "company": "Ksemya Infrastucture Pvt Ltd",
-   "title": "Software Engineer",
-   "location": "MP, India",
-   "url": "https://in.indeed.com/viewjob?jk=a38278d26d657507",
+   "uid": "indeed:in-7cc0e0e3cb571180",
+   "company": "Manikstu Agro Pvt Ltd",
+   "title": "Backend Engineer",
+   "location": "OR, India",
+   "url": "https://in.indeed.com/viewjob?jk=7cc0e0e3cb571180",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
