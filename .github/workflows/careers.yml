@@ -15,9 +15,10 @@ on:
 permissions:
   contents: write
 
-# Every workflow that commits data/ shares this group, so two runs never push at once.
+# One group per workflow: a shared group would let one crawl's queued run cancel
+# another's. Simultaneous pushes are handled by commit-data.sh (redo on latest main).
 concurrency:
-  group: data-commit
+  group: crawl-careers
   cancel-in-progress: false
 
 jobs:
