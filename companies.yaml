@@ -1,0 +1,46 @@
+# Target companies. Har company ka naam aur careers page ka URL do.
+#
+# Agar URL se hiring system pata chal jaaye (jaise jobs.lever.co/cred),
+# to kuch aur likhne ki zaroorat nahi. Warna `ats` aur `slug` khud likho:
+#
+#   ats: greenhouse | lever | ashby | smartrecruiters | workday
+#   slug: company ka id us system pe
+#
+# Naya URL check karne ke liye:  python -m crawler detect <careers-url>
+
+companies:
+  # --- Greenhouse ---
+  - name: Groww
+    careers_url: https://boards.greenhouse.io/groww
+  - name: Databricks
+    careers_url: https://boards.greenhouse.io/databricks
+  - name: Stripe
+    careers_url: https://stripe.com/jobs
+    ats: greenhouse
+    slug: stripe
+  - name: Coinbase
+    careers_url: https://boards.greenhouse.io/coinbase
+
+  # --- Lever ---
+  - name: CRED
+    careers_url: https://jobs.lever.co/cred
+  - name: Meesho
+    careers_url: https://jobs.lever.co/meesho
+  - name: Paytm
+    careers_url: https://jobs.lever.co/paytm
+  - name: Zeta
+    careers_url: https://jobs.lever.co/zeta
+
+  # --- Ashby ---
+  - name: Sarvam AI
+    careers_url: https://jobs.ashbyhq.com/sarvam
+  - name: Atlan
+    careers_url: https://jobs.ashbyhq.com/atlan
+
+  # --- SmartRecruiters ---
+  - name: Bosch
+    careers_url: https://jobs.smartrecruiters.com/BoschGroup
+
+  # --- Workday ---
+  - name: NVIDIA
+    careers_url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite

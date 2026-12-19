@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Tracker</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Job Tracker</h1>
+        <p id="meta" class="muted">Loading…</p>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="View">
+        <button class="tab active" data-view="all" role="tab">Sab <span id="n-all"></span></button>
+        <button class="tab" data-view="saved" role="tab">Saved <span id="n-saved"></span></button>
+        <button class="tab" data-view="applied" role="tab">Applied <span id="n-applied"></span></button>
+        <button class="tab" data-view="hidden" role="tab">Hidden <span id="n-hidden"></span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="filters" aria-label="Filters">
+      <input id="q" type="search" placeholder="Search title, company, location…" autocomplete="off">
+      <select id="company" aria-label="Company"><option value="">Sab companies</option></select>
+      <select id="source" aria-label="Source"><option value="">Sab sources</option></select>
+      <label class="check"><input id="only-new" type="checkbox"> Sirf naye (24 ghante)</label>
+    </section>
+
+    <p id="summary" class="muted"></p>
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden>Koi job nahi mila. Filters badal ke dekho.</p>
+  </main>
+
+  <footer class="wrap muted foot">
+    Data: official career pages. Saved/Applied status sirf is browser me save hota hai.
+    <span id="health"></span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

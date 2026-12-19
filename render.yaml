@@ -1,0 +1,19 @@
+# Render Blueprint: a free static site that serves the dashboard in site/.
+# The dashboard reads data/jobs.json from GitHub directly, so Render only
+# redeploys when files in site/ change (not on every crawl).
+services:
+  - type: web
+    name: job-tracker
+    runtime: static
+    buildCommand: echo "static site, nothing to build"
+    staticPublishPath: ./site
+    buildFilter:
+      paths:
+        - site/**
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: no-cache
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex

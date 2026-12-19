@@ -1,0 +1,41 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+import yaml
+
+from .models import Company, Profile
+
+ROOT = Path(__file__).resolve().parent.parent
+COMPANIES_FILE = ROOT / "companies.yaml"
+PROFILE_FILE = ROOT / "profile.yaml"
+DATA_DIR = ROOT / "data"
+
+
+def load_profile(path: Path = PROFILE_FILE) -> Profile:
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return Profile(
+        roles=[str(x) for x in raw.get("roles") or []],
+        exclude=[str(x) for x in raw.get("exclude") or []],
+        locations=[str(x) for x in raw.get("locations") or []],
+        remote_ok=bool(raw.get("remote_ok", True)),
+        max_age_days=int(raw.get("max_age_days") or 0),
+        search_terms=[str(x) for x in raw.get("search_terms") or []],
+    )
+
+
+def load_companies(path: Path = COMPANIES_FILE) -> list[Company]:
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    out = []
+    for i, c in enumerate(raw.get("companies") or []):
+        if not c or not c.get("name") or not c.get("careers_url"):
+            raise ValueError(f"companies.yaml entry #{i + 1} needs 'name' and 'careers_url'")
+        out.append(
+            Company(
+                name=str(c["name"]).strip(),
+                careers_url=str(c["careers_url"]).strip(),
+                ats=(str(c["ats"]).strip().lower() if c.get("ats") else None),
+                slug=(str(c["slug"]).strip() if c.get("slug") else None),
+            )
+        )
+    return out

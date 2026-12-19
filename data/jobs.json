@@ -1,0 +1,248 @@
+{
+ "updated_at": "2026-12-19T11:51:55+00:00",
+ "count": 14,
+ "companies": {
+  "Atlan": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 9,
+   "matched": 0
+  },
+  "Bosch": {
+   "ats": "smartrecruiters",
+   "ok": true,
+   "fetched": 453,
+   "matched": 6
+  },
+  "CRED": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 14,
+   "matched": 0
+  },
+  "Coinbase": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 221,
+   "matched": 0
+  },
+  "Databricks": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 745,
+   "matched": 0
+  },
+  "Groww": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 10,
+   "matched": 0
+  },
+  "Meesho": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 64,
+   "matched": 0
+  },
+  "NVIDIA": {
+   "ats": "workday",
+   "ok": true,
+   "fetched": 385,
+   "matched": 6
+  },
+  "Paytm": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 188,
+   "matched": 0
+  },
+  "Sarvam AI": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 45,
+   "matched": 0
+  },
+  "Stripe": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 741,
+   "matched": 2
+  },
+  "Zeta": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 32,
+   "matched": 0
+  }
+ },
+ "jobs": [
+  {
+   "uid": "workday:nvidia:JR2032130",
+   "company": "NVIDIA",
+   "title": "System Security Software Engineer",
+   "location": "India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130",
+   "source": "workday",
+   "posted_at": "2026-12-18",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "workday:nvidia:JR2031871",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - GPU Profiling Engineer",
+   "location": "India, Pune | India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871",
+   "source": "workday",
+   "posted_at": "2026-12-16",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000167187116",
+   "company": "Bosch",
+   "title": "EAD2-JD003 Drive Software Developer",
+   "location": "hosur road bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167187116",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-15T11:39:25.575Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000167090678",
+   "company": "Bosch",
+   "title": "Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience",
+   "location": "bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-15T06:02:36.611Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000166910799",
+   "company": "Bosch",
+   "title": "Software Engineer_Full_Stack",
+   "location": "bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166910799",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-14T10:00:42.869Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000166909859",
+   "company": "Bosch",
+   "title": "Software Engineer_Full_Stack",
+   "location": "bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166909859",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-14T09:55:00.900Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000166829990",
+   "company": "Bosch",
+   "title": "Embedded software developer",
+   "location": "coimbatore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-13T19:06:13.736Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000166830198",
+   "company": "Bosch",
+   "title": "Embedded software developer",
+   "location": "bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-13T19:05:16.928Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "workday:nvidia:JR2020625",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - GPU Profiling",
+   "location": "India, Pune | India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625",
+   "source": "workday",
+   "posted_at": "2026-12-10",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "workday:nvidia:JR2030549",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru | India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "source": "workday",
+   "posted_at": "2026-11-25",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "workday:nvidia:JR2022682",
+   "company": "NVIDIA",
+   "title": "System Software Engineer, GPU Development Tools",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer--GPU-Development-Tools_JR2022682",
+   "source": "workday",
+   "posted_at": "2026-11-19",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "workday:nvidia:JR2025205",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - Performance Verification Infrastructure",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer---Performance-Verification-Infrastructure_JR2025205",
+   "source": "workday",
+   "posted_at": "2026-11-19",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "greenhouse:stripe:8130876",
+   "company": "Stripe",
+   "title": "Software Engineer, New Grad",
+   "location": "Bangalore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+   "source": "greenhouse",
+   "posted_at": "2026-10-28T05:19:59-04:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  },
+  {
+   "uid": "greenhouse:stripe:8185012",
+   "company": "Stripe",
+   "title": "Software Engineer, Payin",
+   "location": "Bengaluru",
+   "url": "https://stripe.com/jobs/search?gh_jid=8185012",
+   "source": "greenhouse",
+   "posted_at": "2026-10-20T04:52:23-04:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T11:50:34+00:00"
+  }
+ ]
+}

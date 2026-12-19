@@ -1,0 +1,48 @@
+# Tumhara job profile. Crawler isi ke hisaab se jobs filter karta hai.
+# Matching case-insensitive hai aur poore words pe hoti hai.
+
+# Job title me inme se koi bhi phrase ho to job match hoga.
+roles:
+  - Software Engineer
+  - Software Developer
+  - Backend Engineer
+  - Backend Developer
+  - SDE
+  - API Engineer
+
+# Title me inme se koi bhi word ho to job hata do.
+exclude:
+  - Senior
+  - Sr
+  - Staff
+  - Principal
+  - Lead
+  - Manager
+  - Director
+  - Head
+  - Intern
+  - Architect
+
+# Job ki location me inme se koi bhi ho to match. Khaali list = sab locations.
+locations:
+  - India
+  - Bengaluru
+  - Bangalore
+  - Hyderabad
+  - Pune
+  - Gurugram
+  - Gurgaon
+  - Noida
+  - Delhi
+  - Mumbai
+  - Chennai
+
+# true = bina country wale "Remote" / "Anywhere" jobs bhi dikhao.
+remote_ok: true
+
+# Isse purane jobs mat dikhao (din me). 0 = koi limit nahi.
+max_age_days: 60
+
+# Workday / SmartRecruiters jaise bade boards pe ye words search hote hain.
+# Khaali chhodo to upar wale roles use honge.
+search_terms: []

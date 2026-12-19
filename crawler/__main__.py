@@ -1,0 +1,61 @@
+"""CLI.
+
+    python -m crawler run              # crawl + save + Telegram alerts
+    python -m crawler run --dry-run    # crawl and print, change nothing
+    python -m crawler detect <url>...  # which hiring system a careers URL uses
+    python -m crawler telegram-test    # send a test message
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+
+from .detect import detect
+
+
+def main(argv: list[str] | None = None) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(prog="crawler")
+    sub = parser.add_subparsers(dest="cmd", required=True)
+
+    p_run = sub.add_parser("run", help="crawl all companies")
+    p_run.add_argument("--no-notify", action="store_true", help="don't send Telegram alerts")
+    p_run.add_argument("--dry-run", action="store_true", help="print results, don't write files or alert")
+
+    p_det = sub.add_parser("detect", help="detect the hiring system of careers URLs")
+    p_det.add_argument("urls", nargs="+")
+
+    sub.add_parser("telegram-test", help="send a test Telegram message")
+
+    args = parser.parse_args(argv)
+
+    if args.cmd == "run":
+        from .run import crawl
+
+        return crawl(send_alerts=not args.no_notify, dry_run=args.dry_run)
+
+    if args.cmd == "detect":
+        for url in args.urls:
+            found = detect(url)
+            if found:
+                print(f"{url}\n  ats: {found[0]}\n  slug: {found[1]}")
+            else:
+                print(f"{url}\n  pehchana nahi gaya (custom site). companies.yaml me `ats` aur `slug` khud likho.")
+        return 0
+
+    if args.cmd == "telegram-test":
+        from .models import Job
+        from .notify import send
+
+        job = Job(
+            uid="test", company="Job Tracker", title="Test alert: setup sahi hai", location="",
+            url="https://github.com/Anshuman122/Job-Tracker", source="test",
+        )
+        return 0 if send([job]) else 1
+
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

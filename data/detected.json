@@ -1,0 +1,57 @@
+{
+  "https://boards.greenhouse.io/coinbase": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "coinbase"
+  },
+  "https://boards.greenhouse.io/databricks": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "databricks"
+  },
+  "https://boards.greenhouse.io/groww": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "groww"
+  },
+  "https://jobs.ashbyhq.com/atlan": {
+    "ats": "ashby",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "atlan"
+  },
+  "https://jobs.ashbyhq.com/sarvam": {
+    "ats": "ashby",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "sarvam"
+  },
+  "https://jobs.lever.co/cred": {
+    "ats": "lever",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "cred"
+  },
+  "https://jobs.lever.co/meesho": {
+    "ats": "lever",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "meesho"
+  },
+  "https://jobs.lever.co/paytm": {
+    "ats": "lever",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "paytm"
+  },
+  "https://jobs.lever.co/zeta": {
+    "ats": "lever",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "zeta"
+  },
+  "https://jobs.smartrecruiters.com/BoschGroup": {
+    "ats": "smartrecruiters",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "BoschGroup"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite": {
+    "ats": "workday",
+    "checked": "2026-12-19T11:49:52+00:00",
+    "slug": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  }
+}
