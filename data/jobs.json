@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T17:19:29+00:00",
- "count": 123,
+ "updated_at": "2026-12-19T17:51:42+00:00",
+ "count": 127,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -2924,20 +2924,20 @@
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 55,
-   "matched": 10
+   "fetched": 60,
+   "matched": 12
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "matched": 2
   },
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
    "fetched": 11,
-   "matched": 3
+   "matched": 4
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
@@ -2959,6 +2959,62 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:internfreak/5500",
+   "company": "Matrice AI",
+   "title": "Software Engineer (Go - Internship)",
+   "location": "India (Remote)",
+   "url": "https://matrice.ai/careers/job?id=go-engineer-intern",
+   "source": "telegram",
+   "posted_at": "2026-12-19T17:38:51+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T17:51:42+00:00",
+   "group": "posts:telegram:internfreak",
+   "post_url": "https://t.me/internfreak/5500"
+  },
+  {
+   "uid": "telegram:dot_aware/15466",
+   "company": "Zendesk",
+   "title": "Software Engineer II",
+   "location": "",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Pune-India/Software-Engineer-II_R35125",
+   "source": "telegram",
+   "posted_at": "2026-12-19T16:15:36+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T17:51:42+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15466"
+  },
+  {
+   "uid": "telegram:dot_aware/15465",
+   "company": "Qualcomm India Private Limited",
+   "title": "2027 Campus Hire - Software Engineer",
+   "location": "",
+   "url": "https://careers.qualcomm.com/careers/job/446719783573?hl=en-US&domain=qualcomm.com",
+   "source": "telegram",
+   "posted_at": "2026-12-19T16:15:30+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T17:51:42+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15465"
+  },
+  {
+   "uid": "telegram:dot_aware/15463",
+   "company": "ISA",
+   "title": "Software Engineer - Sitecore",
+   "location": "",
+   "url": "https://www.airarabiagroupcareers.com/gb/en/job/18122/Software-Engineer-Sitecore",
+   "source": "telegram",
+   "posted_at": "2026-12-19T16:15:18+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T17:51:42+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15463"
+  },
   {
    "uid": "ashby:smallest:ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
    "company": "Smallest AI",
