@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T12:46:26+00:00",
- "count": 85,
+ "updated_at": "2026-12-19T12:55:17+00:00",
+ "count": 93,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -2336,8 +2336,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 95,
-   "matched": 15
+   "fetched": 96,
+   "matched": 23
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -2348,7 +2348,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 79,
+   "fetched": 60,
    "matched": 9
   },
   "project44": {
@@ -2360,6 +2360,118 @@
  },
  "jobs": [
   {
+   "uid": "indeed:in-a67955dbb3236815",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III - JavaFullStack, React, AWS",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154577011",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-7ec1d501f9e355ac",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III Java Springboot AWS",
+   "location": "KA, India",
+   "url": "https://JPMorganChase.contacthr.com/154575609",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-98f5a25d723ec7d3",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III",
+   "location": "MH, India",
+   "url": "https://JPMorganChase.contacthr.com/154576524",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-cb2851441c541469",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154576793",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-7252ce2440e677dd",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III - Python, AWS, Amazon Connect",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154576535",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-d703e5040cab824c",
+   "company": "JPMorganChase",
+   "title": "Software Engineer II - Java",
+   "location": "MH, India",
+   "url": "https://JPMorganChase.contacthr.com/154577422",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-97625612cf4dfd9e",
+   "company": "JPMorganChase",
+   "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
+   "location": "KA, India",
+   "url": "https://JPMorganChase.contacthr.com/154576662",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-645f6fa453c4ffa5",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154576942",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:55:17+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
    "uid": "ashby:kong:1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
    "company": "Kong",
    "title": "Software Engineer 2, Managed Gateways",
@@ -2370,7 +2482,8 @@
    "remote": null,
    "department": "All Cost Center",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Kong"
+   "group": "Kong",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5078904101",
@@ -2383,7 +2496,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5078898101",
@@ -2396,7 +2510,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5078900101",
@@ -2409,7 +2524,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5073576101",
@@ -2422,7 +2538,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5073612101",
@@ -2435,7 +2552,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:mongodb:8415284",
@@ -2448,7 +2566,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "MongoDB"
+   "group": "MongoDB",
+   "post_url": null
   },
   {
    "uid": "greenhouse:deliveroo:8456045",
@@ -2461,7 +2580,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Deliveroo"
+   "group": "Deliveroo",
+   "post_url": null
   },
   {
    "uid": "greenhouse:rubrik:8405589",
@@ -2474,7 +2594,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Rubrik"
+   "group": "Rubrik",
+   "post_url": null
   },
   {
    "uid": "ashby:supabase:d0d03493-8266-4cbc-ae78-cef4195e171d",
@@ -2487,7 +2608,8 @@
    "remote": true,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase"
+   "group": "Supabase",
+   "post_url": null
   },
   {
    "uid": "greenhouse:imc:5049643101",
@@ -2500,7 +2622,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "IMC Trading"
+   "group": "IMC Trading",
+   "post_url": null
   },
   {
    "uid": "greenhouse:smartsheet:8418847",
@@ -2513,7 +2636,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Smartsheet"
+   "group": "Smartsheet",
+   "post_url": null
   },
   {
    "uid": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
@@ -2526,7 +2650,8 @@
    "remote": false,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "MindTickle"
+   "group": "MindTickle",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5042149101",
@@ -2539,7 +2664,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5040770101",
@@ -2552,7 +2678,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
@@ -2565,7 +2692,8 @@
    "remote": false,
    "department": "Backend",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Hevo Data"
+   "group": "Hevo Data",
+   "post_url": null
   },
   {
    "uid": "greenhouse:rubrik:8349847",
@@ -2578,7 +2706,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Rubrik"
+   "group": "Rubrik",
+   "post_url": null
   },
   {
    "uid": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
@@ -2591,7 +2720,8 @@
    "remote": true,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "SurveyMonkey"
+   "group": "SurveyMonkey",
+   "post_url": null
   },
   {
    "uid": "greenhouse:rubrik:8377184",
@@ -2604,7 +2734,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Rubrik"
+   "group": "Rubrik",
+   "post_url": null
   },
   {
    "uid": "ashby:supabase:0055f731-cffa-4c74-9c00-8abfa579873d",
@@ -2617,7 +2748,8 @@
    "remote": true,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase"
+   "group": "Supabase",
+   "post_url": null
   },
   {
    "uid": "greenhouse:towerresearchcapital:8232832",
@@ -2630,7 +2762,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Tower Research"
+   "group": "Tower Research",
+   "post_url": null
   },
   {
    "uid": "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
@@ -2643,7 +2776,8 @@
    "remote": true,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase"
+   "group": "Supabase",
+   "post_url": null
   },
   {
    "uid": "greenhouse:nice:5020189101",
@@ -2656,7 +2790,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE"
+   "group": "NICE",
+   "post_url": null
   },
   {
    "uid": "greenhouse:smartsheet:8317352",
@@ -2669,7 +2804,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Smartsheet"
+   "group": "Smartsheet",
+   "post_url": null
   },
   {
    "uid": "ashby:supabase:950e8ffc-79a5-4626-b1dd-115fcbcddad0",
@@ -2682,7 +2818,8 @@
    "remote": true,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase"
+   "group": "Supabase",
+   "post_url": null
   },
   {
    "uid": "ashby:supabase:7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
@@ -2695,7 +2832,8 @@
    "remote": true,
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase"
+   "group": "Supabase",
+   "post_url": null
   },
   {
    "uid": "glassdoor:gd-1010358813351",
@@ -2708,7 +2846,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:glassdoor"
+   "group": "portal:glassdoor",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4424687208",
@@ -2721,7 +2860,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4452742586",
@@ -2734,7 +2874,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4424683201",
@@ -2747,7 +2888,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4477095214",
@@ -2760,7 +2902,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4504134669",
@@ -2773,7 +2916,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4414654409",
@@ -2786,7 +2930,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4503992828",
@@ -2799,7 +2944,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4493893138",
@@ -2812,7 +2958,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4487283695",
@@ -2825,7 +2972,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "linkedin:li-4502936447",
@@ -2838,7 +2986,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin"
+   "group": "portal:linkedin",
+   "post_url": null
   },
   {
    "uid": "indeed:in-cdfb083df109900e",
@@ -2851,7 +3000,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:35:39+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-168a42bb36f527d4",
@@ -2864,46 +3014,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:35:39+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "glassdoor:gd-1010358150691",
-   "company": "Product and Technology",
-   "title": "Junior Software Engineer - Fullstack",
-   "location": "Noida, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358150691",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
-  },
-  {
-   "uid": "glassdoor:gd-1010358211498",
-   "company": "Microsoft",
-   "title": "Software Engineer II",
-   "location": "Hyderābād, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358211498",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
-  },
-  {
-   "uid": "glassdoor:gd-1010358346772",
-   "company": "Cisco Systems",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358346772",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-d9f3603d90113ccb",
@@ -2916,7 +3028,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-a38278d26d657507",
@@ -2929,7 +3042,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-524f7c494218718a",
@@ -2942,7 +3056,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-7cc0e0e3cb571180",
@@ -2955,124 +3070,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "naukri:nk-191226015922",
-   "company": "Symphoni Hr",
-   "title": "Software Engineer (PWC)",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-pwc-symphoni-hr-bengaluru-5-to-8-years-191226015922",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226015660",
-   "company": "Inquislab",
-   "title": "Forward Deployed Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-inquislab-hyderabad-0-to-2-years-191226015660",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226015415",
-   "company": "Onward Technologies",
-   "title": "AI & Software Engineer - API development - Pune",
-   "location": "Pune, India",
-   "url": "https://www.naukri.com/job-listings-ai-software-engineer-api-development-pune-onward-technologies-pune-5-to-10-years-191226015415",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226014030",
-   "company": "Infossel Soft Solutions",
-   "title": "Software Developer (PHP / Flutter - Forward Deployed Engineer)",
-   "location": "Coimbatore(Gandhipuram), India",
-   "url": "https://www.naukri.com/job-listings-software-developer-php-flutter-forward-deployed-engineer-infossel-soft-solutions-coimbatore-1-to-4-years-191226014030",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226013794",
-   "company": "Mahesh Maruti Jadhav",
-   "title": "Software Developer",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-developer-m-tech-enterprises-hyderabad-pune-bengaluru-0-to-2-years-191226013794",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226011700",
-   "company": "Symphoni Hr",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-symphoni-hr-bengaluru-5-to-10-years-191226011700",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226011592",
-   "company": "Profex Tech",
-   "title": "Forward Deployed Software Engineer || 5-10 Years || Remote",
-   "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
-   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-5-10-years-remote-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-191226011592",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226010821",
-   "company": "Syntrex Technology",
-   "title": "Hiring For Python Software Developer & SQL Power BI",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-hiring-for-python-software-developer-sql-power-bi-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010821",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
-  },
-  {
-   "uid": "naukri:nk-191226010600",
-   "company": "Syntrex Technology",
-   "title": "Software Engineer &  Developer Programmer",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010600",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-14a8d99a4ece0da3",
@@ -3085,7 +3084,176 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226015922",
+   "company": "Symphoni Hr",
+   "title": "Software Engineer (PWC)",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-pwc-symphoni-hr-bengaluru-5-to-8-years-191226015922",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226015660",
+   "company": "Inquislab",
+   "title": "Forward Deployed Software Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-inquislab-hyderabad-0-to-2-years-191226015660",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226015415",
+   "company": "Onward Technologies",
+   "title": "AI & Software Engineer - API development - Pune",
+   "location": "Pune, India",
+   "url": "https://www.naukri.com/job-listings-ai-software-engineer-api-development-pune-onward-technologies-pune-5-to-10-years-191226015415",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226014030",
+   "company": "Infossel Soft Solutions",
+   "title": "Software Developer (PHP / Flutter - Forward Deployed Engineer)",
+   "location": "Coimbatore(Gandhipuram), India",
+   "url": "https://www.naukri.com/job-listings-software-developer-php-flutter-forward-deployed-engineer-infossel-soft-solutions-coimbatore-1-to-4-years-191226014030",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226013794",
+   "company": "Mahesh Maruti Jadhav",
+   "title": "Software Developer",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-m-tech-enterprises-hyderabad-pune-bengaluru-0-to-2-years-191226013794",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226011700",
+   "company": "Symphoni Hr",
+   "title": "Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-symphoni-hr-bengaluru-5-to-10-years-191226011700",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226011592",
+   "company": "Profex Tech",
+   "title": "Forward Deployed Software Engineer || 5-10 Years || Remote",
+   "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-5-10-years-remote-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-191226011592",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226010821",
+   "company": "Syntrex Technology",
+   "title": "Hiring For Python Software Developer & SQL Power BI",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-hiring-for-python-software-developer-sql-power-bi-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010821",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "naukri:nk-191226010600",
+   "company": "Syntrex Technology",
+   "title": "Software Engineer &  Developer Programmer",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010600",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null
+  },
+  {
+   "uid": "glassdoor:gd-1010358150691",
+   "company": "Product and Technology",
+   "title": "Junior Software Engineer - Fullstack",
+   "location": "Noida, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358150691",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null
+  },
+  {
+   "uid": "glassdoor:gd-1010358211498",
+   "company": "Microsoft",
+   "title": "Software Engineer II",
+   "location": "Hyderābād, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358211498",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null
+  },
+  {
+   "uid": "glassdoor:gd-1010358346772",
+   "company": "Cisco Systems",
+   "title": "Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358346772",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null
   },
   {
    "uid": "glassdoor:gd-1010358039338",
@@ -3098,7 +3266,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
+   "group": "portal:glassdoor",
+   "post_url": null
   },
   {
    "uid": "glassdoor:gd-1010358037721",
@@ -3111,7 +3280,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
+   "group": "portal:glassdoor",
+   "post_url": null
   },
   {
    "uid": "indeed:in-85a74d9cfca3c103",
@@ -3124,7 +3294,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-8bcf5d8397add28e",
@@ -3137,7 +3308,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-84df374dd83dba57",
@@ -3150,7 +3322,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-a8d2f282952588d3",
@@ -3163,20 +3336,8 @@
    "remote": true,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-f4c419f6f987df69",
-   "company": "Harman",
-   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
-   "location": "KA, India",
-   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-fbe49e30b4ebbd99",
@@ -3189,7 +3350,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-c08cbae6986a5bc4",
@@ -3202,72 +3364,8 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-bebee75223191327",
-   "company": "Radware",
-   "title": "Software Engineer",
-   "location": "KA, India",
-   "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=55816",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-1d9357935e7f481a",
-   "company": "SigFig",
-   "title": "Software Engineer (Fullstack)",
-   "location": "Remote, India",
-   "url": "https://jobs.lever.co/tandems/c12742d8-053d-4735-b7bd-7d6a5c7dfb80?lever-source=Indeed",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-6d612cd6f0697bab",
-   "company": "Vinod medical systems pvt ltd.",
-   "title": "Software Developer",
-   "location": "CT, India",
-   "url": "https://in.indeed.com/viewjob?jk=6d612cd6f0697bab",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-43a62fed82e9a15a",
-   "company": "Vistex Asia-Pacific Private Ltd.",
-   "title": "Associate Software Engineer GTMS",
-   "location": "TS, India",
-   "url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=786b5ac8-0dda-45da-9757-85615e4655e0&postingId=c16032e2-1ddc-42cf-aec5-d7b4bf7c8c32",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-188a808cdc2b1955",
-   "company": "Lumea",
-   "title": "Backend Developer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=188a808cdc2b1955",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "indeed:in-87d66d75b784c67f",
@@ -3280,7 +3378,92 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-f4c419f6f987df69",
+   "company": "Harman",
+   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
+   "location": "KA, India",
+   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-bebee75223191327",
+   "company": "Radware",
+   "title": "Software Engineer",
+   "location": "KA, India",
+   "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=55816",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-1d9357935e7f481a",
+   "company": "SigFig",
+   "title": "Software Engineer (Fullstack)",
+   "location": "Remote, India",
+   "url": "https://jobs.lever.co/tandems/c12742d8-053d-4735-b7bd-7d6a5c7dfb80?lever-source=Indeed",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-6d612cd6f0697bab",
+   "company": "Vinod medical systems pvt ltd.",
+   "title": "Software Developer",
+   "location": "CT, India",
+   "url": "https://in.indeed.com/viewjob?jk=6d612cd6f0697bab",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-43a62fed82e9a15a",
+   "company": "Vistex Asia-Pacific Private Ltd.",
+   "title": "Associate Software Engineer GTMS",
+   "location": "TS, India",
+   "url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=786b5ac8-0dda-45da-9757-85615e4655e0&postingId=c16032e2-1ddc-42cf-aec5-d7b4bf7c8c32",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-188a808cdc2b1955",
+   "company": "Lumea",
+   "title": "Backend Developer",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=188a808cdc2b1955",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
   },
   {
    "uid": "workday:nvidia:JR2032130",
@@ -3293,7 +3476,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA"
+   "group": "NVIDIA",
+   "post_url": null
   },
   {
    "uid": "workday:nvidia:JR2031871",
@@ -3306,7 +3490,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA"
+   "group": "NVIDIA",
+   "post_url": null
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000167187116",
@@ -3319,7 +3504,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch"
+   "group": "Bosch",
+   "post_url": null
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000167090678",
@@ -3332,7 +3518,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch"
+   "group": "Bosch",
+   "post_url": null
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166910799",
@@ -3345,7 +3532,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch"
+   "group": "Bosch",
+   "post_url": null
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166909859",
@@ -3358,7 +3546,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch"
+   "group": "Bosch",
+   "post_url": null
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166829990",
@@ -3371,7 +3560,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch"
+   "group": "Bosch",
+   "post_url": null
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166830198",
@@ -3384,7 +3574,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch"
+   "group": "Bosch",
+   "post_url": null
   },
   {
    "uid": "workday:nvidia:JR2020625",
@@ -3397,7 +3588,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA"
+   "group": "NVIDIA",
+   "post_url": null
   },
   {
    "uid": "workday:nvidia:JR2030549",
@@ -3410,7 +3602,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA"
+   "group": "NVIDIA",
+   "post_url": null
   },
   {
    "uid": "workday:nvidia:JR2022682",
@@ -3423,7 +3616,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA"
+   "group": "NVIDIA",
+   "post_url": null
   },
   {
    "uid": "workday:nvidia:JR2025205",
@@ -3436,7 +3630,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA"
+   "group": "NVIDIA",
+   "post_url": null
   },
   {
    "uid": "greenhouse:stripe:8130876",
@@ -3449,7 +3644,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Stripe"
+   "group": "Stripe",
+   "post_url": null
   },
   {
    "uid": "greenhouse:stripe:8185012",
@@ -3462,7 +3658,8 @@
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Stripe"
+   "group": "Stripe",
+   "post_url": null
   }
  ]
 }
