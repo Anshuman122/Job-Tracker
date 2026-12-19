@@ -62,7 +62,7 @@
     return !isNaN(t) && Date.now() - t < DAY;
   }
 
-  function fillSelect(select, values, label, extra) {
+  function fillSelect(select, values, label, extra, counts) {
     var keep = select.value;
     select.innerHTML = "";
     select.appendChild(el("option", { value: "", text: label }));
@@ -71,7 +71,9 @@
       select.appendChild(el("option", { value: o[0], text: o[1] }));
       allowed.push(o[0]);
     });
-    values.forEach(function (v) { select.appendChild(el("option", { value: v, text: v })); });
+    values.forEach(function (v) {
+      select.appendChild(el("option", { value: v, text: counts ? v + " (" + counts[v] + ")" : v }));
+    });
     select.value = allowed.indexOf(keep) !== -1 ? keep : "";
   }
 
@@ -158,11 +160,10 @@
     var stats = data.companies || {};
     var names = Object.keys(stats);
     var bad = names.filter(function (n) { return !stats[n].ok; });
-    $("health").textContent = names.length + " companies tracked" +
-      (bad.length ? " · issue: " + bad.join(", ") : " · sab theek");
-    if (bad.length) {
-      $("health").title = bad.map(function (n) { return n + ": " + (stats[n].error || ""); }).join("\n");
-    }
+    var withMatch = names.filter(function (n) { return stats[n].ok && stats[n].matched; });
+    $("health").textContent = names.length + " companies/sources tracked · " + withMatch.length +
+      " me matching jobs" + (bad.length ? " · " + bad.length + " me issue (hover karo)" : " · sab theek");
+    $("health").title = bad.map(function (n) { return n + ": " + (stats[n].error || ""); }).join("\n");
   }
 
   function load() {
@@ -178,7 +179,11 @@
         var uniq = function (key) {
           return Array.from(new Set(data.jobs.map(function (j) { return j[key]; }).filter(Boolean))).sort();
         };
-        fillSelect($("company"), uniq("company"), "Sab companies");
+        var perCompany = {};
+        data.jobs.forEach(function (j) { perCompany[j.company] = (perCompany[j.company] || 0) + 1; });
+        var companies = uniq("company");
+        fillSelect($("company"), companies,
+          "Sab companies (" + companies.length + " me matching jobs)", null, perCompany);
         fillSelect($("source"), uniq("source"), "Sab sources",
           [["@careers", "Career pages (official)"], ["@portals", "Job portals"]]);
         showMeta(data);
