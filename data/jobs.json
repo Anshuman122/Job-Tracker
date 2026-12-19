@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T13:02:10+00:00",
- "count": 115,
+ "updated_at": "2026-12-19T13:04:15+00:00",
+ "count": 119,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -2336,7 +2336,7 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 96,
+   "fetched": 100,
    "matched": 23
   },
   "portal:linkedin": {
@@ -2348,7 +2348,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 60,
+   "fetched": 59,
    "matched": 9
   },
   "posts:hackernews": {
@@ -2401,6 +2401,62 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-6414d81d9abb041d",
+   "company": "Rezifi",
+   "title": "Fresher Software Developer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=6414d81d9abb041d",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-19T13:04:15+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-aad95b6e1d91043b",
+   "company": "FCT",
+   "title": "Software Engineer II",
+   "location": "KA, India",
+   "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Karnataka-Bangalore/Software-Engineer-II_R058386",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-19T13:04:15+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-0be3456602896419",
+   "company": "GE Aerospace",
+   "title": "Software Engineer",
+   "location": "KA, India",
+   "url": "https://careers.geaerospace.com/global/en/job/R5044838/Software-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T13:04:15+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-e921d6a4b7ce3116",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III",
+   "location": "MH, India",
+   "url": "https://JPMorganChase.contacthr.com/154576726",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T13:04:15+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
   {
    "uid": "telegram:dot_aware/15448",
    "company": "Q2",
@@ -2710,11 +2766,11 @@
    "post_url": "https://news.ycombinator.com/item?id=50721228"
   },
   {
-   "uid": "indeed:in-a67955dbb3236815",
+   "uid": "indeed:in-7ec1d501f9e355ac",
    "company": "JPMorganChase",
-   "title": "Software Engineer III - JavaFullStack, React, AWS",
-   "location": "TS, India",
-   "url": "https://JPMorganChase.contacthr.com/154577011",
+   "title": "Software Engineer III Java Springboot AWS",
+   "location": "KA, India",
+   "url": "https://JPMorganChase.contacthr.com/154575609",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -2724,11 +2780,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-7ec1d501f9e355ac",
+   "uid": "indeed:in-a67955dbb3236815",
    "company": "JPMorganChase",
-   "title": "Software Engineer III Java Springboot AWS",
-   "location": "KA, India",
-   "url": "https://JPMorganChase.contacthr.com/154575609",
+   "title": "Software Engineer III - JavaFullStack, React, AWS",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154577011",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -2766,11 +2822,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-7252ce2440e677dd",
+   "uid": "indeed:in-d703e5040cab824c",
    "company": "JPMorganChase",
-   "title": "Software Engineer III - Python, AWS, Amazon Connect",
-   "location": "TS, India",
-   "url": "https://JPMorganChase.contacthr.com/154576535",
+   "title": "Software Engineer II - Java",
+   "location": "MH, India",
+   "url": "https://JPMorganChase.contacthr.com/154577422",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -2780,11 +2836,11 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-d703e5040cab824c",
+   "uid": "indeed:in-7252ce2440e677dd",
    "company": "JPMorganChase",
-   "title": "Software Engineer II - Java",
-   "location": "MH, India",
-   "url": "https://JPMorganChase.contacthr.com/154577422",
+   "title": "Software Engineer III - Python, AWS, Amazon Connect",
+   "location": "TS, India",
+   "url": "https://JPMorganChase.contacthr.com/154576535",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -3368,6 +3424,20 @@
    "post_url": null
   },
   {
+   "uid": "indeed:in-7cc0e0e3cb571180",
+   "company": "Manikstu Agro Pvt Ltd",
+   "title": "Backend Engineer",
+   "location": "OR, India",
+   "url": "https://in.indeed.com/viewjob?jk=7cc0e0e3cb571180",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
    "uid": "indeed:in-d9f3603d90113ccb",
    "company": "Stockizen Research",
    "title": "AI-Enabled Software Developer / Full Stack Developer",
@@ -3396,39 +3466,25 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-524f7c494218718a",
-   "company": "TechB Energy LLp",
-   "title": "Software Developer",
-   "location": "MH, India",
-   "url": "https://in.indeed.com/viewjob?jk=524f7c494218718a",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-7cc0e0e3cb571180",
-   "company": "Manikstu Agro Pvt Ltd",
-   "title": "Backend Engineer",
-   "location": "OR, India",
-   "url": "https://in.indeed.com/viewjob?jk=7cc0e0e3cb571180",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
    "uid": "indeed:in-14a8d99a4ece0da3",
    "company": "Dr Aravinds IVF Fertility centre",
    "title": "Software Developer",
    "location": "TN, India",
    "url": "https://in.indeed.com/viewjob?jk=14a8d99a4ece0da3",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
+   "uid": "indeed:in-524f7c494218718a",
+   "company": "TechB Energy LLp",
+   "title": "Software Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=524f7c494218718a",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -3634,6 +3690,20 @@
    "post_url": null
   },
   {
+   "uid": "indeed:in-8bcf5d8397add28e",
+   "company": "Tantransh Solutions",
+   "title": "Frontend software Engineer-React/Next.js (immediate Joiner)",
+   "location": "MH, India",
+   "url": "https://www.tantranshsolutions.com/careerIndex#",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed",
+   "post_url": null
+  },
+  {
    "uid": "indeed:in-85a74d9cfca3c103",
    "company": "Queberry",
    "title": "Associate Software Engineer",
@@ -3648,14 +3718,14 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-8bcf5d8397add28e",
-   "company": "Tantransh Solutions",
-   "title": "Frontend software Engineer-React/Next.js (immediate Joiner)",
-   "location": "MH, India",
-   "url": "https://www.tantranshsolutions.com/careerIndex#",
+   "uid": "indeed:in-a8d2f282952588d3",
+   "company": "Techprovision",
+   "title": "Backend Developer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=a8d2f282952588d3",
    "source": "indeed",
    "posted_at": "2026-12-18",
-   "remote": false,
+   "remote": true,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
@@ -3676,14 +3746,14 @@
    "post_url": null
   },
   {
-   "uid": "indeed:in-a8d2f282952588d3",
-   "company": "Techprovision",
-   "title": "Backend Developer",
-   "location": "Remote, India",
-   "url": "https://in.indeed.com/viewjob?jk=a8d2f282952588d3",
+   "uid": "indeed:in-f4c419f6f987df69",
+   "company": "Harman",
+   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
+   "location": "KA, India",
+   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
    "source": "indeed",
    "posted_at": "2026-12-18",
-   "remote": true,
+   "remote": false,
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
@@ -3723,20 +3793,6 @@
    "title": "Software Engineer",
    "location": "TS, India",
    "url": "https://careers.hchi.hexagon.com/job/Software-Engineer/3172-en_US",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-f4c419f6f987df69",
-   "company": "Harman",
-   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
-   "location": "KA, India",
-   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
