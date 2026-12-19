@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T18:20:55+00:00",
+ "updated_at": "2026-12-19T20:21:38+00:00",
  "count": 133,
  "companies": {
   "100ms": {
@@ -17,7 +17,7 @@
   "2U (edX)": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "matched": 0
   },
   "AIG": {
@@ -66,7 +66,7 @@
   "Affirm": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 219,
+   "fetched": 218,
    "matched": 0
   },
   "Agilent": {
@@ -276,6 +276,11 @@
    "fetched": 11,
    "matched": 0
   },
+  "BMO": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs"
+  },
   "Babbel": {
    "ats": "ashby",
    "ok": true,
@@ -287,6 +292,11 @@
    "ok": true,
    "fetched": 35,
    "matched": 0
+  },
+  "Baker Hughes": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs"
   },
   "Barclays": {
    "ats": "workday",
@@ -410,7 +420,7 @@
   "Bureau": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 21,
+   "fetched": 19,
    "matched": 0
   },
   "Bybit": {
@@ -491,6 +501,11 @@
    "ok": true,
    "fetched": 251,
    "matched": 0
+  },
+  "Centene": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://centene.wd5.myworkdayjobs.com/wday/cxs/centene/Centene_External/jobs"
   },
   "Cerebras": {
    "ats": "ashby",
@@ -757,7 +772,7 @@
   "DoorDash": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 389,
+   "fetched": 388,
    "matched": 0
   },
   "Dovetail": {
@@ -765,6 +780,11 @@
    "ok": true,
    "fetched": 1,
    "matched": 0
+  },
+  "Dow": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs"
   },
   "Drata": {
    "ats": "ashby",
@@ -914,6 +934,11 @@
    "ok": true,
    "fetched": 152,
    "matched": 0
+  },
+  "Finastra": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://finastra.wd3.myworkdayjobs.com/wday/cxs/finastra/FINC/jobs"
   },
   "Firecrawl": {
    "ats": "ashby",
@@ -1094,7 +1119,7 @@
   "Grafana Labs": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 110,
+   "fetched": 104,
    "matched": 0
   },
   "Graphcore": {
@@ -1271,6 +1296,11 @@
    "fetched": 85,
    "matched": 0
   },
+  "Johnson & Johnson": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+  },
   "Johnson Controls": {
    "ats": "workday",
    "ok": false,
@@ -1327,6 +1357,11 @@
    "ok": true,
    "fetched": 131,
    "matched": 1
+  },
+  "Kraft Heinz": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://heinz.wd1.myworkdayjobs.com/wday/cxs/heinz/KraftHeinz_Careers/jobs"
   },
   "Krafton": {
    "ats": "greenhouse",
@@ -1504,6 +1539,11 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs"
+  },
+  "Manulife": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://manulife.wd3.myworkdayjobs.com/wday/cxs/manulife/MFCJH_Jobs/jobs"
   },
   "Mars": {
    "ats": "workday",
@@ -1787,7 +1827,7 @@
   "OpenAI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 907,
+   "fetched": 906,
    "matched": 0
   },
   "Optimism": {
@@ -2178,7 +2218,7 @@
   "Samsara": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 314,
+   "fetched": 313,
    "matched": 0
   },
   "Sanity": {
@@ -2400,7 +2440,7 @@
   "SumUp": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 326,
+   "fetched": 325,
    "matched": 0
   },
   "Sumo Logic": {
@@ -2689,6 +2729,11 @@
    "fetched": 35,
    "matched": 0
   },
+  "Visa": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+  },
   "WalkMe": {
    "ats": "lever",
    "ok": true,
@@ -2709,7 +2754,7 @@
   "Waymo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 313,
+   "fetched": 312,
    "matched": 0
   },
   "Weaviate": {
@@ -2804,6 +2849,11 @@
    "ok": true,
    "fetched": 17,
    "matched": 0
+  },
+  "Xylem": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs"
   },
   "Yahoo": {
    "ats": "workday",
