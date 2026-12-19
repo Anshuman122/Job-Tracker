@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main, not the commit that triggered the run
 
       - uses: actions/setup-python@v5
         with:
@@ -41,17 +43,4 @@ jobs:
         run: python -m crawler run --only portals
 
       - name: Commit data if it changed
-        run: |
-          git config user.name "job-tracker-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git commit -m "data: update portal jobs"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
-            sleep 5
-          done
-          exit 1
+        run: bash .github/scripts/commit-data.sh portals "data: update portal jobs"
