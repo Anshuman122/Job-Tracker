@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:11:49+00:00",
+ "updated_at": "2026-12-19T12:15:08+00:00",
  "count": 47,
  "companies": {
   "Atlan": {
@@ -76,15 +76,14 @@
   },
   "portal:glassdoor": {
    "ats": "portal",
-   "ok": true,
-   "fetched": 95,
-   "matched": 20
+   "ok": false,
+   "error": "blocked: response status code 403 (blocked: use a proxy)"
   },
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 95,
-   "matched": 19
+   "fetched": 93,
+   "matched": 15
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -94,7 +93,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 55,
+   "fetched": 80,
    "matched": 9
   }
  },
@@ -126,6 +125,19 @@
    "group": "portal:indeed"
   },
   {
+   "uid": "indeed:in-524f7c494218718a",
+   "company": "TechB Energy LLp",
+   "title": "Software Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=524f7c494218718a",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed"
+  },
+  {
    "uid": "indeed:in-7cc0e0e3cb571180",
    "company": "Manikstu Agro Pvt Ltd",
    "title": "Backend Engineer",
@@ -144,19 +156,6 @@
    "title": "Software Developer",
    "location": "TN, India",
    "url": "https://in.indeed.com/viewjob?jk=14a8d99a4ece0da3",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-524f7c494218718a",
-   "company": "TechB Energy LLp",
-   "title": "Software Developer",
-   "location": "MH, India",
-   "url": "https://in.indeed.com/viewjob?jk=524f7c494218718a",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -347,37 +346,11 @@
    "group": "portal:glassdoor"
   },
   {
-   "uid": "indeed:in-6d612cd6f0697bab",
-   "company": "Vinod medical systems pvt ltd.",
-   "title": "Software Developer",
-   "location": "CT, India",
-   "url": "https://in.indeed.com/viewjob?jk=6d612cd6f0697bab",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
    "uid": "indeed:in-85a74d9cfca3c103",
    "company": "Queberry",
    "title": "Associate Software Engineer",
    "location": "KL, India",
    "url": "https://in.indeed.com/viewjob?jk=85a74d9cfca3c103",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-4f3846c2063d7f31",
-   "company": "Flight Centre Travel Group",
-   "title": "Junior Software Engineer - Fullstack",
-   "location": "UP, India",
-   "url": "https://careers.pageuppeople.com/889/cw/en/job/533931/junior-software-engineer-fullstack",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
@@ -425,11 +398,11 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-43a62fed82e9a15a",
-   "company": "Vistex Asia-Pacific Private Ltd.",
-   "title": "Associate Software Engineer GTMS",
-   "location": "TS, India",
-   "url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=786b5ac8-0dda-45da-9757-85615e4655e0&postingId=c16032e2-1ddc-42cf-aec5-d7b4bf7c8c32",
+   "uid": "indeed:in-4f3846c2063d7f31",
+   "company": "Flight Centre Travel Group",
+   "title": "Junior Software Engineer - Fullstack",
+   "location": "UP, India",
+   "url": "https://careers.pageuppeople.com/889/cw/en/job/533931/junior-software-engineer-fullstack",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
@@ -477,19 +450,6 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-188a808cdc2b1955",
-   "company": "Lumea",
-   "title": "Backend Developer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=188a808cdc2b1955",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
    "uid": "indeed:in-bebee75223191327",
    "company": "Radware",
    "title": "Software Engineer",
@@ -503,11 +463,11 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-87d66d75b784c67f",
-   "company": "Hexagon",
-   "title": "Software Engineer",
-   "location": "TS, India",
-   "url": "https://careers.hchi.hexagon.com/job/Software-Engineer/3172-en_US",
+   "uid": "indeed:in-f4c419f6f987df69",
+   "company": "Harman",
+   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
+   "location": "KA, India",
+   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
@@ -516,11 +476,50 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "indeed:in-f4c419f6f987df69",
-   "company": "Harman",
-   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
-   "location": "KA, India",
-   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
+   "uid": "indeed:in-6d612cd6f0697bab",
+   "company": "Vinod medical systems pvt ltd.",
+   "title": "Software Developer",
+   "location": "CT, India",
+   "url": "https://in.indeed.com/viewjob?jk=6d612cd6f0697bab",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed"
+  },
+  {
+   "uid": "indeed:in-43a62fed82e9a15a",
+   "company": "Vistex Asia-Pacific Private Ltd.",
+   "title": "Associate Software Engineer GTMS",
+   "location": "TS, India",
+   "url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=786b5ac8-0dda-45da-9757-85615e4655e0&postingId=c16032e2-1ddc-42cf-aec5-d7b4bf7c8c32",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed"
+  },
+  {
+   "uid": "indeed:in-188a808cdc2b1955",
+   "company": "Lumea",
+   "title": "Backend Developer",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=188a808cdc2b1955",
+   "source": "indeed",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:indeed"
+  },
+  {
+   "uid": "indeed:in-87d66d75b784c67f",
+   "company": "Hexagon",
+   "title": "Software Engineer",
+   "location": "TS, India",
+   "url": "https://careers.hchi.hexagon.com/job/Software-Engineer/3172-en_US",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
