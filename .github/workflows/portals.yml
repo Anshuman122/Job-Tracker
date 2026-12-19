@@ -41,8 +41,10 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
-        run: python -m crawler run --only portals
+        # LinkedIn and Glassdoor block GitHub's servers; your PC crawls those
+        # (scripts/windows/local-portals.ps1 via Task Scheduler).
+        run: python -m crawler run --only portals --sites indeed,naukri
 
       - name: Commit data if it changed
         run: |
-          bash .github/scripts/commit-data.sh portals "data: update portal jobs"
+          bash .github/scripts/commit-data.sh portals "data: update portal jobs" --sites indeed,naukri

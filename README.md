@@ -28,8 +28,8 @@ GitHub Actions ─┬─ careers.yml (har 15 min) ─┐
 | --- | --- |
 | Indeed | ✅ sabse reliable |
 | Naukri | ✅ |
-| Glassdoor | ✅ |
-| LinkedIn | ⚠️ chalta hai, par aksar block (HTTP 429) karta hai; tab us run me skip hota hai |
+| Glassdoor | ⚠️ GitHub se block (403); tumhare PC se chalta hai (setup step 4) |
+| LinkedIn | ⚠️ GitHub se block; tumhare PC se chalta hai (setup step 4), kabhi-kabhi wahan bhi 429 |
 | Google Jobs | ❌ abhi data nahi de raha |
 
 Portals [JobSpy](https://github.com/speedyapply/JobSpy) se bina login padhe jaate hain. Har search sirf pichhle `hours_old` ghante ke jobs laati hai, isliye portal jobs dashboard pe `keep_days` din tak rehte hain. Same job career page aur portal dono pe ho to sirf career page wala dikhta hai. Do portals pe ho to ek hi dikhta hai (LinkedIn > Naukri > Indeed > Glassdoor).
@@ -89,6 +89,32 @@ Tip: company ke careers page pe kisi job pe click karo. Agar link `boards.greenh
 
 Dashboard `data/jobs.json` seedha GitHub se padhta hai, isliye har crawl pe Render redeploy nahi hota.
 
+### 4. LinkedIn + Glassdoor tumhare PC se (optional, ₹0)
+
+GitHub ke servers ko LinkedIn aur Glassdoor block kar dete hain, isliye GitHub sirf Indeed + Naukri crawl karta hai. LinkedIn + Glassdoor ke liye tumhara PC **Windows Task Scheduler** se har 3 ghante crawl karke data GitHub pe push kar sakta hai.
+
+Task Scheduler Windows ka built-in "alarm clock" hai: set time pe program apne aap chala deta hai.
+
+```powershell
+# install (har 3 ghante; -EveryHours 2 bhi de sakte ho)
+powershell -ExecutionPolicy Bypass -File scripts\windows\install-task.ps1
+
+# abhi turant ek baar chalao
+Start-ScheduledTask -TaskPath "\JobTracker\" -TaskName "JobTracker-Portals"
+
+# hatao
+powershell -ExecutionPolicy Bypass -File scripts\windows\uninstall-task.ps1
+```
+
+- Task tumhare project folder ko nahi chhoota: `%LOCALAPPDATA%\JobTracker\repo` me apni alag copy pe kaam karta hai.
+- Sirf tab chalta hai jab tum PC pe logged in ho. PC band/sleep tha to wapas on hote hi chal jaata hai.
+- Logs: `%LOCALAPPDATA%\JobTracker\logs\`
+- Telegram alerts PC se bhi chahiye to `%LOCALAPPDATA%\JobTracker\secrets.env` banao:
+  ```
+  TELEGRAM_BOT_TOKEN=...
+  TELEGRAM_CHAT_ID=...
+  ```
+
 ## Local pe chalana
 
 ```bash
@@ -122,7 +148,8 @@ crawler/
 site/                          ← dashboard (HTML/CSS/JS)
 data/                          ← jobs.json, detected.json (bot update karta hai)
 .github/workflows/careers.yml  ← career pages, har 15 min
-.github/workflows/portals.yml  ← job portals, har 2 ghante
+.github/workflows/portals.yml  ← Indeed + Naukri, har 2 ghante
+scripts/windows/               ← LinkedIn + Glassdoor PC se (Task Scheduler)
 ```
 
 ## Rules

@@ -77,11 +77,17 @@ class Crawl:
                 else:
                     self.ok(c.name, c.ats, all_jobs, matched)
 
-    def portals(self) -> None:
+    def portals(self, only_sites: list[str] | None = None) -> None:
         from .portals.jobspy_source import fetch_site
 
+        sites = list(self.profile.portals.sites)
+        if only_sites:
+            skipped = [s for s in only_sites if s not in sites]
+            if skipped:
+                print(f"  (--sites {skipped} profile.yaml ke portals.sites me nahi hain, skip)")
+            sites = [s for s in sites if s in only_sites]
         # One portal at a time, politely; LinkedIn last because it blocks the most.
-        sites = sorted(self.profile.portals.sites, key=lambda s: s == "linkedin")
+        sites.sort(key=lambda s: s == "linkedin")
         for site in sites:
             group = group_for(site)
             try:
@@ -92,7 +98,9 @@ class Crawl:
                 self.ok(group, "portal", all_jobs, _filter(all_jobs, self.profile))
 
 
-def crawl(send_alerts: bool = True, dry_run: bool = False, scope: str = "all") -> int:
+def crawl(
+    send_alerts: bool = True, dry_run: bool = False, scope: str = "all", sites: list[str] | None = None
+) -> int:
     if scope not in SCOPES:
         raise ValueError(f"scope must be one of {SCOPES}")
     started = time.monotonic()
@@ -114,7 +122,7 @@ def crawl(send_alerts: bool = True, dry_run: bool = False, scope: str = "all") -
 
     if scope in ("all", "portals"):
         if profile.portals.sites:
-            run.portals()
+            run.portals(sites)
         else:
             print("  (profile.yaml me portals.sites khaali hai, portals skip)")
 

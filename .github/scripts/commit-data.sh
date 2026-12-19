@@ -3,10 +3,12 @@
 # start again from the latest main and redo the merge, instead of fighting a
 # rebase conflict in jobs.json. The redo runs without alerts: they were sent already.
 #
-# usage: commit-data.sh <careers|portals> "<commit message>"
+# usage: commit-data.sh <careers|portals> "<commit message>" [extra crawler args...]
 set -u
 scope="$1"
 message="$2"
+shift 2
+extra=("$@")
 
 git config user.name "job-tracker-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -25,7 +27,7 @@ for attempt in 1 2 3; do
   echo "Push rejected (main moved). Redoing the merge on the latest main..."
   git fetch -q origin main
   git reset -q --hard origin/main
-  python -m crawler run --only "$scope" --no-notify || true
+  python -m crawler run --only "$scope" --no-notify "${extra[@]}" || true
 done
 
 echo "Could not push after 3 attempts"
