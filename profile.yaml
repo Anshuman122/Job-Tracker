@@ -46,3 +46,16 @@ max_age_days: 60
 # Workday / SmartRecruiters jaise bade boards pe ye words search hote hain.
 # Khaali chhodo to upar wale roles use honge.
 search_terms: []
+
+# Job portals (bina login). Har 2 ghante check hote hain.
+portals:
+  # linkedin | indeed | naukri | glassdoor | google  (google abhi data nahi de raha)
+  sites: [indeed, naukri, glassdoor, linkedin]
+  # Portal pe kis jagah search karna hai (har location x har search term = ek search).
+  locations: [India]
+  country: India          # Indeed / Glassdoor ka country
+  hours_old: 24           # sirf pichhle 24 ghante me post hue jobs
+  results_per_search: 30
+  keep_days: 14           # portal ke jobs dashboard pe kitne din rahein
+  # Portal pe kya search karna hai. Khaali = upar wale roles.
+  search_terms: []

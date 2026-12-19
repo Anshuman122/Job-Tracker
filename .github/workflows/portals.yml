@@ -1,0 +1,57 @@
+name: Crawl job portals
+
+on:
+  schedule:
+    - cron: "7 */2 * * *"    # every 2 hours; more often only gets us blocked
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - profile.yaml
+      - crawler/portals/**
+
+permissions:
+  contents: write
+
+# Same group as the career-page crawl, so the two never push data/ at the same time.
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Crawl portals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+        run: python -m crawler run --only portals
+
+      - name: Commit data if it changed
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "data: update portal jobs"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

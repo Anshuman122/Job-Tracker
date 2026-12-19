@@ -1,11 +1,21 @@
-"""Keeps data/jobs.json: the matching open jobs, with when we first saw each one."""
+"""Keeps data/jobs.json: the matching open jobs, with when we first saw each one.
+
+Jobs belong to a *group*: what was crawled to find them.
+- a company (career page): each crawl returns its FULL job list, so a job that
+  disappears is closed.
+- a portal ("portal:linkedin"...): each search returns only RECENT jobs, so jobs
+  that are not returned again stay for `keep_days` after we first saw them.
+Groups not crawled in this run (e.g. portals during a career-page run) are left as they are.
+"""
 from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from .dedupe import dedupe
+from .matcher import parse_date
 from .models import Job
 
 
@@ -22,11 +32,12 @@ class MergeResult:
         return bool(self.new or self.closed or self.updated) or self.first_run
 
 
-def load(path: Path) -> list[Job] | None:
+def load(path: Path) -> tuple[list[Job] | None, dict]:
+    """Returns (jobs, per-group stats). jobs is None when the file doesn't exist yet."""
     if not path.exists():
-        return None
+        return None, {}
     raw = json.loads(path.read_text(encoding="utf-8"))
-    return [Job.from_dict(d) for d in raw.get("jobs", [])]
+    return [Job.from_dict(d) for d in raw.get("jobs", [])], raw.get("companies") or {}
 
 
 def _sort_key(job: Job):
@@ -35,28 +46,26 @@ def _sort_key(job: Job):
 
 def merge(
     previous: list[Job] | None,
-    fresh_by_company: dict[str, list[Job]],
-    failed_companies: set[str],
-    active_companies: set[str],
+    fresh_by_group: dict[str, list[Job]],
+    failed_groups: set[str],
+    active_groups: set[str],
+    incremental_groups: set[str] | frozenset = frozenset(),
+    keep_days: int = 14,
     now: datetime | None = None,
 ) -> MergeResult:
-    """Combine last run's jobs with this run's.
-
-    - companies fetched OK: their job list is replaced by the fresh one
-    - companies that failed this run: keep their old jobs (don't mark closed)
-    - companies removed from companies.yaml: dropped
-    """
-    stamp = (now or datetime.now(timezone.utc)).isoformat(timespec="seconds")
+    now = now or datetime.now(timezone.utc)
+    stamp = now.isoformat(timespec="seconds")
     first_run = previous is None
     prev = {j.uid: j for j in previous or []}
 
     out: dict[str, Job] = {}
     new: list[Job] = []
     updated = 0
-    for company, jobs in fresh_by_company.items():
+    for group, jobs in fresh_by_group.items():
         for job in jobs:
             if job.uid in out:
                 continue
+            job.group = job.group or group
             old = prev.get(job.uid)
             job.first_seen = old.first_seen if old and old.first_seen else stamp
             if old and old.posted_at:
@@ -68,13 +77,28 @@ def merge(
                 updated += 1
             out[job.uid] = job
 
+    expiry = now - timedelta(days=keep_days)
     for job in prev.values():
-        if job.uid not in out and job.company in failed_companies and job.company in active_companies:
+        if job.uid in out:
+            continue
+        group = job.group_key
+        if group not in active_groups:
+            continue  # removed from config
+        if group in incremental_groups:
+            seen = parse_date(job.first_seen)
+            if seen is not None and seen < expiry:
+                continue  # portal job older than keep_days
             out[job.uid] = job
+        elif group in fresh_by_group and group not in failed_groups:
+            continue  # career page crawled fine and the job is gone: closed
+        else:
+            out[job.uid] = job  # failed or not crawled this run: keep
 
-    closed = [j for uid, j in prev.items() if uid not in out]
-    jobs = sorted(out.values(), key=_sort_key, reverse=True)
-    return MergeResult(jobs=jobs, new=[] if first_run else new, closed=closed, first_run=first_run, updated=updated)
+    final = dedupe(sorted(out.values(), key=_sort_key, reverse=True))
+    final_ids = {j.uid for j in final}
+    closed = [j for uid, j in prev.items() if uid not in final_ids]
+    new = [j for j in new if j.uid in final_ids]
+    return MergeResult(jobs=final, new=[] if first_run else new, closed=closed, first_run=first_run, updated=updated)
 
 
 def save(path: Path, result: MergeResult, stats: dict) -> None:

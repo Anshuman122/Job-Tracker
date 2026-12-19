@@ -1,4 +1,4 @@
-"""One crawl: resolve each company's ATS, fetch its jobs, filter, merge, alert."""
+"""One crawl: career pages and/or job portals -> filter -> merge -> save -> alert."""
 from __future__ import annotations
 
 import time
@@ -10,10 +10,12 @@ from .config import DATA_DIR, load_companies, load_profile
 from .detect import DetectCache
 from .matcher import matches
 from .models import Company, Job, Profile
+from .portals import group_for
 
 JOBS_FILE = DATA_DIR / "jobs.json"
 DETECT_FILE = DATA_DIR / "detected.json"
 MAX_WORKERS = 6
+SCOPES = ("all", "careers", "portals")
 
 
 def resolve(companies: list[Company], cache: DetectCache) -> tuple[list[Company], list[Company]]:
@@ -36,54 +38,110 @@ def resolve(companies: list[Company], cache: DetectCache) -> tuple[list[Company]
     return ready, unsupported
 
 
-def _crawl_one(company: Company, profile: Profile) -> tuple[list[Job], list[Job]]:
-    jobs = ADAPTERS[company.ats](company, profile)
-    return jobs, [j for j in jobs if j.url and matches(profile, j)]
+def _filter(jobs: list[Job], profile: Profile) -> list[Job]:
+    return [j for j in jobs if j.url and matches(profile, j)]
 
 
-def crawl(send_alerts: bool = True, dry_run: bool = False) -> int:
+class Crawl:
+    def __init__(self, profile: Profile):
+        self.profile = profile
+        self.fresh: dict[str, list[Job]] = {}
+        self.failed: set[str] = set()
+        self.stats: dict[str, dict] = {}
+
+    def ok(self, group: str, kind: str, all_jobs: list[Job], matched: list[Job]) -> None:
+        for j in matched:
+            j.group = group
+        self.fresh[group] = matched
+        self.stats[group] = {"ats": kind, "ok": True, "fetched": len(all_jobs), "matched": len(matched)}
+        print(f"  ✓ {group:<26} {kind:<16} {len(all_jobs):>5} jobs, {len(matched):>4} match")
+
+    def fail(self, group: str, kind: str, exc: Exception) -> None:
+        self.failed.add(group)
+        self.stats[group] = {"ats": kind, "ok": False, "error": str(exc)[:200]}
+        print(f"  ✗ {group:<26} {kind:<16} ERROR {str(exc)[:160]}")
+
+    def careers(self, ready: list[Company]) -> None:
+        def one(c: Company):
+            jobs = ADAPTERS[c.ats](c, self.profile)
+            return jobs, _filter(jobs, self.profile)
+
+        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+            futures = {pool.submit(one, c): c for c in ready}
+            for fut in as_completed(futures):
+                c = futures[fut]
+                try:
+                    all_jobs, matched = fut.result()
+                except Exception as exc:  # one broken company must not stop the rest
+                    self.fail(c.name, c.ats, exc)
+                else:
+                    self.ok(c.name, c.ats, all_jobs, matched)
+
+    def portals(self) -> None:
+        from .portals.jobspy_source import fetch_site
+
+        # One portal at a time, politely; LinkedIn last because it blocks the most.
+        sites = sorted(self.profile.portals.sites, key=lambda s: s == "linkedin")
+        for site in sites:
+            group = group_for(site)
+            try:
+                all_jobs = fetch_site(site, self.profile)
+            except Exception as exc:
+                self.fail(group, "portal", exc)
+            else:
+                self.ok(group, "portal", all_jobs, _filter(all_jobs, self.profile))
+
+
+def crawl(send_alerts: bool = True, dry_run: bool = False, scope: str = "all") -> int:
+    if scope not in SCOPES:
+        raise ValueError(f"scope must be one of {SCOPES}")
     started = time.monotonic()
     profile = load_profile()
     companies = load_companies()
+    portal_groups = {group_for(s) for s in profile.portals.sites}
+    active_groups = {c.name for c in companies} | portal_groups
+
+    run = Crawl(profile)
+    unsupported: list[Company] = []
     cache = DetectCache(DETECT_FILE)
-    ready, unsupported = resolve(companies, cache)
 
-    fresh: dict[str, list[Job]] = {}
-    failed: set[str] = set()
-    stats: dict[str, dict] = {}
+    if scope in ("all", "careers"):
+        ready, unsupported = resolve(companies, cache)
+        run.careers(ready)
+        for c in unsupported:
+            run.stats[c.name] = {"ats": None, "ok": False, "error": "hiring system pehchana nahi gaya (custom site)"}
+            print(f"  ? {c.name:<26} {'unknown':<16} custom site, abhi support nahi: {c.careers_url}")
 
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-        futures = {pool.submit(_crawl_one, c, profile): c for c in ready}
-        for fut in as_completed(futures):
-            c = futures[fut]
-            try:
-                all_jobs, matched = fut.result()
-            except Exception as exc:  # one broken company must not stop the rest
-                failed.add(c.name)
-                stats[c.name] = {"ats": c.ats, "ok": False, "error": str(exc)[:200]}
-                print(f"  ✗ {c.name:<24} {c.ats:<16} ERROR {exc}")
-                continue
-            fresh[c.name] = matched
-            stats[c.name] = {"ats": c.ats, "ok": True, "fetched": len(all_jobs), "matched": len(matched)}
-            print(f"  ✓ {c.name:<24} {c.ats:<16} {len(all_jobs):>5} jobs, {len(matched):>4} match")
+    if scope in ("all", "portals"):
+        if profile.portals.sites:
+            run.portals()
+        else:
+            print("  (profile.yaml me portals.sites khaali hai, portals skip)")
 
-    for c in unsupported:
-        stats[c.name] = {"ats": None, "ok": False, "error": "hiring system pehchana nahi gaya (custom site)"}
-        print(f"  ? {c.name:<24} {'unknown':<16} custom site, abhi support nahi: {c.careers_url}")
-
-    previous = store.load(JOBS_FILE)
-    result = store.merge(previous, fresh, failed, {c.name for c in companies})
+    previous, old_stats = store.load(JOBS_FILE)
+    result = store.merge(
+        previous,
+        run.fresh,
+        run.failed,
+        active_groups,
+        incremental_groups=portal_groups,
+        keep_days=profile.portals.keep_days,
+    )
 
     print(
-        f"\n{len(result.jobs)} matching jobs | {len(result.new)} new | {len(result.closed)} closed | "
-        f"{len(failed)} failed | {len(unsupported)} unsupported | {time.monotonic() - started:.0f}s"
+        f"\n{len(result.jobs)} matching jobs | {len(result.new)} new | {len(result.closed)} gone | "
+        f"{len(run.failed)} failed | {len(unsupported)} unsupported | {time.monotonic() - started:.0f}s"
     )
     if dry_run:
-        for j in result.new[:20]:
-            print(f"  NEW  {j.company}: {j.title} [{j.location}] {j.url}")
+        for j in result.new[:30]:
+            print(f"  NEW  [{j.source}] {j.company}: {j.title} [{j.location}] {j.url}")
         return 0
 
-    if result.changed:
+    stats = {k: v for k, v in old_stats.items() if k in active_groups}
+    stats.update(run.stats)
+    # Job counts move every run; only a change in health (ok/failing) is worth a commit.
+    health = lambda s: {k: bool(v.get("ok")) for k, v in s.items()}  # noqa: E731
+    if result.changed or health(stats) != health(old_stats):
         store.save(JOBS_FILE, result, dict(sorted(stats.items())))
         print(f"Saved {JOBS_FILE.relative_to(DATA_DIR.parent)}")
     else:
@@ -95,4 +153,5 @@ def crawl(send_alerts: bool = True, dry_run: bool = False) -> int:
     elif result.first_run:
         print("Pehla run: alerts skip kiye (warna saare purane jobs ek saath aa jaate).")
 
-    return 1 if ready and len(failed) == len(ready) else 0
+    attempted = len(run.fresh) + len(run.failed)
+    return 1 if attempted and len(run.failed) == attempted else 0

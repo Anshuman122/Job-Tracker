@@ -2,6 +2,8 @@
   "use strict";
 
   var STATUS_KEY = "jt.status.v1";
+  var PORTALS = ["linkedin", "indeed", "naukri", "glassdoor", "google"];
+  var isPortal = function (job) { return PORTALS.indexOf(job.source) !== -1; };
   var DAY = 24 * 60 * 60 * 1000;
   var PAGE = 200;
 
@@ -60,12 +62,17 @@
     return !isNaN(t) && Date.now() - t < DAY;
   }
 
-  function fillSelect(select, values, label) {
+  function fillSelect(select, values, label, extra) {
     var keep = select.value;
     select.innerHTML = "";
     select.appendChild(el("option", { value: "", text: label }));
+    var allowed = values.slice();
+    (extra || []).forEach(function (o) {
+      select.appendChild(el("option", { value: o[0], text: o[1] }));
+      allowed.push(o[0]);
+    });
     values.forEach(function (v) { select.appendChild(el("option", { value: v, text: v })); });
-    select.value = values.indexOf(keep) !== -1 ? keep : "";
+    select.value = allowed.indexOf(keep) !== -1 ? keep : "";
   }
 
   function filtered() {
@@ -78,7 +85,9 @@
       if (state.view === "all" && st === "hidden") return false;
       if (state.view !== "all" && st !== state.view) return false;
       if (company && job.company !== company) return false;
-      if (source && job.source !== source) return false;
+      if (source === "@careers" && isPortal(job)) return false;
+      else if (source === "@portals" && !isPortal(job)) return false;
+      else if (source && source.charAt(0) !== "@" && job.source !== source) return false;
       if (onlyNew && !isNew(job)) return false;
       if (q) {
         var hay = (job.title + " " + job.company + " " + (job.location || "") + " " + (job.department || "")).toLowerCase();
@@ -170,7 +179,8 @@
           return Array.from(new Set(data.jobs.map(function (j) { return j[key]; }).filter(Boolean))).sort();
         };
         fillSelect($("company"), uniq("company"), "Sab companies");
-        fillSelect($("source"), uniq("source"), "Sab sources");
+        fillSelect($("source"), uniq("source"), "Sab sources",
+          [["@careers", "Career pages (official)"], ["@portals", "Job portals"]]);
         showMeta(data);
         render();
       })

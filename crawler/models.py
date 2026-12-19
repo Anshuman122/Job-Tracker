@@ -16,6 +16,17 @@ class Company:
 
 
 @dataclass
+class PortalSettings:
+    sites: list[str] = field(default_factory=list)
+    locations: list[str] = field(default_factory=lambda: ["India"])
+    country: str = "India"          # Indeed / Glassdoor country
+    hours_old: int = 24             # only jobs posted in the last N hours
+    results_per_search: int = 30
+    keep_days: int = 14             # portal jobs stay on the dashboard this long
+    search_terms: list[str] = field(default_factory=list)
+
+
+@dataclass
 class Profile:
     roles: list[str] = field(default_factory=list)
     exclude: list[str] = field(default_factory=list)
@@ -23,11 +34,16 @@ class Profile:
     remote_ok: bool = True
     max_age_days: int = 0
     search_terms: list[str] = field(default_factory=list)
+    portals: PortalSettings = field(default_factory=PortalSettings)
 
     @property
     def terms(self) -> list[str]:
         """Words to type into search boxes of large boards (Workday, SmartRecruiters)."""
         return self.search_terms or self.roles
+
+    @property
+    def portal_terms(self) -> list[str]:
+        return self.portals.search_terms or self.terms
 
 
 @dataclass
@@ -42,6 +58,11 @@ class Job:
     remote: bool | None = None
     department: str | None = None
     first_seen: str | None = None  # set by the store
+    group: str | None = None       # what was crawled to find it: company name, or "portal:<site>"
+
+    @property
+    def group_key(self) -> str:
+        return self.group or self.company
 
     def to_dict(self) -> dict:
         return asdict(self)

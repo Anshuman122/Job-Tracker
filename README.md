@@ -1,14 +1,15 @@
 # Job Tracker
 
-Personal job tracker. Tumhari target companies ke **official career pages** har 15 minute check karta hai, tumhare role se match hone wale jobs ek dashboard pe dikhata hai, aur naye jobs ka **Telegram alert** bhejta hai. Kharcha: ₹0.
+Personal job tracker. Tumhari target companies ke **official career pages** (har 15 minute) aur **job portals** jaise LinkedIn, Indeed, Naukri, Glassdoor (har 2 ghante) check karta hai. Tumhare role se match hone wale jobs ek dashboard pe dikhata hai aur naye jobs ka **Telegram alert** bhejta hai. Kharcha: ₹0.
 
 ```
 companies.yaml + profile.yaml
         │
         ▼
-GitHub Actions (har 15 min) ──► data/jobs.json ──► Dashboard (Render static site)
-        │                                            [Apply →] official job page
-        └──► Telegram alert (naye jobs)
+GitHub Actions ─┬─ careers.yml (har 15 min) ─┐
+                └─ portals.yml (har 2 ghante) ┴─► data/jobs.json ──► Dashboard (Render static site)
+                                                       │              [Apply →] job page
+                                                       └──► Telegram alert (naye jobs)
 ```
 
 ## Kya support hai
@@ -21,14 +22,23 @@ GitHub Actions (har 15 min) ──► data/jobs.json ──► Dashboard (Render
 | SmartRecruiters | `jobs.smartrecruiters.com/BoschGroup` | ✅ |
 | Workday | `nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite` | ✅ |
 | Custom career sites | `careers.infosys.com` | ⏳ next phase |
-| Job portals (LinkedIn, Indeed, Naukri…) | | ⏳ next phase |
 | Hiring posts (Telegram, Reddit, HN) | | ⏳ next phase |
+
+| Job portal | Status |
+| --- | --- |
+| Indeed | ✅ sabse reliable |
+| Naukri | ✅ |
+| Glassdoor | ✅ |
+| LinkedIn | ⚠️ chalta hai, par aksar block (HTTP 429) karta hai; tab us run me skip hota hai |
+| Google Jobs | ❌ abhi data nahi de raha |
+
+Portals [JobSpy](https://github.com/speedyapply/JobSpy) se bina login padhe jaate hain. Har search sirf pichhle `hours_old` ghante ke jobs laati hai, isliye portal jobs dashboard pe `keep_days` din tak rehte hain. Same job career page aur portal dono pe ho to sirf career page wala dikhta hai. Do portals pe ho to ek hi dikhta hai (LinkedIn > Naukri > Indeed > Glassdoor).
 
 ## Roz ka use
 
 Sirf do files edit karni hain:
 
-- **`profile.yaml`**: roles, exclude words, locations, remote, max age.
+- **`profile.yaml`**: roles, exclude words, locations, remote, max age, aur `portals:` (kaunse portals, kahan search karna hai).
 - **`companies.yaml`**: company ka naam aur careers URL.
 
 GitHub pe edit karke commit karo, crawler apne aap chal jayega.
@@ -88,6 +98,8 @@ pip install -r requirements.txt
 
 python -m crawler run --dry-run   # sirf dikhao, kuch save mat karo
 python -m crawler run --no-notify # crawl + data/jobs.json save
+python -m crawler run --only careers   # sirf career pages
+python -m crawler run --only portals   # sirf job portals
 python -m crawler telegram-test   # Telegram setup check (env vars chahiye)
 python -m pytest -q               # tests
 
@@ -100,6 +112,8 @@ python -m http.server 8000        # phir kholo http://localhost:8000/site/
 companies.yaml, profile.yaml   ← tumhari settings
 crawler/
   careers/                     ← greenhouse, lever, ashby, smartrecruiters, workday
+  portals/                     ← LinkedIn, Indeed, Naukri, Glassdoor (JobSpy)
+  dedupe.py                    ← same job alag sources se aaye to ek hi dikhe
   detect.py                    ← URL/page se hiring system pehchanna
   matcher.py                   ← profile se filter (title, location, age)
   store.py                     ← data/jobs.json, naye/closed jobs
@@ -107,12 +121,14 @@ crawler/
   run.py, __main__.py          ← CLI
 site/                          ← dashboard (HTML/CSS/JS)
 data/                          ← jobs.json, detected.json (bot update karta hai)
-.github/workflows/careers.yml  ← schedule
+.github/workflows/careers.yml  ← career pages, har 15 min
+.github/workflows/portals.yml  ← job portals, har 2 ghante
 ```
 
 ## Rules
 
-- Sirf official public APIs / career pages. Kisi site pe login nahi.
-- Har site pe requests ke beech delay.
+- Career pages ke liye official public APIs. Portals sirf bina login ke public search pages se, tumhara account kabhi use nahi hota.
+- Har site pe requests ke beech delay; portal block kare to us run me wahin ruk jaata hai.
+- Portals ki terms scraping ko mana karti hain: volume kam rakho, sirf personal use.
 - Repo me sirf title, company, location, link save hote hain, job description nahi.
 - Secrets sirf GitHub Secrets me.

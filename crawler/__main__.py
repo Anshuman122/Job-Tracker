@@ -1,6 +1,8 @@
 """CLI.
 
-    python -m crawler run              # crawl + save + Telegram alerts
+    python -m crawler run              # crawl everything + save + Telegram alerts
+    python -m crawler run --only careers   # only official career pages
+    python -m crawler run --only portals   # only LinkedIn / Indeed / Naukri / Glassdoor
     python -m crawler run --dry-run    # crawl and print, change nothing
     python -m crawler detect <url>...  # which hiring system a careers URL uses
     python -m crawler telegram-test    # send a test message
@@ -22,6 +24,10 @@ def main(argv: list[str] | None = None) -> int:
     p_run = sub.add_parser("run", help="crawl all companies")
     p_run.add_argument("--no-notify", action="store_true", help="don't send Telegram alerts")
     p_run.add_argument("--dry-run", action="store_true", help="print results, don't write files or alert")
+    p_run.add_argument(
+        "--only", choices=["all", "careers", "portals"], default="all",
+        help="careers = official career pages, portals = LinkedIn/Indeed/Naukri/Glassdoor",
+    )
 
     p_det = sub.add_parser("detect", help="detect the hiring system of careers URLs")
     p_det.add_argument("urls", nargs="+")
@@ -33,7 +39,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "run":
         from .run import crawl
 
-        return crawl(send_alerts=not args.no_notify, dry_run=args.dry_run)
+        return crawl(send_alerts=not args.no_notify, dry_run=args.dry_run, scope=args.only)
 
     if args.cmd == "detect":
         for url in args.urls:
