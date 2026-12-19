@@ -9,6 +9,7 @@ on:
     paths:
       - profile.yaml
       - crawler/portals/**
+      - .github/**
 
 permissions:
   contents: write
@@ -43,4 +44,5 @@ jobs:
         run: python -m crawler run --only portals
 
       - name: Commit data if it changed
-        run: bash .github/scripts/commit-data.sh portals "data: update portal jobs"
+        run: |
+          bash .github/scripts/commit-data.sh portals "data: update portal jobs"
