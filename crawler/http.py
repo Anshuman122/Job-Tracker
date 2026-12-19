@@ -13,12 +13,24 @@ USER_AGENT = (
 )
 TIMEOUT = 30
 MIN_GAP_PER_HOST = 0.5  # seconds between two requests to the same host
+# All Workday tenants (<tenant>.wdN.myworkdayjobs.com) share one rate limit per IP,
+# and GitHub's runner IPs hit it fast, so they are throttled as a single host.
+SHARED_HOSTS = {"myworkdayjobs.com": 1.0}
+COOLDOWN_AFTER_429 = 20.0  # seconds every request to that host waits after a 429
 
 _session = requests.Session()
 _session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json, text/html;q=0.9"})
 _last_hit: dict[str, float] = {}
 _host_locks: dict[str, threading.Lock] = {}
 _registry_lock = threading.Lock()
+
+
+def throttle_key(url: str) -> tuple[str, float]:
+    host = urlparse(url).netloc.lower()
+    for shared, gap in SHARED_HOSTS.items():
+        if host == shared or host.endswith("." + shared):
+            return shared, gap
+    return host, MIN_GAP_PER_HOST
 
 
 class HttpError(Exception):
@@ -29,14 +41,21 @@ class HttpError(Exception):
 
 
 def _wait_turn(url: str) -> None:
-    host = urlparse(url).netloc
+    key, min_gap = throttle_key(url)
     with _registry_lock:
-        lock = _host_locks.setdefault(host, threading.Lock())
+        lock = _host_locks.setdefault(key, threading.Lock())
     with lock:
-        gap = time.monotonic() - _last_hit.get(host, 0.0)
-        if gap < MIN_GAP_PER_HOST:
-            time.sleep(MIN_GAP_PER_HOST - gap)
-        _last_hit[host] = time.monotonic()
+        gap = time.monotonic() - _last_hit.get(key, 0.0)
+        if gap < min_gap:
+            time.sleep(min_gap - gap)
+        _last_hit[key] = time.monotonic()
+
+
+def _cool_down(url: str) -> None:
+    """After a 429, make every thread wait before the next request to that host."""
+    key, _ = throttle_key(url)
+    with _registry_lock:
+        _last_hit[key] = max(_last_hit.get(key, 0.0), time.monotonic() + COOLDOWN_AFTER_429)
 
 
 def request(method: str, url: str, *, retries: int = 3, **kwargs) -> requests.Response:
@@ -49,7 +68,11 @@ def request(method: str, url: str, *, retries: int = 3, **kwargs) -> requests.Re
         except requests.RequestException as exc:
             last_exc = exc
         else:
-            if resp.status_code == 429 or resp.status_code >= 500:
+            if resp.status_code == 429:
+                last_exc = HttpError(resp.status_code, url)
+                _cool_down(url)
+                continue
+            if resp.status_code >= 500:
                 last_exc = HttpError(resp.status_code, url)
             elif resp.status_code >= 400:
                 raise HttpError(resp.status_code, url)

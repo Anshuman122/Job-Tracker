@@ -14,8 +14,23 @@ from .portals import group_for
 
 JOBS_FILE = DATA_DIR / "jobs.json"
 DETECT_FILE = DATA_DIR / "detected.json"
-MAX_WORKERS = 6
+MAX_WORKERS = 12
 SCOPES = ("all", "careers", "portals", "posts")
+# Workday rate-limits per IP across all its tenants, so each run crawls only a share of
+# the Workday companies; the rest keep their last jobs until their turn (~every hour).
+WORKDAY_PER_RUN = 40
+RUN_EVERY_SECONDS = 15 * 60  # the careers workflow's cron interval
+
+
+def workday_turn(ready: list[Company], now: float | None = None) -> tuple[list[Company], list[Company]]:
+    """Split companies into (crawl now, wait for a later run). Non-Workday ones always crawl."""
+    workday = sorted((c for c in ready if c.ats == "workday"), key=lambda c: c.name.lower())
+    slots = max(1, -(-len(workday) // WORKDAY_PER_RUN))
+    if slots == 1:
+        return ready, []
+    slot = int((time.time() if now is None else now) // RUN_EVERY_SECONDS) % slots
+    later = {c.name for i, c in enumerate(workday) if i % slots != slot}
+    return [c for c in ready if c.name not in later], [c for c in ready if c.name in later]
 
 
 def resolve(companies: list[Company], cache: DetectCache) -> tuple[list[Company], list[Company]]:
@@ -146,6 +161,10 @@ def crawl(
 
     if scope in ("all", "careers"):
         ready, unsupported = resolve(companies, cache)
+        ready, later = workday_turn(ready)
+        if later:
+            print(f"  (Workday: is run me {sum(c.ats == 'workday' for c in ready)} companies, "
+                  f"baaki {len(later)} agle runs me, purane jobs tab tak rahenge)")
         run.careers(ready)
         for c in unsupported:
             run.stats[c.name] = {"ats": None, "ok": False, "error": "hiring system pehchana nahi gaya (custom site)"}

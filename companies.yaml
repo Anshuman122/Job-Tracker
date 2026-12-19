@@ -50,14 +50,17 @@ companies:
   - {name: "Unacademy", careers_url: "https://jobs.smartrecruiters.com/unacademy"}
   - {name: "Vegrow", careers_url: "https://jobs.smartrecruiters.com/vegrow"}
 
-  # ---------- India: SaaS, AI, dev tools, data (19) ----------
+  # ---------- India: SaaS, AI, dev tools, data (23) ----------
   - {name: "100ms", careers_url: "https://jobs.lever.co/100ms"}
   - {name: "Atlan", careers_url: "https://jobs.ashbyhq.com/atlan"}
   - {name: "Bolna", careers_url: "https://jobs.ashbyhq.com/bolna"}
+  - {name: "CloudSEK", careers_url: "https://job-boards.greenhouse.io/cloudsek"}
   - {name: "Composio", careers_url: "https://jobs.ashbyhq.com/composio"}
   - {name: "Druva", careers_url: "https://job-boards.greenhouse.io/druva"}
+  - {name: "Ema", careers_url: "https://jobs.ashbyhq.com/ema"}
   - {name: "Freshworks", careers_url: "https://jobs.smartrecruiters.com/freshworks"}
   - {name: "Hevo Data", careers_url: "https://jobs.lever.co/hevodata"}
+  - {name: "HighRadius", careers_url: "https://job-boards.greenhouse.io/highradius"}
   - {name: "Loop Health", careers_url: "https://jobs.smartrecruiters.com/loophealth"}
   - {name: "Lumos Labs", careers_url: "https://jobs.ashbyhq.com/lumos"}
   - {name: "MindTickle", careers_url: "https://jobs.lever.co/mindtickle"}
@@ -68,47 +71,70 @@ companies:
   - {name: "Sauce Labs", careers_url: "https://job-boards.greenhouse.io/saucelabs"}
   - {name: "Sigmoid", careers_url: "https://job-boards.greenhouse.io/sigmoid"}
   - {name: "Signoz", careers_url: "https://jobs.ashbyhq.com/signoz"}
+  - {name: "Smallest AI", careers_url: "https://jobs.ashbyhq.com/smallest"}
   - {name: "Zenoti", careers_url: "https://job-boards.greenhouse.io/zenoti"}
   - {name: "Zinier", careers_url: "https://job-boards.greenhouse.io/zinier"}
 
-  # ---------- Global MNCs, banks, GCCs, IT services (Workday / SmartRecruiters) (120) ----------
+  # ---------- Global MNCs, banks, GCCs, IT services (Workday / SmartRecruiters) (174) ----------
+  - {name: "3M", careers_url: "https://3m.wd1.myworkdayjobs.com/Search"}
   - {name: "Abbott", careers_url: "https://abbott.wd5.myworkdayjobs.com/abbottcareers"}
   - {name: "Accenture", careers_url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"}
+  - {name: "Addepar", careers_url: "https://job-boards.greenhouse.io/addepar1"}
   - {name: "Adobe", careers_url: "https://adobe.wd5.myworkdayjobs.com/external_experienced"}
+  - {name: "Agilent", careers_url: "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers"}
   - {name: "Agoda", careers_url: "https://job-boards.greenhouse.io/agoda"}
   - {name: "AIG", careers_url: "https://aig.wd1.myworkdayjobs.com/aig"}
+  - {name: "Air Liquide", careers_url: "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer"}
   - {name: "Airbus", careers_url: "https://ag.wd3.myworkdayjobs.com/Airbus"}
   - {name: "Allstate", careers_url: "https://allstate.wd5.myworkdayjobs.com/allstate_careers"}
+  - {name: "AlphaSense", careers_url: "https://job-boards.greenhouse.io/alphasense"}
   - {name: "Ameriprise", careers_url: "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise"}
+  - {name: "Amgen", careers_url: "https://amgen.wd1.myworkdayjobs.com/Careers"}
   - {name: "Analog Devices", careers_url: "https://analogdevices.wd1.myworkdayjobs.com/External"}
   - {name: "Applied Materials", careers_url: "https://amat.wd1.myworkdayjobs.com/External"}
   - {name: "Aptiv", careers_url: "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS"}
   - {name: "AstraZeneca", careers_url: "https://astrazeneca.wd3.myworkdayjobs.com/Careers"}
   - {name: "Autodesk", careers_url: "https://autodesk.wd1.myworkdayjobs.com/Ext"}
+  - {name: "Baker Hughes", careers_url: "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes"}
   - {name: "Barclays", careers_url: "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays"}
   - {name: "Baxter", careers_url: "https://baxter.wd1.myworkdayjobs.com/baxter"}
+  - {name: "BD", careers_url: "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_INDIA"}
   - {name: "BlackRock", careers_url: "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"}
+  - {name: "BMO", careers_url: "https://bmo.wd3.myworkdayjobs.com/External"}
   - {name: "Boeing", careers_url: "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS"}
+  - {name: "BorgWarner", careers_url: "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers"}
   - {name: "Bosch", careers_url: "https://jobs.smartrecruiters.com/BoschGroup"}
+  - {name: "Bristol Myers Squibb", careers_url: "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS"}
   - {name: "Broadcom", careers_url: "https://broadcom.wd1.myworkdayjobs.com/External_Career"}
   - {name: "Broadridge", careers_url: "https://broadridge.wd5.myworkdayjobs.com/Careers"}
   - {name: "Cadence", careers_url: "https://cadence.wd1.myworkdayjobs.com/External_Careers"}
   - {name: "Cardinal Health", careers_url: "https://cardinalhealth.wd1.myworkdayjobs.com/EXT"}
+  - {name: "Carrier", careers_url: "https://carrier.wd5.myworkdayjobs.com/jobs"}
+  - {name: "Carta", careers_url: "https://job-boards.greenhouse.io/carta"}
   - {name: "Caterpillar", careers_url: "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers"}
+  - {name: "Centene", careers_url: "https://centene.wd5.myworkdayjobs.com/Centene_External"}
   - {name: "Chevron", careers_url: "https://chevron.wd5.myworkdayjobs.com/jobs"}
   - {name: "Chewy", careers_url: "https://chewy.wd5.myworkdayjobs.com/External"}
+  - {name: "CIBC", careers_url: "https://cibc.wd3.myworkdayjobs.com/search"}
   - {name: "Ciena", careers_url: "https://ciena.wd5.myworkdayjobs.com/Careers"}
   - {name: "Cigna", careers_url: "https://cigna.wd5.myworkdayjobs.com/cignacareers"}
+  - {name: "Cisco", careers_url: "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers"}
   - {name: "Citi", careers_url: "https://citi.wd5.myworkdayjobs.com/2"}
+  - {name: "Clarivate", careers_url: "https://clarivate.wd3.myworkdayjobs.com/Clarivate_Careers"}
+  - {name: "Clearwater Analytics", careers_url: "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers"}
   - {name: "Coca-Cola", careers_url: "https://coke.wd1.myworkdayjobs.com/coca-cola-careers"}
   - {name: "Coinbase", careers_url: "https://job-boards.greenhouse.io/coinbase"}
   - {name: "Commonwealth Bank", careers_url: "https://cba.wd3.myworkdayjobs.com/Private_Ad"}
+  - {name: "Corteva", careers_url: "https://corteva.wd5.myworkdayjobs.com/Corteva"}
   - {name: "CrowdStrike", careers_url: "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"}
   - {name: "CVS Health", careers_url: "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers"}
+  - {name: "Danaher", careers_url: "https://danaher.wd1.myworkdayjobs.com/DanaherJobs"}
   - {name: "Databricks", careers_url: "https://job-boards.greenhouse.io/databricks"}
   - {name: "Deutsche Bank", careers_url: "https://db.wd3.myworkdayjobs.com/DBWebsite"}
   - {name: "Diageo", careers_url: "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers"}
   - {name: "Disney", careers_url: "https://disney.wd5.myworkdayjobs.com/disneycareer"}
+  - {name: "Dow", careers_url: "https://dow.wd1.myworkdayjobs.com/ExternalCareers"}
+  - {name: "DuPont", careers_url: "https://dupont.wd5.myworkdayjobs.com/Jobs"}
   - {name: "DXC Technology", careers_url: "https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs"}
   - {name: "eBay", careers_url: "https://ebay.wd5.myworkdayjobs.com/apply"}
   - {name: "Elevance Health", careers_url: "https://elevancehealth.wd1.myworkdayjobs.com/ANT"}
@@ -118,29 +144,49 @@ companies:
   - {name: "Experian", careers_url: "https://jobs.smartrecruiters.com/Experian"}
   - {name: "F5", careers_url: "https://ffive.wd5.myworkdayjobs.com/f5jobs"}
   - {name: "Fidelity Investments", careers_url: "https://fmr.wd1.myworkdayjobs.com/FidelityCareers"}
+  - {name: "Finastra", careers_url: "https://finastra.wd3.myworkdayjobs.com/FINC"}
   - {name: "FIS", careers_url: "https://fis.wd5.myworkdayjobs.com/SearchJobs"}
   - {name: "Fiserv", careers_url: "https://fiserv.wd5.myworkdayjobs.com/EXT"}
+  - {name: "Flex", careers_url: "https://flextronics.wd1.myworkdayjobs.com/Careers"}
   - {name: "Gartner", careers_url: "https://gartner.wd5.myworkdayjobs.com/EXT"}
   - {name: "GE Aerospace", careers_url: "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite"}
   - {name: "GE HealthCare", careers_url: "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite"}
   - {name: "GE Vernova", careers_url: "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"}
   - {name: "General Motors", careers_url: "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM"}
+  - {name: "Gilead", careers_url: "https://gilead.wd1.myworkdayjobs.com/gileadcareers"}
   - {name: "Global Payments", careers_url: "https://tsys.wd1.myworkdayjobs.com/TSYS"}
+  - {name: "GlobalFoundries", careers_url: "https://globalfoundries.wd1.myworkdayjobs.com/External"}
+  - {name: "Goodyear", careers_url: "https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers"}
   - {name: "GSK", careers_url: "https://gsk.wd5.myworkdayjobs.com/GSKCareers"}
+  - {name: "Hitachi", careers_url: "https://hitachi.wd1.myworkdayjobs.com/hitachi"}
   - {name: "Home Depot", careers_url: "https://homedepot.wd5.myworkdayjobs.com/CareerDepot"}
   - {name: "HP", careers_url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite"}
   - {name: "HPE (Hewlett Packard Enterprise)", careers_url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe"}
   - {name: "Hudson River Trading", careers_url: "https://job-boards.greenhouse.io/wehrtyou"}
+  - {name: "Humana", careers_url: "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site"}
+  - {name: "Illumina", careers_url: "https://illumina.wd1.myworkdayjobs.com/illumina-careers"}
   - {name: "IMC Trading", careers_url: "https://job-boards.greenhouse.io/imc"}
   - {name: "Intel", careers_url: "https://intel.wd1.myworkdayjobs.com/External"}
   - {name: "Invesco", careers_url: "https://invesco.wd1.myworkdayjobs.com/IVZ"}
+  - {name: "Jabil", careers_url: "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers"}
+  - {name: "JLL", careers_url: "https://jll.wd1.myworkdayjobs.com/jllcareers"}
+  - {name: "Johnson & Johnson", careers_url: "https://jj.wd5.myworkdayjobs.com/JJ"}
   - {name: "Johnson Controls", careers_url: "https://jci.wd5.myworkdayjobs.com/JCI"}
   - {name: "Jump Trading", careers_url: "https://job-boards.greenhouse.io/jumptrading"}
+  - {name: "Kimberly-Clark", careers_url: "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL"}
   - {name: "KLA", careers_url: "https://kla.wd1.myworkdayjobs.com/Search"}
+  - {name: "Kraft Heinz", careers_url: "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers"}
+  - {name: "Labcorp", careers_url: "https://labcorp.wd1.myworkdayjobs.com/External"}
+  - {name: "Levi Strauss", careers_url: "https://levistraussandco.wd5.myworkdayjobs.com/External"}
   - {name: "Lloyds Banking Group", careers_url: "https://lbg.wd3.myworkdayjobs.com/LBG_Careers"}
+  - {name: "Logitech", careers_url: "https://logitech.wd5.myworkdayjobs.com/Logitech"}
   - {name: "London Stock Exchange Group", careers_url: "https://lseg.wd3.myworkdayjobs.com/Careers"}
   - {name: "Lowe's", careers_url: "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS"}
+  - {name: "LPL Financial", careers_url: "https://lplfinancial.wd1.myworkdayjobs.com/External"}
   - {name: "Maersk", careers_url: "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers"}
+  - {name: "Magna", careers_url: "https://magna.wd3.myworkdayjobs.com/Magna"}
+  - {name: "Manulife", careers_url: "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"}
+  - {name: "Mars", careers_url: "https://mars.wd3.myworkdayjobs.com/External"}
   - {name: "Marvell", careers_url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers"}
   - {name: "Mastercard", careers_url: "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"}
   - {name: "McKesson", careers_url: "https://mckesson.wd3.myworkdayjobs.com/External_Careers"}
@@ -149,6 +195,8 @@ companies:
   - {name: "Mondelez", careers_url: "https://mdlz.wd3.myworkdayjobs.com/External"}
   - {name: "Morgan Stanley", careers_url: "https://ms.wd5.myworkdayjobs.com/External"}
   - {name: "Motorola Solutions", careers_url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers"}
+  - {name: "MSD", careers_url: "https://msd.wd5.myworkdayjobs.com/SearchJobs"}
+  - {name: "MUFG", careers_url: "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers"}
   - {name: "Nasdaq", careers_url: "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site"}
   - {name: "Nike", careers_url: "https://nike.wd1.myworkdayjobs.com/nke"}
   - {name: "Northern Trust", careers_url: "https://ntrs.wd1.myworkdayjobs.com/northerntrust"}
@@ -160,9 +208,12 @@ companies:
   - {name: "PNC", careers_url: "https://pnc.wd5.myworkdayjobs.com/External"}
   - {name: "Procter & Gamble", careers_url: "https://pg.wd5.myworkdayjobs.com/1000"}
   - {name: "Prudential", careers_url: "https://pru.wd5.myworkdayjobs.com/Careers"}
+  - {name: "Raymond James", careers_url: "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers"}
   - {name: "Red Hat", careers_url: "https://redhat.wd5.myworkdayjobs.com/jobs"}
+  - {name: "ResMed", careers_url: "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers"}
   - {name: "Rockwell Automation", careers_url: "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation"}
   - {name: "Rolls-Royce", careers_url: "https://rollsroyce.wd3.myworkdayjobs.com/professional"}
+  - {name: "RTX", careers_url: "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway"}
   - {name: "S&P Global", careers_url: "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"}
   - {name: "Sabre", careers_url: "https://sabre.wd1.myworkdayjobs.com/SabreJobs"}
   - {name: "Salesforce", careers_url: "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"}
@@ -175,7 +226,11 @@ companies:
   - {name: "SS&C", careers_url: "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies"}
   - {name: "State Street", careers_url: "https://statestreet.wd1.myworkdayjobs.com/Global"}
   - {name: "Stripe", careers_url: "https://job-boards.greenhouse.io/stripe"}
+  - {name: "Stryker", careers_url: "https://stryker.wd1.myworkdayjobs.com/StrykerCareers"}
+  - {name: "Sun Life", careers_url: "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"}
   - {name: "Target", careers_url: "https://target.wd5.myworkdayjobs.com/targetcareers"}
+  - {name: "TD Bank", careers_url: "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers"}
+  - {name: "Thermo Fisher", careers_url: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers"}
   - {name: "Thomson Reuters", careers_url: "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"}
   - {name: "Tower Research", careers_url: "https://job-boards.greenhouse.io/towerresearchcapital"}
   - {name: "TransUnion", careers_url: "https://transunion.wd5.myworkdayjobs.com/TransUnion"}
@@ -186,14 +241,17 @@ companies:
   - {name: "Unilever", careers_url: "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals"}
   - {name: "Unisys", careers_url: "https://unisys.wd5.myworkdayjobs.com/External"}
   - {name: "US Bank", careers_url: "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers"}
+  - {name: "Valeo", careers_url: "https://valeo.wd3.myworkdayjobs.com/valeo_jobs"}
   - {name: "Vanguard", careers_url: "https://vanguard.wd5.myworkdayjobs.com/vanguard_external"}
+  - {name: "Visa", careers_url: "https://visa.wd5.myworkdayjobs.com/Visa"}
   - {name: "Warner Bros Discovery", careers_url: "https://warnerbros.wd5.myworkdayjobs.com/global"}
   - {name: "Wells Fargo", careers_url: "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs"}
   - {name: "Workday", careers_url: "https://workday.wd5.myworkdayjobs.com/Workday"}
   - {name: "WorldQuant", careers_url: "https://job-boards.greenhouse.io/worldquant"}
+  - {name: "Xylem", careers_url: "https://xylem.wd5.myworkdayjobs.com/xylem-careers"}
   - {name: "Zoom", careers_url: "https://zoom.wd5.myworkdayjobs.com/Zoom"}
 
-  # ---------- Global tech, AI, SaaS, startups (Greenhouse / Lever / Ashby) (236) ----------
+  # ---------- Global tech, AI, SaaS, crypto, startups (Greenhouse / Lever / Ashby) (306) ----------
   - {name: "1Password", careers_url: "https://jobs.ashbyhq.com/1password"}
   - {name: "2U (edX)", careers_url: "https://job-boards.greenhouse.io/2u"}
   - {name: "Abridge", careers_url: "https://jobs.ashbyhq.com/abridge"}
@@ -203,35 +261,48 @@ companies:
   - {name: "Airbnb", careers_url: "https://job-boards.greenhouse.io/airbnb"}
   - {name: "Airbyte", careers_url: "https://jobs.ashbyhq.com/airbyte"}
   - {name: "Airtable", careers_url: "https://job-boards.greenhouse.io/airtable"}
+  - {name: "Alchemy", careers_url: "https://jobs.ashbyhq.com/alchemy"}
   - {name: "Algolia", careers_url: "https://job-boards.greenhouse.io/algolia"}
   - {name: "Amplitude", careers_url: "https://jobs.ashbyhq.com/amplitude"}
+  - {name: "Anaplan", careers_url: "https://job-boards.greenhouse.io/anaplan"}
+  - {name: "Anchorage Digital", careers_url: "https://jobs.lever.co/anchorage"}
   - {name: "Anduril", careers_url: "https://job-boards.greenhouse.io/andurilindustries"}
+  - {name: "Animoca Brands", careers_url: "https://jobs.lever.co/animocabrands"}
   - {name: "Anthropic", careers_url: "https://job-boards.greenhouse.io/anthropic"}
   - {name: "Anyscale", careers_url: "https://jobs.ashbyhq.com/anyscale"}
   - {name: "Apollo.io", careers_url: "https://jobs.ashbyhq.com/apollo"}
+  - {name: "Appcues", careers_url: "https://jobs.ashbyhq.com/appcues"}
   - {name: "Appian", careers_url: "https://job-boards.greenhouse.io/appian"}
   - {name: "AppLovin", careers_url: "https://job-boards.greenhouse.io/applovin"}
   - {name: "AppsFlyer", careers_url: "https://job-boards.greenhouse.io/appsflyer"}
+  - {name: "Aptos Labs", careers_url: "https://job-boards.greenhouse.io/aptoslabs"}
   - {name: "Arize AI", careers_url: "https://job-boards.greenhouse.io/arizeai"}
+  - {name: "Articulate", careers_url: "https://jobs.lever.co/articulate"}
   - {name: "Asana", careers_url: "https://job-boards.greenhouse.io/asana"}
   - {name: "Astronomer", careers_url: "https://jobs.ashbyhq.com/astronomer"}
   - {name: "AT&T", careers_url: "https://att.wd1.myworkdayjobs.com/ATTGeneral"}
+  - {name: "Ava Labs", careers_url: "https://jobs.ashbyhq.com/ava-labs"}
   - {name: "Babbel", careers_url: "https://jobs.ashbyhq.com/babbel"}
   - {name: "Backblaze", careers_url: "https://job-boards.greenhouse.io/backblaze"}
+  - {name: "Baseten", careers_url: "https://jobs.ashbyhq.com/baseten"}
   - {name: "Benchling", careers_url: "https://jobs.ashbyhq.com/benchling"}
   - {name: "Bird", careers_url: "https://job-boards.greenhouse.io/bird"}
+  - {name: "BitGo", careers_url: "https://job-boards.greenhouse.io/bitgo"}
   - {name: "Bitwarden", careers_url: "https://job-boards.greenhouse.io/bitwarden"}
   - {name: "Block (Square, Cash App)", careers_url: "https://job-boards.greenhouse.io/block"}
+  - {name: "Blockdaemon", careers_url: "https://jobs.ashbyhq.com/blockdaemon"}
   - {name: "Branch", careers_url: "https://job-boards.greenhouse.io/branch"}
   - {name: "Brave", careers_url: "https://job-boards.greenhouse.io/brave"}
   - {name: "Braze", careers_url: "https://job-boards.greenhouse.io/braze"}
   - {name: "Buffer", careers_url: "https://jobs.ashbyhq.com/buffer"}
+  - {name: "Bybit", careers_url: "https://job-boards.greenhouse.io/bybit"}
   - {name: "Calendly", careers_url: "https://job-boards.greenhouse.io/calendly"}
   - {name: "Calm", careers_url: "https://job-boards.greenhouse.io/calm"}
   - {name: "Carvana", careers_url: "https://job-boards.greenhouse.io/carvana"}
   - {name: "Celonis", careers_url: "https://job-boards.greenhouse.io/celonis"}
   - {name: "Cerebras", careers_url: "https://jobs.ashbyhq.com/cerebras"}
   - {name: "Chime", careers_url: "https://job-boards.greenhouse.io/chime"}
+  - {name: "Circle", careers_url: "https://jobs.ashbyhq.com/circle"}
   - {name: "CircleCI", careers_url: "https://job-boards.greenhouse.io/circleci"}
   - {name: "Clerk", careers_url: "https://jobs.ashbyhq.com/clerk"}
   - {name: "ClickHouse", careers_url: "https://jobs.ashbyhq.com/clickhouse"}
@@ -239,28 +310,39 @@ companies:
   - {name: "Cloudflare", careers_url: "https://job-boards.greenhouse.io/cloudflare"}
   - {name: "CME Group", careers_url: "https://cmegroup.wd1.myworkdayjobs.com/cme_careers"}
   - {name: "Cockroach Labs", careers_url: "https://job-boards.greenhouse.io/cockroachlabs"}
+  - {name: "Coder", careers_url: "https://jobs.ashbyhq.com/coder"}
   - {name: "Cognition", careers_url: "https://jobs.ashbyhq.com/cognition"}
   - {name: "Cohere", careers_url: "https://jobs.ashbyhq.com/cohere"}
+  - {name: "ConsenSys (MetaMask)", careers_url: "https://job-boards.greenhouse.io/consensys"}
   - {name: "Contentsquare", careers_url: "https://jobs.lever.co/contentsquare"}
   - {name: "CoreWeave", careers_url: "https://job-boards.greenhouse.io/coreweave"}
+  - {name: "Coupa", careers_url: "https://jobs.lever.co/coupa"}
   - {name: "Coupang", careers_url: "https://job-boards.greenhouse.io/coupang"}
   - {name: "Crusoe", careers_url: "https://jobs.ashbyhq.com/crusoe"}
   - {name: "Customer.io", careers_url: "https://job-boards.greenhouse.io/customerio"}
   - {name: "Datadog", careers_url: "https://job-boards.greenhouse.io/datadog"}
   - {name: "Decagon", careers_url: "https://jobs.ashbyhq.com/decagon"}
+  - {name: "Deepgram", careers_url: "https://jobs.ashbyhq.com/deepgram"}
   - {name: "Deliveroo", careers_url: "https://job-boards.greenhouse.io/deliveroo"}
   - {name: "Descript", careers_url: "https://job-boards.greenhouse.io/descript"}
   - {name: "Dialpad", careers_url: "https://job-boards.greenhouse.io/dialpad"}
   - {name: "Discord", careers_url: "https://job-boards.greenhouse.io/discord"}
   - {name: "Docker", careers_url: "https://jobs.ashbyhq.com/docker"}
   - {name: "DoorDash", careers_url: "https://job-boards.greenhouse.io/doordashusa"}
+  - {name: "Dovetail", careers_url: "https://jobs.ashbyhq.com/dovetail"}
   - {name: "Drata", careers_url: "https://jobs.ashbyhq.com/drata"}
   - {name: "Dropbox", careers_url: "https://job-boards.greenhouse.io/dropbox"}
+  - {name: "Dune", careers_url: "https://jobs.ashbyhq.com/dune"}
   - {name: "Duolingo", careers_url: "https://job-boards.greenhouse.io/duolingo"}
+  - {name: "E2B", careers_url: "https://jobs.ashbyhq.com/e2b"}
+  - {name: "EBANX", careers_url: "https://job-boards.greenhouse.io/ebanx"}
+  - {name: "Eigen Labs", careers_url: "https://jobs.ashbyhq.com/eigen-labs"}
   - {name: "Elastic", careers_url: "https://job-boards.greenhouse.io/elastic"}
   - {name: "ElevenLabs", careers_url: "https://jobs.ashbyhq.com/elevenlabs"}
+  - {name: "Exa", careers_url: "https://jobs.ashbyhq.com/exa"}
   - {name: "Fastly", careers_url: "https://job-boards.greenhouse.io/fastly"}
   - {name: "Figma", careers_url: "https://job-boards.greenhouse.io/figma"}
+  - {name: "Firecrawl", careers_url: "https://jobs.ashbyhq.com/firecrawl"}
   - {name: "Fireworks AI", careers_url: "https://jobs.ashbyhq.com/fireworks"}
   - {name: "Five9", careers_url: "https://job-boards.greenhouse.io/five9"}
   - {name: "Fivetran", careers_url: "https://job-boards.greenhouse.io/fivetran"}
@@ -269,13 +351,22 @@ companies:
   - {name: "Fly.io", careers_url: "https://jobs.lever.co/fly"}
   - {name: "FourKites", careers_url: "https://job-boards.greenhouse.io/fourkites"}
   - {name: "FullStory", careers_url: "https://jobs.ashbyhq.com/fullstory"}
+  - {name: "Gainsight", careers_url: "https://jobs.ashbyhq.com/gainsight"}
   - {name: "Galileo", careers_url: "https://job-boards.greenhouse.io/galileo"}
+  - {name: "Gemini", careers_url: "https://job-boards.greenhouse.io/gemini"}
   - {name: "GitLab", careers_url: "https://job-boards.greenhouse.io/gitlab"}
+  - {name: "Glean", careers_url: "https://job-boards.greenhouse.io/gleanwork"}
+  - {name: "GOAT", careers_url: "https://job-boards.greenhouse.io/goatgroup"}
+  - {name: "Gong", careers_url: "https://job-boards.greenhouse.io/gongio"}
+  - {name: "Gopuff", careers_url: "https://jobs.lever.co/gopuff"}
+  - {name: "Gorgias", careers_url: "https://jobs.ashbyhq.com/gorgias"}
   - {name: "Grafana Labs", careers_url: "https://job-boards.greenhouse.io/grafanalabs"}
   - {name: "Graphcore", careers_url: "https://job-boards.greenhouse.io/graphcore"}
   - {name: "Gusto", careers_url: "https://job-boards.greenhouse.io/gusto"}
   - {name: "Hackerrank", careers_url: "https://job-boards.greenhouse.io/hackerrank"}
+  - {name: "Harness", careers_url: "https://job-boards.greenhouse.io/harnessinc"}
   - {name: "Harvey", careers_url: "https://jobs.ashbyhq.com/harvey"}
+  - {name: "Help Scout", careers_url: "https://jobs.ashbyhq.com/helpscout"}
   - {name: "Hightouch", careers_url: "https://jobs.ashbyhq.com/hightouch"}
   - {name: "Hims & Hers", careers_url: "https://jobs.ashbyhq.com/hims-and-hers"}
   - {name: "Hinge Health", careers_url: "https://jobs.ashbyhq.com/hinge-health"}
@@ -292,14 +383,18 @@ companies:
   - {name: "Karat", careers_url: "https://job-boards.greenhouse.io/karat"}
   - {name: "Khan Academy", careers_url: "https://job-boards.greenhouse.io/khanacademy"}
   - {name: "Kickstarter", careers_url: "https://job-boards.greenhouse.io/kickstarter"}
+  - {name: "Kiwi", careers_url: "https://jobs.ashbyhq.com/kiwi"}
   - {name: "Komodo Health", careers_url: "https://job-boards.greenhouse.io/komodohealth"}
   - {name: "Kong", careers_url: "https://jobs.ashbyhq.com/kong"}
+  - {name: "Kraken", careers_url: "https://jobs.ashbyhq.com/kraken.com"}
   - {name: "Labelbox", careers_url: "https://job-boards.greenhouse.io/labelbox"}
   - {name: "Lambda", careers_url: "https://jobs.ashbyhq.com/lambda"}
   - {name: "LangChain", careers_url: "https://jobs.ashbyhq.com/langchain"}
   - {name: "Later", careers_url: "https://job-boards.greenhouse.io/later"}
   - {name: "Lattice", careers_url: "https://job-boards.greenhouse.io/lattice"}
   - {name: "LaunchDarkly", careers_url: "https://job-boards.greenhouse.io/launchdarkly"}
+  - {name: "LayerZero", careers_url: "https://jobs.ashbyhq.com/layerzerolabs"}
+  - {name: "Ledger", careers_url: "https://jobs.ashbyhq.com/ledger"}
   - {name: "Liftoff", careers_url: "https://job-boards.greenhouse.io/liftoff"}
   - {name: "Lightning AI", careers_url: "https://job-boards.greenhouse.io/lightningai"}
   - {name: "Linear", careers_url: "https://jobs.ashbyhq.com/linear"}
@@ -307,7 +402,9 @@ companies:
   - {name: "LlamaIndex", careers_url: "https://jobs.ashbyhq.com/llamaindex"}
   - {name: "Lyft", careers_url: "https://job-boards.greenhouse.io/lyft"}
   - {name: "Lyra Health", careers_url: "https://jobs.lever.co/lyrahealth"}
+  - {name: "M-KOPA", careers_url: "https://jobs.ashbyhq.com/m-kopa"}
   - {name: "Marsh McLennan (Oliver Wyman, Mercer)", careers_url: "https://mmc.wd1.myworkdayjobs.com/MMC"}
+  - {name: "Matter Labs", careers_url: "https://jobs.ashbyhq.com/matter-labs"}
   - {name: "Mendix", careers_url: "https://jobs.lever.co/mendix"}
   - {name: "Midjourney", careers_url: "https://jobs.ashbyhq.com/midjourney"}
   - {name: "MinIO", careers_url: "https://job-boards.greenhouse.io/minio"}
@@ -316,8 +413,10 @@ companies:
   - {name: "Modern Health", careers_url: "https://job-boards.greenhouse.io/modernhealth"}
   - {name: "Mollie", careers_url: "https://jobs.ashbyhq.com/mollie"}
   - {name: "MongoDB", careers_url: "https://job-boards.greenhouse.io/mongodb"}
+  - {name: "Moniepoint", careers_url: "https://job-boards.greenhouse.io/moniepoint"}
   - {name: "Monzo", careers_url: "https://job-boards.greenhouse.io/monzo"}
   - {name: "Mozilla", careers_url: "https://job-boards.greenhouse.io/mozilla"}
+  - {name: "Mysten Labs", careers_url: "https://jobs.ashbyhq.com/mystenlabs"}
   - {name: "Nebius", careers_url: "https://job-boards.greenhouse.io/nebius"}
   - {name: "Neon", careers_url: "https://jobs.lever.co/neon"}
   - {name: "Netlify", careers_url: "https://job-boards.greenhouse.io/netlify"}
@@ -326,10 +425,15 @@ companies:
   - {name: "Nextdoor", careers_url: "https://job-boards.greenhouse.io/nextdoor"}
   - {name: "Nextiva", careers_url: "https://job-boards.greenhouse.io/nextiva"}
   - {name: "NICE", careers_url: "https://job-boards.greenhouse.io/nice"}
+  - {name: "Nium", careers_url: "https://jobs.lever.co/nium"}
   - {name: "Notion", careers_url: "https://jobs.ashbyhq.com/notion"}
+  - {name: "Nubank", careers_url: "https://jobs.ashbyhq.com/nubank"}
+  - {name: "Offchain Labs", careers_url: "https://jobs.lever.co/offchainlabs"}
   - {name: "Okta", careers_url: "https://job-boards.greenhouse.io/okta"}
+  - {name: "OKX", careers_url: "https://job-boards.greenhouse.io/okx"}
   - {name: "Omada Health", careers_url: "https://job-boards.greenhouse.io/omadahealth"}
   - {name: "OpenAI", careers_url: "https://jobs.ashbyhq.com/openai"}
+  - {name: "Optimism", careers_url: "https://jobs.ashbyhq.com/oplabs"}
   - {name: "Orca Security", careers_url: "https://job-boards.greenhouse.io/orcasecurity"}
   - {name: "Oscar Health", careers_url: "https://job-boards.greenhouse.io/oscar"}
   - {name: "Oura", careers_url: "https://job-boards.greenhouse.io/oura"}
@@ -337,13 +441,20 @@ companies:
   - {name: "Outschool", careers_url: "https://jobs.ashbyhq.com/outschool"}
   - {name: "Oyster", careers_url: "https://jobs.ashbyhq.com/oyster"}
   - {name: "PagerDuty", careers_url: "https://job-boards.greenhouse.io/pagerduty"}
+  - {name: "Paxos", careers_url: "https://jobs.ashbyhq.com/paxos"}
   - {name: "Payoneer", careers_url: "https://job-boards.greenhouse.io/payoneer"}
+  - {name: "Pendo", careers_url: "https://job-boards.greenhouse.io/pendo"}
+  - {name: "People.ai", careers_url: "https://jobs.lever.co/people-ai"}
   - {name: "Perplexity", careers_url: "https://jobs.ashbyhq.com/perplexity"}
+  - {name: "Phantom", careers_url: "https://jobs.ashbyhq.com/phantom"}
   - {name: "Pinecone", careers_url: "https://jobs.ashbyhq.com/pinecone"}
   - {name: "Pinterest", careers_url: "https://job-boards.greenhouse.io/pinterest"}
   - {name: "Plaid", careers_url: "https://jobs.ashbyhq.com/plaid"}
   - {name: "PlanetScale", careers_url: "https://job-boards.greenhouse.io/planetscale"}
   - {name: "Poolside", careers_url: "https://jobs.ashbyhq.com/poolside"}
+  - {name: "Poshmark", careers_url: "https://jobs.ashbyhq.com/poshmark"}
+  - {name: "PostHog", careers_url: "https://jobs.ashbyhq.com/posthog"}
+  - {name: "Postscript", careers_url: "https://job-boards.greenhouse.io/postscript"}
   - {name: "Prefect", careers_url: "https://jobs.ashbyhq.com/prefect"}
   - {name: "Preply", careers_url: "https://jobs.ashbyhq.com/preply"}
   - {name: "project44", careers_url: "https://job-boards.greenhouse.io/project44"}
@@ -359,11 +470,14 @@ companies:
   - {name: "RELX (Elsevier, LexisNexis)", careers_url: "https://relx.wd3.myworkdayjobs.com/relx"}
   - {name: "Render", careers_url: "https://jobs.ashbyhq.com/render"}
   - {name: "Replit", careers_url: "https://jobs.ashbyhq.com/replit"}
+  - {name: "Rev", careers_url: "https://jobs.ashbyhq.com/rev"}
   - {name: "Ro", careers_url: "https://jobs.lever.co/ro"}
   - {name: "Roblox", careers_url: "https://job-boards.greenhouse.io/roblox"}
+  - {name: "Roboflow", careers_url: "https://jobs.ashbyhq.com/roboflow"}
   - {name: "Rockstar Games", careers_url: "https://job-boards.greenhouse.io/rockstargames"}
   - {name: "Rubrik", careers_url: "https://job-boards.greenhouse.io/rubrik"}
   - {name: "Runway", careers_url: "https://jobs.ashbyhq.com/runway"}
+  - {name: "Safe", careers_url: "https://jobs.lever.co/safe"}
   - {name: "Salesloft", careers_url: "https://job-boards.greenhouse.io/salesloft"}
   - {name: "SambaNova", careers_url: "https://job-boards.greenhouse.io/sambanovasystems"}
   - {name: "Samsara", careers_url: "https://job-boards.greenhouse.io/samsara"}
@@ -372,6 +486,7 @@ companies:
   - {name: "Secureframe", careers_url: "https://jobs.ashbyhq.com/secureframe"}
   - {name: "Sentry", careers_url: "https://jobs.ashbyhq.com/sentry"}
   - {name: "Sierra", careers_url: "https://jobs.ashbyhq.com/sierra"}
+  - {name: "Simpplr", careers_url: "https://job-boards.greenhouse.io/simpplr"}
   - {name: "SingleStore", careers_url: "https://job-boards.greenhouse.io/singlestore"}
   - {name: "Smartsheet", careers_url: "https://job-boards.greenhouse.io/smartsheet"}
   - {name: "Snap", careers_url: "https://snapchat.wd1.myworkdayjobs.com/snap"}
@@ -379,9 +494,12 @@ companies:
   - {name: "Snyk", careers_url: "https://jobs.ashbyhq.com/snyk"}
   - {name: "Sonar", careers_url: "https://jobs.lever.co/sonarsource"}
   - {name: "SpaceX", careers_url: "https://job-boards.greenhouse.io/spacex"}
+  - {name: "Speechmatics", careers_url: "https://jobs.ashbyhq.com/speechmatics"}
   - {name: "Sprout Social", careers_url: "https://job-boards.greenhouse.io/sproutsocial"}
   - {name: "Stability AI", careers_url: "https://job-boards.greenhouse.io/stabilityai"}
+  - {name: "StackBlitz (Bolt.new)", careers_url: "https://job-boards.greenhouse.io/stackblitz"}
   - {name: "Starburst", careers_url: "https://job-boards.greenhouse.io/starburst"}
+  - {name: "StockX", careers_url: "https://job-boards.greenhouse.io/stockx"}
   - {name: "Storyblok", careers_url: "https://job-boards.greenhouse.io/storyblok"}
   - {name: "Strava", careers_url: "https://jobs.ashbyhq.com/strava"}
   - {name: "Sumo Logic", careers_url: "https://job-boards.greenhouse.io/sumologic"}
@@ -392,36 +510,45 @@ companies:
   - {name: "T-Mobile", careers_url: "https://tmobile.wd1.myworkdayjobs.com/External"}
   - {name: "Taboola", careers_url: "https://job-boards.greenhouse.io/taboola"}
   - {name: "Tailscale", careers_url: "https://job-boards.greenhouse.io/tailscale"}
+  - {name: "Tamara", careers_url: "https://job-boards.greenhouse.io/tamara"}
   - {name: "TaskRabbit", careers_url: "https://job-boards.greenhouse.io/taskrabbit"}
+  - {name: "Tavily", careers_url: "https://job-boards.greenhouse.io/tavily"}
   - {name: "Temporal", careers_url: "https://jobs.ashbyhq.com/temporal"}
   - {name: "Tines", careers_url: "https://job-boards.greenhouse.io/tines"}
   - {name: "Toast", careers_url: "https://job-boards.greenhouse.io/toast"}
   - {name: "Together AI", careers_url: "https://job-boards.greenhouse.io/togetherai"}
+  - {name: "Too Good To Go", careers_url: "https://jobs.ashbyhq.com/toogoodtogo"}
   - {name: "Toptal", careers_url: "https://jobs.lever.co/toptal"}
   - {name: "Trimble", careers_url: "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers"}
   - {name: "Turing", careers_url: "https://job-boards.greenhouse.io/turing"}
   - {name: "Twilio", careers_url: "https://job-boards.greenhouse.io/twilio"}
+  - {name: "Typeface", careers_url: "https://job-boards.greenhouse.io/typeface"}
   - {name: "Typeform", careers_url: "https://job-boards.greenhouse.io/typeform"}
   - {name: "Udacity", careers_url: "https://job-boards.greenhouse.io/udacity"}
   - {name: "UiPath", careers_url: "https://jobs.ashbyhq.com/uipath"}
+  - {name: "Uniswap Labs", careers_url: "https://jobs.ashbyhq.com/uniswap"}
   - {name: "Unstructured", careers_url: "https://jobs.ashbyhq.com/unstructured"}
   - {name: "Upwork", careers_url: "https://job-boards.greenhouse.io/upwork"}
   - {name: "Vanta", careers_url: "https://jobs.ashbyhq.com/vanta"}
   - {name: "Veeva", careers_url: "https://jobs.lever.co/veeva"}
   - {name: "Vercel", careers_url: "https://job-boards.greenhouse.io/vercel"}
   - {name: "Verizon", careers_url: "https://verizon.wd12.myworkdayjobs.com/verizon-careers"}
+  - {name: "WalkMe", careers_url: "https://jobs.lever.co/walkme"}
   - {name: "Warp", careers_url: "https://jobs.ashbyhq.com/warp"}
   - {name: "Waymo", careers_url: "https://job-boards.greenhouse.io/waymo"}
   - {name: "Weaviate", careers_url: "https://jobs.ashbyhq.com/weaviate"}
   - {name: "Webflow", careers_url: "https://jobs.ashbyhq.com/webflow"}
+  - {name: "Wellhub (Gympass)", careers_url: "https://job-boards.greenhouse.io/gympass"}
   - {name: "Whoop", careers_url: "https://jobs.ashbyhq.com/whoop"}
   - {name: "Wikimedia", careers_url: "https://job-boards.greenhouse.io/wikimedia"}
   - {name: "Wise", careers_url: "https://jobs.smartrecruiters.com/wise"}
   - {name: "Wiz", careers_url: "https://job-boards.greenhouse.io/wizinc"}
+  - {name: "Wolt", careers_url: "https://job-boards.greenhouse.io/wolt"}
   - {name: "Wolters Kluwer", careers_url: "https://wk.wd3.myworkdayjobs.com/External"}
   - {name: "WorkOS", careers_url: "https://jobs.ashbyhq.com/workos"}
   - {name: "Wrike", careers_url: "https://job-boards.greenhouse.io/wrike"}
   - {name: "Writer", careers_url: "https://jobs.ashbyhq.com/writer"}
+  - {name: "Xendit", careers_url: "https://job-boards.greenhouse.io/xendit"}
   - {name: "Yahoo", careers_url: "https://ouryahoo.wd5.myworkdayjobs.com/careers"}
   - {name: "Yugabyte", careers_url: "https://job-boards.greenhouse.io/yugabyte"}
   - {name: "Zapier", careers_url: "https://jobs.ashbyhq.com/zapier"}
@@ -430,3 +557,4 @@ companies:
   - {name: "Zocdoc", careers_url: "https://job-boards.greenhouse.io/zocdoc"}
   - {name: "ZoomInfo", careers_url: "https://job-boards.greenhouse.io/zoominfo"}
   - {name: "Zscaler", careers_url: "https://job-boards.greenhouse.io/zscaler"}
+  - {name: "Zuora", careers_url: "https://job-boards.greenhouse.io/zuora"}
