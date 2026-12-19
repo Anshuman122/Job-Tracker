@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T12:35:39+00:00",
- "count": 49,
+ "updated_at": "2026-12-19T12:39:34+00:00",
+ "count": 59,
  "companies": {
   "Atlan": {
    "ats": "ashby",
@@ -75,8 +75,9 @@
   },
   "portal:glassdoor": {
    "ats": "portal",
-   "ok": false,
-   "error": "blocked: response status code 403 (blocked: use a proxy)"
+   "ok": true,
+   "fetched": 101,
+   "matched": 16
   },
   "portal:indeed": {
    "ats": "portal",
@@ -86,8 +87,9 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": false,
-   "error": "blocked: response status code 429 (blocked: use a proxy)"
+   "ok": true,
+   "fetched": 30,
+   "matched": 10
   },
   "portal:naukri": {
    "ats": "portal",
@@ -97,6 +99,149 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010358813351",
+   "company": "JPMorganChase",
+   "title": "Software Engineer III-Data Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358813351",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:glassdoor"
+  },
+  {
+   "uid": "linkedin:li-4424687208",
+   "company": "Deloitte",
+   "title": "Fullstack Java With React-Software Engineer II",
+   "location": "Pune Division, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4424687208",
+   "source": "linkedin",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4452742586",
+   "company": "Pearson",
+   "title": "Software Engineer III",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://www.linkedin.com/jobs/view/4452742586",
+   "source": "linkedin",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4424683201",
+   "company": "Deloitte",
+   "title": "Fullstack Java With React-Software Engineer III",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://www.linkedin.com/jobs/view/4424683201",
+   "source": "linkedin",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4477095214",
+   "company": "Infor",
+   "title": "Software Engineer (Java, WMS)",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4477095214",
+   "source": "linkedin",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4504134669",
+   "company": "Flight Centre Travel Group",
+   "title": "Junior Software Engineer - Fullstack",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://www.linkedin.com/jobs/view/4504134669",
+   "source": "linkedin",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4414654409",
+   "company": "Alegeus",
+   "title": "Software Engineer - CDH Applications",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4414654409",
+   "source": "linkedin",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4503992828",
+   "company": "CIBC India",
+   "title": "Software Engineer II - .NET Fullstack [T500-31288]",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4503992828",
+   "source": "linkedin",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4493893138",
+   "company": "PhonePe",
+   "title": "Software Engineer, Backend  (3-5 years)",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4493893138",
+   "source": "linkedin",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4487283695",
+   "company": "PUMA Group",
+   "title": "Software Engineer II (Full stack) - Consumer Intelligence & Engagement",
+   "location": "Pune Division, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4487283695",
+   "source": "linkedin",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
+  {
+   "uid": "linkedin:li-4502936447",
+   "company": "Outcomes®",
+   "title": "Software Engineer II",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4502936447",
+   "source": "linkedin",
+   "posted_at": "2026-12-18",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:39:34+00:00",
+   "group": "portal:linkedin"
+  },
   {
    "uid": "indeed:in-cdfb083df109900e",
    "company": "JPMorganChase",
@@ -122,6 +267,45 @@
    "department": null,
    "first_seen": "2026-12-19T12:35:39+00:00",
    "group": "portal:indeed"
+  },
+  {
+   "uid": "glassdoor:gd-1010358150691",
+   "company": "Product and Technology",
+   "title": "Junior Software Engineer - Fullstack",
+   "location": "Noida, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358150691",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:glassdoor"
+  },
+  {
+   "uid": "glassdoor:gd-1010358211498",
+   "company": "Microsoft",
+   "title": "Software Engineer II",
+   "location": "Hyderābād, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358211498",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:glassdoor"
+  },
+  {
+   "uid": "glassdoor:gd-1010358346772",
+   "company": "Cisco Systems",
+   "title": "Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358346772",
+   "source": "glassdoor",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:glassdoor"
   },
   {
    "uid": "indeed:in-d9f3603d90113ccb",
@@ -306,50 +490,11 @@
    "group": "portal:indeed"
   },
   {
-   "uid": "glassdoor:gd-1010358150691",
-   "company": "Product and Technology",
-   "title": "Junior Software Engineer - Fullstack",
-   "location": "Noida, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358150691",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
-  },
-  {
    "uid": "glassdoor:gd-1010358039338",
    "company": "NetApp",
    "title": "Software Engineer",
    "location": "Bengaluru, India",
    "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358039338",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
-  },
-  {
-   "uid": "glassdoor:gd-1010358211498",
-   "company": "Microsoft",
-   "title": "Software Engineer II",
-   "location": "Hyderābād, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358211498",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor"
-  },
-  {
-   "uid": "glassdoor:gd-1010358346772",
-   "company": "Cisco Systems",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358346772",
    "source": "glassdoor",
    "posted_at": "2026-12-19",
    "remote": false,
@@ -402,19 +547,6 @@
    "title": "SDE FULL STACK DEVELOPER",
    "location": "KA, India",
    "url": "https://in.indeed.com/viewjob?jk=84df374dd83dba57",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed"
-  },
-  {
-   "uid": "indeed:in-4f3846c2063d7f31",
-   "company": "Flight Centre Travel Group",
-   "title": "Junior Software Engineer - Fullstack",
-   "location": "UP, India",
-   "url": "https://careers.pageuppeople.com/889/cw/en/job/533931/junior-software-engineer-fullstack",
    "source": "indeed",
    "posted_at": "2026-12-18",
    "remote": false,
