@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T22:59:39+00:00",
+ "updated_at": "2026-12-19T23:20:13+00:00",
  "count": 136,
  "companies": {
   "100ms": {
@@ -60,7 +60,7 @@
   "Adyen": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 206,
+   "fetched": 207,
    "matched": 0
   },
   "Affirm": {
@@ -163,7 +163,7 @@
   "Anduril": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 2643,
+   "fetched": 2644,
    "matched": 0
   },
   "Animoca Brands": {
@@ -175,7 +175,7 @@
   "Anthropic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 726,
+   "fetched": 727,
    "matched": 0
   },
   "Anyscale": {
@@ -510,7 +510,7 @@
   "Cerebras": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 107,
+   "fetched": 109,
    "matched": 0
   },
   "Chevron": {
@@ -675,7 +675,7 @@
   "Crusoe": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 246,
+   "fetched": 245,
    "matched": 0
   },
   "Customer.io": {
@@ -881,13 +881,13 @@
   "Exa": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 73,
+   "fetched": 70,
    "matched": 0
   },
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "matched": 0
   },
   "Experian": {
@@ -1319,8 +1319,9 @@
   },
   "Kantar": {
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP 429 for https://kantar.wd3.myworkdayjobs.com/wday/cxs/kantar/KANTAR/jobs"
+   "ok": true,
+   "fetched": 1,
+   "matched": 0
   },
   "Karat": {
    "ats": "greenhouse",
@@ -1522,7 +1523,7 @@
   "M-KOPA": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "matched": 0
   },
   "MSD": {
@@ -2777,8 +2778,9 @@
   },
   "Wells Fargo": {
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP 429 for https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs"
+   "ok": true,
+   "fetched": 87,
+   "matched": 0
   },
   "Whoop": {
    "ats": "ashby",
