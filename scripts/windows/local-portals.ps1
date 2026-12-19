@@ -20,6 +20,8 @@ param(
 )
 
 $ErrorActionPreference = "Continue"
+# Python prints UTF-8 (e.g. the check marks); read it as UTF-8, not the console's old code page.
+try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch { }
 $repo = Join-Path $Root "repo"
 $logDir = Join-Path $Root "logs"
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null
