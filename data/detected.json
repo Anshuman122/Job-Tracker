@@ -1,4 +1,9 @@
 {
+  "https://3m.wd1.myworkdayjobs.com/Search": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "3m.wd1.myworkdayjobs.com/Search"
+  },
   "https://abbott.wd5.myworkdayjobs.com/abbottcareers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -19,10 +24,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "ag.wd3.myworkdayjobs.com/Airbus"
   },
+  "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "agilent.wd5.myworkdayjobs.com/Agilent_Careers"
+  },
   "https://aig.wd1.myworkdayjobs.com/aig": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "aig.wd1.myworkdayjobs.com/aig"
+  },
+  "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer"
   },
   "https://allstate.wd5.myworkdayjobs.com/allstate_careers": {
     "ats": "workday",
@@ -38,6 +53,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "ameriprise.wd5.myworkdayjobs.com/Ameriprise"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "amgen.wd1.myworkdayjobs.com/Careers"
   },
   "https://analogdevices.wd1.myworkdayjobs.com/External": {
     "ats": "workday",
@@ -64,6 +84,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "autodesk.wd1.myworkdayjobs.com/Ext"
   },
+  "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "bakerhughes.wd5.myworkdayjobs.com/BakerHughes"
+  },
   "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -74,10 +99,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "baxter.wd1.myworkdayjobs.com/baxter"
   },
+  "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_INDIA": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_INDIA"
+  },
   "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"
+  },
+  "https://bmo.wd3.myworkdayjobs.com/External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "bmo.wd3.myworkdayjobs.com/External"
   },
   "https://boards.greenhouse.io/coinbase": {
     "ats": "greenhouse",
@@ -99,6 +134,16 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS"
   },
+  "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers"
+  },
+  "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "bristolmyerssquibb.wd5.myworkdayjobs.com/BMS"
+  },
   "https://broadcom.wd1.myworkdayjobs.com/External_Career": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -119,6 +164,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "cardinalhealth.wd1.myworkdayjobs.com/EXT"
   },
+  "https://carrier.wd5.myworkdayjobs.com/jobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "carrier.wd5.myworkdayjobs.com/jobs"
+  },
   "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -128,6 +178,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "cba.wd3.myworkdayjobs.com/Private_Ad"
+  },
+  "https://centene.wd5.myworkdayjobs.com/Centene_External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "centene.wd5.myworkdayjobs.com/Centene_External"
   },
   "https://chevron.wd5.myworkdayjobs.com/jobs": {
     "ats": "workday",
@@ -139,6 +194,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "chewy.wd5.myworkdayjobs.com/External"
   },
+  "https://cibc.wd3.myworkdayjobs.com/search": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "cibc.wd3.myworkdayjobs.com/search"
+  },
   "https://ciena.wd5.myworkdayjobs.com/Careers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -149,10 +209,25 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "cigna.wd5.myworkdayjobs.com/cignacareers"
   },
+  "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "cisco.wd5.myworkdayjobs.com/Cisco_Careers"
+  },
   "https://citi.wd5.myworkdayjobs.com/2": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "citi.wd5.myworkdayjobs.com/2"
+  },
+  "https://clarivate.wd3.myworkdayjobs.com/Clarivate_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "clarivate.wd3.myworkdayjobs.com/Clarivate_Careers"
+  },
+  "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers"
   },
   "https://cmegroup.wd1.myworkdayjobs.com/cme_careers": {
     "ats": "workday",
@@ -164,6 +239,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "coke.wd1.myworkdayjobs.com/coca-cola-careers"
   },
+  "https://corteva.wd5.myworkdayjobs.com/Corteva": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "corteva.wd5.myworkdayjobs.com/Corteva"
+  },
   "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -173,6 +253,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers"
+  },
+  "https://danaher.wd1.myworkdayjobs.com/DanaherJobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "danaher.wd1.myworkdayjobs.com/DanaherJobs"
   },
   "https://db.wd3.myworkdayjobs.com/DBWebsite": {
     "ats": "workday",
@@ -188,6 +273,16 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "disney.wd5.myworkdayjobs.com/disneycareer"
+  },
+  "https://dow.wd1.myworkdayjobs.com/ExternalCareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "dow.wd1.myworkdayjobs.com/ExternalCareers"
+  },
+  "https://dupont.wd5.myworkdayjobs.com/Jobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "dupont.wd5.myworkdayjobs.com/Jobs"
   },
   "https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs": {
     "ats": "workday",
@@ -224,6 +319,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "ffive.wd5.myworkdayjobs.com/f5jobs"
   },
+  "https://finastra.wd3.myworkdayjobs.com/FINC": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "finastra.wd3.myworkdayjobs.com/FINC"
+  },
   "https://fis.wd5.myworkdayjobs.com/SearchJobs": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -233,6 +333,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "fiserv.wd5.myworkdayjobs.com/EXT"
+  },
+  "https://flextronics.wd1.myworkdayjobs.com/Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "flextronics.wd1.myworkdayjobs.com/Careers"
   },
   "https://fmr.wd1.myworkdayjobs.com/FidelityCareers": {
     "ats": "workday",
@@ -264,10 +369,40 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite"
   },
+  "https://gilead.wd1.myworkdayjobs.com/gileadcareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gilead.wd1.myworkdayjobs.com/gileadcareers"
+  },
+  "https://globalfoundries.wd1.myworkdayjobs.com/External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "globalfoundries.wd1.myworkdayjobs.com/External"
+  },
+  "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway"
+  },
+  "https://goodyear.wd1.myworkdayjobs.com/GoodyearCareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "goodyear.wd1.myworkdayjobs.com/GoodyearCareers"
+  },
   "https://gsk.wd5.myworkdayjobs.com/GSKCareers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "gsk.wd5.myworkdayjobs.com/GSKCareers"
+  },
+  "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers"
+  },
+  "https://hitachi.wd1.myworkdayjobs.com/hitachi": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "hitachi.wd1.myworkdayjobs.com/hitachi"
   },
   "https://homedepot.wd5.myworkdayjobs.com/CareerDepot": {
     "ats": "workday",
@@ -284,6 +419,16 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "hpe.wd5.myworkdayjobs.com/Jobsathpe"
   },
+  "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "humana.wd5.myworkdayjobs.com/Humana_External_Career_Site"
+  },
+  "https://illumina.wd1.myworkdayjobs.com/illumina-careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "illumina.wd1.myworkdayjobs.com/illumina-careers"
+  },
   "https://intel.wd1.myworkdayjobs.com/External": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -299,15 +444,35 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "iqvia.wd1.myworkdayjobs.com/IQVIA"
   },
+  "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "jabil.wd5.myworkdayjobs.com/Jabil_Careers"
+  },
   "https://jci.wd5.myworkdayjobs.com/JCI": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "jci.wd5.myworkdayjobs.com/JCI"
   },
+  "https://jj.wd5.myworkdayjobs.com/JJ": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "jj.wd5.myworkdayjobs.com/JJ"
+  },
+  "https://jll.wd1.myworkdayjobs.com/jllcareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "jll.wd1.myworkdayjobs.com/jllcareers"
+  },
   "https://job-boards.greenhouse.io/2u": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "2u"
+  },
+  "https://job-boards.greenhouse.io/addepar1": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "addepar1"
   },
   "https://job-boards.greenhouse.io/adyen": {
     "ats": "greenhouse",
@@ -344,6 +509,16 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "algolia"
   },
+  "https://job-boards.greenhouse.io/alphasense": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "alphasense"
+  },
+  "https://job-boards.greenhouse.io/anaplan": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "anaplan"
+  },
   "https://job-boards.greenhouse.io/andurilindustries": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -369,6 +544,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "appsflyer"
   },
+  "https://job-boards.greenhouse.io/aptoslabs": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "aptoslabs"
+  },
   "https://job-boards.greenhouse.io/arizeai": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -388,6 +568,11 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "bird"
+  },
+  "https://job-boards.greenhouse.io/bitgo": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "bitgo"
   },
   "https://job-boards.greenhouse.io/bitwarden": {
     "ats": "greenhouse",
@@ -414,6 +599,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "braze"
   },
+  "https://job-boards.greenhouse.io/bybit": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "bybit"
+  },
   "https://job-boards.greenhouse.io/calendly": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -423,6 +613,11 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "calm"
+  },
+  "https://job-boards.greenhouse.io/carta": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "carta"
   },
   "https://job-boards.greenhouse.io/carvana": {
     "ats": "greenhouse",
@@ -449,6 +644,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "cloudflare"
   },
+  "https://job-boards.greenhouse.io/cloudsek": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "cloudsek"
+  },
   "https://job-boards.greenhouse.io/cockroachlabs": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -458,6 +658,11 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "coinbase"
+  },
+  "https://job-boards.greenhouse.io/consensys": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "consensys"
   },
   "https://job-boards.greenhouse.io/coreweave": {
     "ats": "greenhouse",
@@ -524,6 +729,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "duolingo"
   },
+  "https://job-boards.greenhouse.io/ebanx": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "ebanx"
+  },
   "https://job-boards.greenhouse.io/elastic": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -574,6 +784,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "galileo"
   },
+  "https://job-boards.greenhouse.io/gemini": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gemini"
+  },
   "https://job-boards.greenhouse.io/gitlab": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -583,6 +798,21 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "glance"
+  },
+  "https://job-boards.greenhouse.io/gleanwork": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gleanwork"
+  },
+  "https://job-boards.greenhouse.io/goatgroup": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "goatgroup"
+  },
+  "https://job-boards.greenhouse.io/gongio": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gongio"
   },
   "https://job-boards.greenhouse.io/grafanalabs": {
     "ats": "greenhouse",
@@ -604,10 +834,25 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "gusto"
   },
+  "https://job-boards.greenhouse.io/gympass": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gympass"
+  },
   "https://job-boards.greenhouse.io/hackerrank": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "hackerrank"
+  },
+  "https://job-boards.greenhouse.io/harnessinc": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "harnessinc"
+  },
+  "https://job-boards.greenhouse.io/highradius": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "highradius"
   },
   "https://job-boards.greenhouse.io/honeycomb": {
     "ats": "greenhouse",
@@ -734,6 +979,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "mongodb"
   },
+  "https://job-boards.greenhouse.io/moniepoint": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "moniepoint"
+  },
   "https://job-boards.greenhouse.io/monzo": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -789,6 +1039,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "okta"
   },
+  "https://job-boards.greenhouse.io/okx": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "okx"
+  },
   "https://job-boards.greenhouse.io/omadahealth": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -819,6 +1074,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "payoneer"
   },
+  "https://job-boards.greenhouse.io/pendo": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "pendo"
+  },
   "https://job-boards.greenhouse.io/pinterest": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -828,6 +1088,11 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "planetscale"
+  },
+  "https://job-boards.greenhouse.io/postscript": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "postscript"
   },
   "https://job-boards.greenhouse.io/project44": {
     "ats": "greenhouse",
@@ -904,6 +1169,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "sigmoid"
   },
+  "https://job-boards.greenhouse.io/simpplr": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "simpplr"
+  },
   "https://job-boards.greenhouse.io/singlestore": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -944,10 +1214,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "stabilityai"
   },
+  "https://job-boards.greenhouse.io/stackblitz": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "stackblitz"
+  },
   "https://job-boards.greenhouse.io/starburst": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "starburst"
+  },
+  "https://job-boards.greenhouse.io/stockx": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "stockx"
   },
   "https://job-boards.greenhouse.io/storyblok": {
     "ats": "greenhouse",
@@ -979,10 +1259,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "tailscale"
   },
+  "https://job-boards.greenhouse.io/tamara": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "tamara"
+  },
   "https://job-boards.greenhouse.io/taskrabbit": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "taskrabbit"
+  },
+  "https://job-boards.greenhouse.io/tavily": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "tavily"
   },
   "https://job-boards.greenhouse.io/tines": {
     "ats": "greenhouse",
@@ -1018,6 +1308,11 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "twilio"
+  },
+  "https://job-boards.greenhouse.io/typeface": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "typeface"
   },
   "https://job-boards.greenhouse.io/typeform": {
     "ats": "greenhouse",
@@ -1059,6 +1354,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "wizinc"
   },
+  "https://job-boards.greenhouse.io/wolt": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "wolt"
+  },
   "https://job-boards.greenhouse.io/worldquant": {
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1068,6 +1368,11 @@
     "ats": "greenhouse",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "wrike"
+  },
+  "https://job-boards.greenhouse.io/xendit": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "xendit"
   },
   "https://job-boards.greenhouse.io/yugabyte": {
     "ats": "greenhouse",
@@ -1099,6 +1404,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "zscaler"
   },
+  "https://job-boards.greenhouse.io/zuora": {
+    "ats": "greenhouse",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "zuora"
+  },
   "https://jobs.ashbyhq.com/1password": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1113,6 +1423,11 @@
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "airbyte"
+  },
+  "https://jobs.ashbyhq.com/alchemy": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "alchemy"
   },
   "https://jobs.ashbyhq.com/amplitude": {
     "ats": "ashby",
@@ -1129,6 +1444,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "apollo"
   },
+  "https://jobs.ashbyhq.com/appcues": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "appcues"
+  },
   "https://jobs.ashbyhq.com/astronomer": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1139,15 +1459,30 @@
     "checked": "2026-12-19T11:49:52+00:00",
     "slug": "atlan"
   },
+  "https://jobs.ashbyhq.com/ava-labs": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "ava-labs"
+  },
   "https://jobs.ashbyhq.com/babbel": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "babbel"
   },
+  "https://jobs.ashbyhq.com/baseten": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "baseten"
+  },
   "https://jobs.ashbyhq.com/benchling": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "benchling"
+  },
+  "https://jobs.ashbyhq.com/blockdaemon": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "blockdaemon"
   },
   "https://jobs.ashbyhq.com/bolna": {
     "ats": "ashby",
@@ -1174,6 +1509,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "cerebras"
   },
+  "https://jobs.ashbyhq.com/circle": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "circle"
+  },
   "https://jobs.ashbyhq.com/clerk": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1188,6 +1528,11 @@
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "clickup"
+  },
+  "https://jobs.ashbyhq.com/coder": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "coder"
   },
   "https://jobs.ashbyhq.com/cognition": {
     "ats": "ashby",
@@ -1214,6 +1559,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "decagon"
   },
+  "https://jobs.ashbyhq.com/deepgram": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "deepgram"
+  },
   "https://jobs.ashbyhq.com/ditto": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1224,20 +1574,55 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "docker"
   },
+  "https://jobs.ashbyhq.com/dovetail": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "dovetail"
+  },
   "https://jobs.ashbyhq.com/drata": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "drata"
+  },
+  "https://jobs.ashbyhq.com/dune": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "dune"
+  },
+  "https://jobs.ashbyhq.com/e2b": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "e2b"
+  },
+  "https://jobs.ashbyhq.com/eigen-labs": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "eigen-labs"
   },
   "https://jobs.ashbyhq.com/elevenlabs": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "elevenlabs"
   },
+  "https://jobs.ashbyhq.com/ema": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "ema"
+  },
   "https://jobs.ashbyhq.com/even": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "even"
+  },
+  "https://jobs.ashbyhq.com/exa": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "exa"
+  },
+  "https://jobs.ashbyhq.com/firecrawl": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "firecrawl"
   },
   "https://jobs.ashbyhq.com/fireworks": {
     "ats": "ashby",
@@ -1249,10 +1634,25 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "fullstory"
   },
+  "https://jobs.ashbyhq.com/gainsight": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gainsight"
+  },
+  "https://jobs.ashbyhq.com/gorgias": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gorgias"
+  },
   "https://jobs.ashbyhq.com/harvey": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "harvey"
+  },
+  "https://jobs.ashbyhq.com/helpscout": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "helpscout"
   },
   "https://jobs.ashbyhq.com/hightouch": {
     "ats": "ashby",
@@ -1279,10 +1679,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "iterable"
   },
+  "https://jobs.ashbyhq.com/kiwi": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "kiwi"
+  },
   "https://jobs.ashbyhq.com/kong": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "kong"
+  },
+  "https://jobs.ashbyhq.com/kraken.com": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "kraken.com"
   },
   "https://jobs.ashbyhq.com/lambda": {
     "ats": "ashby",
@@ -1294,10 +1704,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "langchain"
   },
+  "https://jobs.ashbyhq.com/layerzerolabs": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "layerzerolabs"
+  },
   "https://jobs.ashbyhq.com/leap": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "leap"
+  },
+  "https://jobs.ashbyhq.com/ledger": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "ledger"
   },
   "https://jobs.ashbyhq.com/linear": {
     "ats": "ashby",
@@ -1319,6 +1739,16 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "lumos"
   },
+  "https://jobs.ashbyhq.com/m-kopa": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "m-kopa"
+  },
+  "https://jobs.ashbyhq.com/matter-labs": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "matter-labs"
+  },
   "https://jobs.ashbyhq.com/midjourney": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1334,15 +1764,30 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "mollie"
   },
+  "https://jobs.ashbyhq.com/mystenlabs": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "mystenlabs"
+  },
   "https://jobs.ashbyhq.com/notion": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "notion"
   },
+  "https://jobs.ashbyhq.com/nubank": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "nubank"
+  },
   "https://jobs.ashbyhq.com/openai": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "openai"
+  },
+  "https://jobs.ashbyhq.com/oplabs": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "oplabs"
   },
   "https://jobs.ashbyhq.com/outschool": {
     "ats": "ashby",
@@ -1354,10 +1799,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "oyster"
   },
+  "https://jobs.ashbyhq.com/paxos": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "paxos"
+  },
   "https://jobs.ashbyhq.com/perplexity": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "perplexity"
+  },
+  "https://jobs.ashbyhq.com/phantom": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "phantom"
   },
   "https://jobs.ashbyhq.com/pinecone": {
     "ats": "ashby",
@@ -1373,6 +1828,16 @@
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "poolside"
+  },
+  "https://jobs.ashbyhq.com/poshmark": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "poshmark"
+  },
+  "https://jobs.ashbyhq.com/posthog": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "posthog"
   },
   "https://jobs.ashbyhq.com/prefect": {
     "ats": "ashby",
@@ -1414,10 +1879,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "replit"
   },
+  "https://jobs.ashbyhq.com/rev": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "rev"
+  },
   "https://jobs.ashbyhq.com/river": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "river"
+  },
+  "https://jobs.ashbyhq.com/roboflow": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "roboflow"
   },
   "https://jobs.ashbyhq.com/runway": {
     "ats": "ashby",
@@ -1459,6 +1934,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "signoz"
   },
+  "https://jobs.ashbyhq.com/smallest": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "smallest"
+  },
   "https://jobs.ashbyhq.com/snowflake": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1468,6 +1948,11 @@
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "snyk"
+  },
+  "https://jobs.ashbyhq.com/speechmatics": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "speechmatics"
   },
   "https://jobs.ashbyhq.com/strava": {
     "ats": "ashby",
@@ -1494,10 +1979,20 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "temporal"
   },
+  "https://jobs.ashbyhq.com/toogoodtogo": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "toogoodtogo"
+  },
   "https://jobs.ashbyhq.com/uipath": {
     "ats": "ashby",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "uipath"
+  },
+  "https://jobs.ashbyhq.com/uniswap": {
+    "ats": "ashby",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "uniswap"
   },
   "https://jobs.ashbyhq.com/unstructured": {
     "ats": "ashby",
@@ -1549,10 +2044,30 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "100ms"
   },
+  "https://jobs.lever.co/anchorage": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "anchorage"
+  },
+  "https://jobs.lever.co/animocabrands": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "animocabrands"
+  },
+  "https://jobs.lever.co/articulate": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "articulate"
+  },
   "https://jobs.lever.co/contentsquare": {
     "ats": "lever",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "contentsquare"
+  },
+  "https://jobs.lever.co/coupa": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "coupa"
   },
   "https://jobs.lever.co/cred": {
     "ats": "lever",
@@ -1573,6 +2088,11 @@
     "ats": "lever",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "fly"
+  },
+  "https://jobs.lever.co/gopuff": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "gopuff"
   },
   "https://jobs.lever.co/hevodata": {
     "ats": "lever",
@@ -1604,6 +2124,16 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "neon"
   },
+  "https://jobs.lever.co/nium": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "nium"
+  },
+  "https://jobs.lever.co/offchainlabs": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "offchainlabs"
+  },
   "https://jobs.lever.co/olx": {
     "ats": "lever",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1619,6 +2149,11 @@
     "checked": "2026-12-19T11:49:52+00:00",
     "slug": "paytm"
   },
+  "https://jobs.lever.co/people-ai": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "people-ai"
+  },
   "https://jobs.lever.co/pocketfm": {
     "ats": "lever",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1628,6 +2163,11 @@
     "ats": "lever",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "ro"
+  },
+  "https://jobs.lever.co/safe": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "safe"
   },
   "https://jobs.lever.co/sonarsource": {
     "ats": "lever",
@@ -1643,6 +2183,11 @@
     "ats": "lever",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "veeva"
+  },
+  "https://jobs.lever.co/walkme": {
+    "ats": "lever",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "walkme"
   },
   "https://jobs.lever.co/zeta": {
     "ats": "lever",
@@ -1749,20 +2294,45 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "kantar.wd3.myworkdayjobs.com/KANTAR"
   },
+  "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "kimberlyclark.wd1.myworkdayjobs.com/GLOBAL"
+  },
   "https://kla.wd1.myworkdayjobs.com/Search": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "kla.wd1.myworkdayjobs.com/Search"
+  },
+  "https://labcorp.wd1.myworkdayjobs.com/External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "labcorp.wd1.myworkdayjobs.com/External"
   },
   "https://lbg.wd3.myworkdayjobs.com/LBG_Careers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "lbg.wd3.myworkdayjobs.com/LBG_Careers"
   },
+  "https://levistraussandco.wd5.myworkdayjobs.com/External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "levistraussandco.wd5.myworkdayjobs.com/External"
+  },
+  "https://logitech.wd5.myworkdayjobs.com/Logitech": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "logitech.wd5.myworkdayjobs.com/Logitech"
+  },
   "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "lowes.wd5.myworkdayjobs.com/LWS_External_CS"
+  },
+  "https://lplfinancial.wd1.myworkdayjobs.com/External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "lplfinancial.wd1.myworkdayjobs.com/External"
   },
   "https://lseg.wd3.myworkdayjobs.com/Careers": {
     "ats": "workday",
@@ -1773,6 +2343,21 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "maersk.wd3.myworkdayjobs.com/Maersk_Careers"
+  },
+  "https://magna.wd3.myworkdayjobs.com/Magna": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "magna.wd3.myworkdayjobs.com/Magna"
+  },
+  "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
+  },
+  "https://mars.wd3.myworkdayjobs.com/External": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "mars.wd3.myworkdayjobs.com/External"
   },
   "https://marvell.wd1.myworkdayjobs.com/MarvellCareers": {
     "ats": "workday",
@@ -1818,6 +2403,16 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "ms.wd5.myworkdayjobs.com/External"
+  },
+  "https://msd.wd5.myworkdayjobs.com/SearchJobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "msd.wd5.myworkdayjobs.com/SearchJobs"
+  },
+  "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "mufgub.wd3.myworkdayjobs.com/MUFG-Careers"
   },
   "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site": {
     "ats": "workday",
@@ -1889,6 +2484,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
   },
+  "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers"
+  },
   "https://redhat.wd5.myworkdayjobs.com/jobs": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -1898,6 +2498,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "relx.wd3.myworkdayjobs.com/relx"
+  },
+  "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "resmed.wd3.myworkdayjobs.com/ResMed_External_Careers"
   },
   "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation": {
     "ats": "workday",
@@ -1954,10 +2559,30 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "statestreet.wd1.myworkdayjobs.com/Global"
   },
+  "https://stryker.wd1.myworkdayjobs.com/StrykerCareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "stryker.wd1.myworkdayjobs.com/StrykerCareers"
+  },
+  "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
+  },
   "https://target.wd5.myworkdayjobs.com/targetcareers": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "target.wd5.myworkdayjobs.com/targetcareers"
+  },
+  "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "td.wd3.myworkdayjobs.com/TD_Bank_Careers"
+  },
+  "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers"
   },
   "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site": {
     "ats": "workday",
@@ -2014,6 +2639,11 @@
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "usbank.wd1.myworkdayjobs.com/US_Bank_Careers"
   },
+  "https://valeo.wd3.myworkdayjobs.com/valeo_jobs": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "valeo.wd3.myworkdayjobs.com/valeo_jobs"
+  },
   "https://vanguard.wd5.myworkdayjobs.com/vanguard_external": {
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
@@ -2023,6 +2653,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "verizon.wd12.myworkdayjobs.com/verizon-careers"
+  },
+  "https://visa.wd5.myworkdayjobs.com/Visa": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "visa.wd5.myworkdayjobs.com/Visa"
   },
   "https://warnerbros.wd5.myworkdayjobs.com/global": {
     "ats": "workday",
@@ -2043,6 +2678,11 @@
     "ats": "workday",
     "checked": "2026-12-19T12:42:18+00:00",
     "slug": "workday.wd5.myworkdayjobs.com/Workday"
+  },
+  "https://xylem.wd5.myworkdayjobs.com/xylem-careers": {
+    "ats": "workday",
+    "checked": "2026-12-19T13:10:34+00:00",
+    "slug": "xylem.wd5.myworkdayjobs.com/xylem-careers"
   },
   "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": {
     "ats": "workday",

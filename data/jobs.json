@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T13:04:15+00:00",
- "count": 119,
+ "updated_at": "2026-12-19T13:15:33+00:00",
+ "count": 123,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -45,6 +45,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs"
+  },
+  "Addepar": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 106,
+   "matched": 1
   },
   "Adobe": {
    "ats": "workday",
@@ -98,6 +104,12 @@
    "fetched": 11,
    "matched": 0
   },
+  "Alchemy": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 14,
+   "matched": 0
+  },
   "Algolia": {
    "ats": "greenhouse",
    "ok": true,
@@ -108,6 +120,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
+  },
+  "AlphaSense": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 161,
+   "matched": 0
   },
   "Ameriprise": {
    "ats": "workday",
@@ -125,10 +143,28 @@
    "ok": false,
    "error": "HTTP 429 for https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs"
   },
+  "Anaplan": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 124,
+   "matched": 0
+  },
+  "Anchorage Digital": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 10,
+   "matched": 0
+  },
   "Anduril": {
    "ats": "greenhouse",
    "ok": true,
    "fetched": 2643,
+   "matched": 0
+  },
+  "Animoca Brands": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 15,
    "matched": 0
   },
   "Anthropic": {
@@ -155,6 +191,12 @@
    "fetched": 35,
    "matched": 0
   },
+  "Appcues": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 1,
+   "matched": 0
+  },
   "Appian": {
    "ats": "greenhouse",
    "ok": true,
@@ -177,10 +219,22 @@
    "ok": false,
    "error": "HTTP 429 for https://aptiv.wd5.myworkdayjobs.com/wday/cxs/aptiv/APTIV_CAREERS/jobs"
   },
+  "Aptos Labs": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 7,
+   "matched": 0
+  },
   "Arize AI": {
    "ats": "greenhouse",
    "ok": true,
    "fetched": 16,
+   "matched": 0
+  },
+  "Articulate": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 1,
    "matched": 0
   },
   "Asana": {
@@ -211,6 +265,12 @@
    "ok": false,
    "error": "HTTP 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
   },
+  "Ava Labs": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 11,
+   "matched": 0
+  },
   "Babbel": {
    "ats": "ashby",
    "ok": true,
@@ -227,6 +287,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs"
+  },
+  "Baseten": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 111,
+   "matched": 0
   },
   "Baxter": {
    "ats": "workday",
@@ -245,6 +311,12 @@
    "fetched": 1,
    "matched": 0
   },
+  "BitGo": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 50,
+   "matched": 0
+  },
   "Bitwarden": {
    "ats": "greenhouse",
    "ok": true,
@@ -260,6 +332,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 178,
+   "matched": 0
+  },
+  "Blockdaemon": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 1,
    "matched": 0
   },
   "Boeing": {
@@ -325,6 +403,12 @@
    "fetched": 21,
    "matched": 0
   },
+  "Bybit": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 168,
+   "matched": 0
+  },
   "CME Group": {
    "ats": "workday",
    "ok": false,
@@ -373,6 +457,12 @@
    "ats": "smartrecruiters",
    "ok": true,
    "fetched": 0,
+   "matched": 0
+  },
+  "Carta": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 62,
    "matched": 0
   },
   "Carvana": {
@@ -424,11 +514,22 @@
    "ok": false,
    "error": "HTTP 429 for https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
   },
+  "Circle": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 4,
+   "matched": 0
+  },
   "CircleCI": {
    "ats": "greenhouse",
    "ok": true,
    "fetched": 18,
    "matched": 0
+  },
+  "Cisco": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs"
   },
   "Citi": {
    "ats": "workday",
@@ -453,6 +554,12 @@
    "fetched": 42,
    "matched": 0
   },
+  "CloudSEK": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 16,
+   "matched": 0
+  },
   "Cloudflare": {
    "ats": "greenhouse",
    "ok": true,
@@ -468,6 +575,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 7,
+   "matched": 0
+  },
+  "Coder": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 23,
    "matched": 0
   },
   "Cognition": {
@@ -499,6 +612,12 @@
    "fetched": 19,
    "matched": 0
   },
+  "ConsenSys (MetaMask)": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 9,
+   "matched": 0
+  },
   "Contentsquare": {
    "ats": "lever",
    "ok": true,
@@ -509,6 +628,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 329,
+   "matched": 0
+  },
+  "Coupa": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 40,
    "matched": 0
   },
   "Coupang": {
@@ -539,6 +664,11 @@
    "ok": false,
    "error": "HTTP 429 for https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs"
   },
+  "Danaher": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://danaher.wd1.myworkdayjobs.com/wday/cxs/danaher/DanaherJobs/jobs"
+  },
   "Databricks": {
    "ats": "greenhouse",
    "ok": true,
@@ -555,6 +685,12 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 87,
+   "matched": 0
+  },
+  "Deepgram": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 36,
    "matched": 0
   },
   "Deliveroo": {
@@ -614,6 +750,12 @@
    "fetched": 389,
    "matched": 0
   },
+  "Dovetail": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 1,
+   "matched": 0
+  },
   "Drata": {
    "ats": "ashby",
    "ok": true,
@@ -632,10 +774,39 @@
    "fetched": 18,
    "matched": 0
   },
+  "DuPont": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://dupont.wd5.myworkdayjobs.com/wday/cxs/dupont/Jobs/jobs"
+  },
+  "Dune": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 1,
+   "matched": 0
+  },
   "Duolingo": {
    "ats": "greenhouse",
    "ok": true,
    "fetched": 61,
+   "matched": 0
+  },
+  "E2B": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 19,
+   "matched": 0
+  },
+  "EBANX": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 46,
+   "matched": 0
+  },
+  "Eigen Labs": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 1,
    "matched": 0
   },
   "Elastic": {
@@ -655,6 +826,12 @@
    "fetched": 87,
    "matched": 0
   },
+  "Ema": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 40,
+   "matched": 0
+  },
   "Equifax": {
    "ats": "workday",
    "ok": false,
@@ -669,6 +846,12 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 6,
+   "matched": 0
+  },
+  "Exa": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 73,
    "matched": 0
   },
   "Expedia": {
@@ -720,6 +903,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 152,
+   "matched": 0
+  },
+  "Firecrawl": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 13,
    "matched": 0
   },
   "Fireworks AI": {
@@ -802,10 +991,22 @@
    "ok": false,
    "error": "HTTP 429 for https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs"
   },
+  "GOAT": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 10,
+   "matched": 0
+  },
   "GSK": {
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
+  },
+  "Gainsight": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 28,
+   "matched": 0
   },
   "Galileo": {
    "ats": "greenhouse",
@@ -817,6 +1018,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://gartner.wd5.myworkdayjobs.com/wday/cxs/gartner/EXT/jobs"
+  },
+  "Gemini": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 5,
+   "matched": 0
   },
   "General Motors": {
    "ats": "workday",
@@ -835,10 +1042,39 @@
    "fetched": 25,
    "matched": 0
   },
+  "Glean": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 112,
+   "matched": 0
+  },
   "Global Payments": {
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://tsys.wd1.myworkdayjobs.com/wday/cxs/tsys/TSYS/jobs"
+  },
+  "GlobalFoundries": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs"
+  },
+  "Gong": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 65,
+   "matched": 0
+  },
+  "Gopuff": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 759,
+   "matched": 0
+  },
+  "Gorgias": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 14,
+   "matched": 0
   },
   "Grafana Labs": {
    "ats": "greenhouse",
@@ -880,10 +1116,22 @@
    "fetched": 29,
    "matched": 0
   },
+  "Harness": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 58,
+   "matched": 0
+  },
   "Harvey": {
    "ats": "ashby",
    "ok": true,
    "fetched": 317,
+   "matched": 0
+  },
+  "Help Scout": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 8,
    "matched": 0
   },
   "Hevo Data": {
@@ -891,6 +1139,12 @@
    "ok": true,
    "fetched": 39,
    "matched": 1
+  },
+  "HighRadius": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 62,
+   "matched": 0
   },
   "Hightouch": {
    "ats": "ashby",
@@ -1041,6 +1295,12 @@
    "fetched": 4,
    "matched": 0
   },
+  "Kiwi": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 4,
+   "matched": 0
+  },
   "Komodo Health": {
    "ats": "greenhouse",
    "ok": true,
@@ -1058,6 +1318,17 @@
    "ok": true,
    "fetched": 65,
    "matched": 0
+  },
+  "Kraken": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 43,
+   "matched": 0
+  },
+  "Labcorp": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://labcorp.wd1.myworkdayjobs.com/wday/cxs/labcorp/External/jobs"
   },
   "Labelbox": {
    "ats": "greenhouse",
@@ -1095,10 +1366,22 @@
    "fetched": 32,
    "matched": 0
   },
+  "LayerZero": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 2,
+   "matched": 0
+  },
   "Leap Scholar": {
    "ats": "ashby",
    "ok": true,
    "fetched": 13,
+   "matched": 0
+  },
+  "Ledger": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 12,
    "matched": 0
   },
   "Lendingkart": {
@@ -1176,10 +1459,26 @@
    "fetched": 414,
    "matched": 0
   },
+  "M-KOPA": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 51,
+   "matched": 0
+  },
+  "MSD": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs"
+  },
   "Maersk": {
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs"
+  },
+  "Mars": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://mars.wd3.myworkdayjobs.com/wday/cxs/mars/External/jobs"
   },
   "Marsh McLennan (Oliver Wyman, Mercer)": {
    "ats": "workday",
@@ -1195,6 +1494,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+  },
+  "Matter Labs": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 3,
+   "matched": 0
   },
   "McKesson": {
    "ats": "workday",
@@ -1276,6 +1581,12 @@
    "fetched": 455,
    "matched": 1
   },
+  "Moniepoint": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 58,
+   "matched": 0
+  },
   "Monzo": {
    "ats": "greenhouse",
    "ok": true,
@@ -1296,6 +1607,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 152,
+   "matched": 0
+  },
+  "Mysten Labs": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 4,
    "matched": 0
   },
   "NICE": {
@@ -1367,6 +1684,12 @@
    "ok": false,
    "error": "HTTP 429 for https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs"
   },
+  "Nium": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 40,
+   "matched": 0
+  },
   "NoBroker": {
    "ats": "smartrecruiters",
    "ok": true,
@@ -1389,6 +1712,18 @@
    "ok": false,
    "error": "HTTP 429 for https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs"
   },
+  "Nubank": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 91,
+   "matched": 0
+  },
+  "OKX": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 413,
+   "matched": 0
+  },
   "OLX India": {
    "ats": "lever",
    "ok": true,
@@ -1399,6 +1734,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 7,
+   "matched": 0
+  },
+  "Offchain Labs": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 9,
    "matched": 0
   },
   "Okta": {
@@ -1417,6 +1758,12 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 908,
+   "matched": 0
+  },
+  "Optimism": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 4,
    "matched": 0
   },
   "Orca Security": {
@@ -1471,6 +1818,12 @@
    "fetched": 43,
    "matched": 0
   },
+  "Paxos": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 26,
+   "matched": 0
+  },
   "PayPal": {
    "ats": "workday",
    "ok": false,
@@ -1488,6 +1841,18 @@
    "fetched": 188,
    "matched": 0
   },
+  "Pendo": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 20,
+   "matched": 0
+  },
+  "People.ai": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 5,
+   "matched": 0
+  },
   "Perplexity": {
    "ats": "ashby",
    "ok": true,
@@ -1498,6 +1863,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
+  },
+  "Phantom": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 18,
+   "matched": 1
   },
   "Philips": {
    "ats": "workday",
@@ -1544,6 +1915,24 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 4,
+   "matched": 0
+  },
+  "Poshmark": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 29,
+   "matched": 0
+  },
+  "PostHog": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 6,
+   "matched": 0
+  },
+  "Postscript": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 6,
    "matched": 0
   },
   "Prefect": {
@@ -1614,6 +2003,11 @@
    "fetched": 7,
    "matched": 0
   },
+  "Raymond James": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://raymondjames.wd1.myworkdayjobs.com/wday/cxs/raymondjames/RaymondJamesCareers/jobs"
+  },
   "Razorpay": {
    "ats": "greenhouse",
    "ok": true,
@@ -1649,6 +2043,12 @@
    "fetched": 33,
    "matched": 0
   },
+  "Rev": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 6,
+   "matched": 0
+  },
   "River": {
    "ats": "ashby",
    "ok": true,
@@ -1665,6 +2065,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 258,
+   "matched": 0
+  },
+  "Roboflow": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 38,
    "matched": 0
   },
   "Rockstar Games": {
@@ -1709,6 +2115,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs"
+  },
+  "Safe": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 16,
+   "matched": 0
   },
   "Salesforce": {
    "ats": "workday",
@@ -1804,6 +2216,12 @@
    "fetched": 17,
    "matched": 0
   },
+  "Simpplr": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 3,
+   "matched": 0
+  },
   "SingleStore": {
    "ats": "greenhouse",
    "ok": true,
@@ -1821,6 +2239,12 @@
    "ok": true,
    "fetched": 8,
    "matched": 0
+  },
+  "Smallest AI": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 2,
+   "matched": 2
   },
   "Smartsheet": {
    "ats": "greenhouse",
@@ -1868,6 +2292,12 @@
    "fetched": 3584,
    "matched": 0
   },
+  "Speechmatics": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 8,
+   "matched": 0
+  },
   "Sprout Social": {
    "ats": "greenhouse",
    "ok": true,
@@ -1886,6 +2316,12 @@
    "fetched": 5,
    "matched": 0
   },
+  "StackBlitz (Bolt.new)": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 2,
+   "matched": 0
+  },
   "Starburst": {
    "ats": "greenhouse",
    "ok": true,
@@ -1896,6 +2332,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs"
+  },
+  "StockX": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 18,
+   "matched": 0
   },
   "Storyblok": {
    "ats": "greenhouse",
@@ -1956,6 +2398,11 @@
    "ok": false,
    "error": "HTTP 429 for https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs"
   },
+  "TD Bank": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs"
+  },
   "Taboola": {
    "ats": "greenhouse",
    "ok": true,
@@ -1968,6 +2415,12 @@
    "fetched": 98,
    "matched": 0
   },
+  "Tamara": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 42,
+   "matched": 0
+  },
   "Target": {
    "ats": "workday",
    "ok": false,
@@ -1977,6 +2430,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 17,
+   "matched": 0
+  },
+  "Tavily": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 13,
    "matched": 0
   },
   "Temporal": {
@@ -2008,6 +2467,12 @@
    "fetched": 81,
    "matched": 0
   },
+  "Too Good To Go": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 52,
+   "matched": 0
+  },
   "Toptal": {
    "ats": "lever",
    "ok": true,
@@ -2032,8 +2497,9 @@
   },
   "Trellix": {
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP 429 for https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs"
+   "ok": true,
+   "fetched": 28,
+   "matched": 0
   },
   "Trimble": {
    "ats": "workday",
@@ -2067,6 +2533,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 103,
+   "matched": 0
+  },
+  "Typeface": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 16,
    "matched": 0
   },
   "Typeform": {
@@ -2108,6 +2580,12 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs"
+  },
+  "Uniswap Labs": {
+   "ats": "ashby",
+   "ok": true,
+   "fetched": 6,
+   "matched": 0
   },
   "Unisys": {
    "ats": "workday",
@@ -2161,6 +2639,12 @@
    "fetched": 35,
    "matched": 0
   },
+  "WalkMe": {
+   "ats": "lever",
+   "ok": true,
+   "fetched": 37,
+   "matched": 0
+  },
   "Warner Bros Discovery": {
    "ats": "workday",
    "ok": false,
@@ -2190,6 +2674,12 @@
    "fetched": 19,
    "matched": 0
   },
+  "Wellhub (Gympass)": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 73,
+   "matched": 0
+  },
   "Wells Fargo": {
    "ats": "workday",
    "ok": false,
@@ -2217,6 +2707,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 84,
+   "matched": 0
+  },
+  "Wolt": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 183,
    "matched": 0
   },
   "Wolters Kluwer": {
@@ -2251,6 +2747,12 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 47,
+   "matched": 0
+  },
+  "Xendit": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 17,
    "matched": 0
   },
   "Yahoo": {
@@ -2320,6 +2822,12 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 345,
+   "matched": 0
+  },
+  "Zuora": {
+   "ats": "greenhouse",
+   "ok": true,
+   "fetched": 44,
    "matched": 0
   },
   "eBay": {
@@ -2401,6 +2909,62 @@
   }
  },
  "jobs": [
+  {
+   "uid": "ashby:smallest:ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+   "company": "Smallest AI",
+   "title": "Backend Engineer - Payments",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+   "source": "ashby",
+   "posted_at": "2026-12-17T08:53:26.064+00:00",
+   "remote": null,
+   "department": "Engineering",
+   "first_seen": "2026-12-19T13:15:33+00:00",
+   "group": "Smallest AI",
+   "post_url": null
+  },
+  {
+   "uid": "greenhouse:addepar1:8972729002",
+   "company": "Addepar",
+   "title": "Software Engineer - Trading",
+   "location": "Pune, India",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8972729002",
+   "source": "greenhouse",
+   "posted_at": "2026-12-14T02:16:43-05:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-19T13:15:33+00:00",
+   "group": "Addepar",
+   "post_url": null
+  },
+  {
+   "uid": "ashby:phantom:d8ee7f59-0f80-437f-908e-bfe603cb078a",
+   "company": "Phantom",
+   "title": "Software Engineer, Backend (Trading)",
+   "location": "Remote",
+   "url": "https://jobs.ashbyhq.com/phantom/d8ee7f59-0f80-437f-908e-bfe603cb078a",
+   "source": "ashby",
+   "posted_at": "2026-11-05T21:44:00.448+00:00",
+   "remote": true,
+   "department": "Engineering",
+   "first_seen": "2026-12-19T13:15:33+00:00",
+   "group": "Phantom",
+   "post_url": null
+  },
+  {
+   "uid": "ashby:smallest:f0879803-4119-4278-bcfc-4f0b25df943b",
+   "company": "Smallest AI",
+   "title": "Software Engineer - Systems and Reliablity",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b",
+   "source": "ashby",
+   "posted_at": "2026-10-22T06:39:18.256+00:00",
+   "remote": null,
+   "department": "Engineering",
+   "first_seen": "2026-12-19T13:15:33+00:00",
+   "group": "Smallest AI",
+   "post_url": null
+  },
   {
    "uid": "indeed:in-6414d81d9abb041d",
    "company": "Rezifi",
