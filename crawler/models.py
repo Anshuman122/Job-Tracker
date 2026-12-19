@@ -27,6 +27,13 @@ class PortalSettings:
 
 
 @dataclass
+class PostSettings:
+    telegram_channels: list[str] = field(default_factory=list)
+    hackernews: bool = False
+    keep_days: int = 7      # posts stay on the dashboard this long
+
+
+@dataclass
 class Profile:
     roles: list[str] = field(default_factory=list)
     exclude: list[str] = field(default_factory=list)
@@ -35,6 +42,7 @@ class Profile:
     max_age_days: int = 0
     search_terms: list[str] = field(default_factory=list)
     portals: PortalSettings = field(default_factory=PortalSettings)
+    posts: PostSettings = field(default_factory=PostSettings)
 
     @property
     def terms(self) -> list[str]:
@@ -58,7 +66,8 @@ class Job:
     remote: bool | None = None
     department: str | None = None
     first_seen: str | None = None  # set by the store
-    group: str | None = None       # what was crawled to find it: company name, or "portal:<site>"
+    group: str | None = None       # what was crawled to find it: company name, "portal:<site>", "posts:..."
+    post_url: str | None = None    # for hiring posts: the post itself (url = the apply link in it)
 
     @property
     def group_key(self) -> str:

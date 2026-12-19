@@ -1,15 +1,16 @@
 # Job Tracker
 
-Personal job tracker. Tumhari target companies ke **official career pages** (har 15 minute) aur **job portals** jaise LinkedIn, Indeed, Naukri, Glassdoor (har 2 ghante) check karta hai. Tumhare role se match hone wale jobs ek dashboard pe dikhata hai aur naye jobs ka **Telegram alert** bhejta hai. Kharcha: ₹0.
+Personal job tracker. Tumhari target companies ke **official career pages** (har 15 minute), **job portals** jaise LinkedIn, Indeed, Naukri, Glassdoor (har 2 ghante) aur **hiring posts** (Telegram job channels, Hacker News, har ghante) check karta hai. Tumhare role se match hone wale jobs ek dashboard pe dikhata hai aur naye jobs ka **Telegram alert** bhejta hai. Kharcha: ₹0.
 
 ```
 companies.yaml + profile.yaml
         │
         ▼
-GitHub Actions ─┬─ careers.yml (har 15 min) ─┐
-                └─ portals.yml (har 2 ghante) ┴─► data/jobs.json ──► Dashboard (Render static site)
-                                                       │              [Apply →] job page
-                                                       └──► Telegram alert (naye jobs)
+GitHub Actions ─┬─ careers.yml (har 15 min) ──┐
+                ├─ portals.yml (har 2 ghante) ─┼─► data/jobs.json ──► Dashboard (Render static site)
+                └─ posts.yml   (har ghante) ───┘        │              [Apply →] job page  [Post ↗]
+PC (Task Scheduler): LinkedIn + Glassdoor ──────────────┤
+                                                        └──► Telegram alert (naye jobs)
 ```
 
 ## Kya support hai
@@ -22,7 +23,15 @@ GitHub Actions ─┬─ careers.yml (har 15 min) ─┐
 | SmartRecruiters | `jobs.smartrecruiters.com/BoschGroup` | ✅ |
 | Workday | `nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite` | ✅ |
 | Custom career sites | `careers.infosys.com` | ⏳ next phase |
-| Hiring posts (Telegram, Reddit, HN) | | ⏳ next phase |
+
+| Hiring posts | Status |
+| --- | --- |
+| Telegram job channels (public) | ✅ `t.me/s/<channel>` web preview, bina login |
+| Hacker News "Who is hiring?" | ✅ monthly thread, free API |
+| Reddit | ❌ bina login har request block (403/429) |
+| LinkedIn posts | ❌ post search ke liye login chahiye |
+
+Posts free-text hote hain, isliye company / role / location post ke text se nikale jaate hain ("Role: ...", "X is hiring for ..."). Post me kahin bhi role ho to match hota hai; exclude words sirf title pe lagte hain. Dashboard pe **Apply →** post ke andar wala apply link kholta hai aur **Post ↗** original post. Posts `posts.keep_days` din tak rehte hain; ek hi job kai channels me repost ho to ek hi dikhta hai.
 
 | Job portal | Status |
 | --- | --- |
@@ -38,7 +47,7 @@ Portals [JobSpy](https://github.com/speedyapply/JobSpy) se bina login padhe jaat
 
 Sirf do files edit karni hain:
 
-- **`profile.yaml`**: roles, exclude words, locations, remote, max age, aur `portals:` (kaunse portals, kahan search karna hai).
+- **`profile.yaml`**: roles, exclude words, locations, remote, max age, `portals:` (kaunse portals, kahan search karna hai) aur `posts:` (Telegram channels, Hacker News).
 - **`companies.yaml`**: company ka naam aur careers URL.
 
 GitHub pe edit karke commit karo, crawler apne aap chal jayega.
@@ -126,6 +135,7 @@ python -m crawler run --dry-run   # sirf dikhao, kuch save mat karo
 python -m crawler run --no-notify # crawl + data/jobs.json save
 python -m crawler run --only careers   # sirf career pages
 python -m crawler run --only portals   # sirf job portals
+python -m crawler run --only posts     # sirf hiring posts (Telegram + HN)
 python -m crawler telegram-test   # Telegram setup check (env vars chahiye)
 python -m pytest -q               # tests
 
@@ -139,6 +149,7 @@ companies.yaml, profile.yaml   ← tumhari settings
 crawler/
   careers/                     ← greenhouse, lever, ashby, smartrecruiters, workday
   portals/                     ← LinkedIn, Indeed, Naukri, Glassdoor (JobSpy)
+  posts/                       ← Telegram channels, Hacker News "Who is hiring?"
   dedupe.py                    ← same job alag sources se aaye to ek hi dikhe
   detect.py                    ← URL/page se hiring system pehchanna
   matcher.py                   ← profile se filter (title, location, age)
@@ -149,6 +160,7 @@ site/                          ← dashboard (HTML/CSS/JS)
 data/                          ← jobs.json, detected.json (bot update karta hai)
 .github/workflows/careers.yml  ← career pages, har 15 min
 .github/workflows/portals.yml  ← Indeed + Naukri, har 2 ghante
+.github/workflows/posts.yml    ← hiring posts, har ghante
 scripts/windows/               ← LinkedIn + Glassdoor PC se (Task Scheduler)
 ```
 

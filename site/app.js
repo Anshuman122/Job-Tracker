@@ -4,6 +4,8 @@
   var STATUS_KEY = "jt.status.v1";
   var PORTALS = ["linkedin", "indeed", "naukri", "glassdoor", "google"];
   var isPortal = function (job) { return PORTALS.indexOf(job.source) !== -1; };
+  var POSTS = ["telegram", "hackernews"];
+  var isPost = function (job) { return POSTS.indexOf(job.source) !== -1; };
   var DAY = 24 * 60 * 60 * 1000;
   var PAGE = 200;
 
@@ -87,8 +89,9 @@
       if (state.view === "all" && st === "hidden") return false;
       if (state.view !== "all" && st !== state.view) return false;
       if (company && job.company !== company) return false;
-      if (source === "@careers" && isPortal(job)) return false;
+      if (source === "@careers" && (isPortal(job) || isPost(job))) return false;
       else if (source === "@portals" && !isPortal(job)) return false;
+      else if (source === "@posts" && !isPost(job)) return false;
       else if (source && source.charAt(0) !== "@" && job.source !== source) return false;
       if (onlyNew && !isNew(job)) return false;
       if (q) {
@@ -112,6 +115,10 @@
     ]);
     var actions = el("div", { class: "actions" }, [
       el("a", { class: "btn primary", href: url, target: "_blank", rel: "noopener noreferrer", text: "Apply →" }),
+      job.post_url && safeUrl(job.post_url) !== url
+        ? el("a", { class: "btn", href: safeUrl(job.post_url), target: "_blank", rel: "noopener noreferrer",
+            text: "Post ↗", title: "Original hiring post" })
+        : null,
       el("button", { class: "btn" + (st === "saved" ? " on" : ""), type: "button", text: st === "saved" ? "★ Saved" : "☆ Save",
         onclick: function () { setStatus(job.uid, "saved"); } }),
       el("button", { class: "btn" + (st === "applied" ? " on" : ""), type: "button", text: "✓ Applied",
@@ -185,7 +192,7 @@
         fillSelect($("company"), companies,
           "Sab companies (" + companies.length + " me matching jobs)", null, perCompany);
         fillSelect($("source"), uniq("source"), "Sab sources",
-          [["@careers", "Career pages (official)"], ["@portals", "Job portals"]]);
+          [["@careers", "Career pages (official)"], ["@portals", "Job portals"], ["@posts", "Hiring posts"]]);
         showMeta(data);
         render();
       })

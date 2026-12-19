@@ -1,0 +1,48 @@
+name: Crawl hiring posts
+
+on:
+  schedule:
+    - cron: "37 * * * *"     # every hour (Telegram channels + Hacker News)
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - profile.yaml
+      - crawler/posts/**
+      - .github/workflows/posts.yml
+
+permissions:
+  contents: write
+
+# Same group as the other crawls, so only one of them pushes data/ at a time.
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # latest main, not the commit that triggered the run
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Crawl posts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+        run: python -m crawler run --only posts
+
+      - name: Commit data if it changed
+        run: |
+          bash .github/scripts/commit-data.sh posts "data: update hiring posts"

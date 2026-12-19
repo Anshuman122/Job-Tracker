@@ -49,10 +49,12 @@ def merge(
     fresh_by_group: dict[str, list[Job]],
     failed_groups: set[str],
     active_groups: set[str],
-    incremental_groups: set[str] | frozenset = frozenset(),
+    incremental_groups: set[str] | frozenset | dict[str, int] = frozenset(),
     keep_days: int = 14,
     now: datetime | None = None,
 ) -> MergeResult:
+    """incremental_groups: groups whose crawl returns only recent jobs. A dict maps each
+    group to its own keep_days; a set uses `keep_days` for all of them."""
     now = now or datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
     first_run = previous is None
@@ -77,7 +79,6 @@ def merge(
                 updated += 1
             out[job.uid] = job
 
-    expiry = now - timedelta(days=keep_days)
     for job in prev.values():
         if job.uid in out:
             continue
@@ -85,9 +86,10 @@ def merge(
         if group not in active_groups:
             continue  # removed from config
         if group in incremental_groups:
+            days = incremental_groups[group] if isinstance(incremental_groups, dict) else keep_days
             seen = parse_date(job.first_seen)
-            if seen is not None and seen < expiry:
-                continue  # portal job older than keep_days
+            if seen is not None and seen < now - timedelta(days=days):
+                continue  # portal job / post older than keep_days
             out[job.uid] = job
         elif group in fresh_by_group and group not in failed_groups:
             continue  # career page crawled fine and the job is gone: closed

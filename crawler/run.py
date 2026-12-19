@@ -15,7 +15,7 @@ from .portals import group_for
 JOBS_FILE = DATA_DIR / "jobs.json"
 DETECT_FILE = DATA_DIR / "detected.json"
 MAX_WORKERS = 6
-SCOPES = ("all", "careers", "portals")
+SCOPES = ("all", "careers", "portals", "posts")
 
 
 def resolve(companies: list[Company], cache: DetectCache) -> tuple[list[Company], list[Company]]:
@@ -97,6 +97,36 @@ class Crawl:
             else:
                 self.ok(group, "portal", all_jobs, _filter(all_jobs, self.profile))
 
+    def posts(self) -> None:
+        from .posts import group_for as post_group
+        from .posts import hackernews, post_matches, telegram
+
+        settings = self.profile.posts
+        sources = [(post_group("telegram", ch), "telegram", ch) for ch in settings.telegram_channels]
+        if settings.hackernews:
+            sources.append((post_group("hackernews"), "hackernews", None))
+        for group, kind, channel in sources:
+            try:
+                if kind == "telegram":
+                    items = telegram.fetch_channel(channel, settings.keep_days)
+                else:
+                    items = hackernews.fetch(self.profile.roles)
+            except Exception as exc:
+                self.fail(group, kind, exc)
+                continue
+            matched = [job for job, text in items if job.url and post_matches(self.profile, job, text)]
+            self.ok(group, kind, [job for job, _ in items], matched)
+
+
+def post_groups(profile: Profile) -> dict[str, int]:
+    from .posts import group_for as post_group
+
+    days = profile.posts.keep_days
+    groups = {post_group("telegram", ch): days for ch in profile.posts.telegram_channels}
+    if profile.posts.hackernews:
+        groups[post_group("hackernews")] = days
+    return groups
+
 
 def crawl(
     send_alerts: bool = True, dry_run: bool = False, scope: str = "all", sites: list[str] | None = None
@@ -107,7 +137,8 @@ def crawl(
     profile = load_profile()
     companies = load_companies()
     portal_groups = {group_for(s) for s in profile.portals.sites}
-    active_groups = {c.name for c in companies} | portal_groups
+    incremental = {g: profile.portals.keep_days for g in portal_groups} | post_groups(profile)
+    active_groups = {c.name for c in companies} | set(incremental)
 
     run = Crawl(profile)
     unsupported: list[Company] = []
@@ -126,15 +157,14 @@ def crawl(
         else:
             print("  (profile.yaml me portals.sites khaali hai, portals skip)")
 
+    if scope in ("all", "posts"):
+        if profile.posts.telegram_channels or profile.posts.hackernews:
+            run.posts()
+        else:
+            print("  (profile.yaml me posts: khaali hai, hiring posts skip)")
+
     previous, old_stats = store.load(JOBS_FILE)
-    result = store.merge(
-        previous,
-        run.fresh,
-        run.failed,
-        active_groups,
-        incremental_groups=portal_groups,
-        keep_days=profile.portals.keep_days,
-    )
+    result = store.merge(previous, run.fresh, run.failed, active_groups, incremental_groups=incremental)
 
     print(
         f"\n{len(result.jobs)} matching jobs | {len(result.new)} new | {len(result.closed)} gone | "

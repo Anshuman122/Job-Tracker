@@ -59,3 +59,18 @@ portals:
   keep_days: 14           # portal ke jobs dashboard pe kitne din rahein
   # Portal pe kya search karna hai. Khaali = upar wale roles.
   search_terms: []
+
+# Hiring posts (bina login). Har ghante check hote hain.
+# Post me kahin bhi role ho to match; exclude words sirf post ke title/pehli line pe lagte hain.
+posts:
+  # Public Telegram channels: naam, @naam ya t.me/naam. Private channels kaam nahi karte.
+  telegram_channels:
+    - offcampus_phodenge
+    - TechUprise_Updates
+    - internfreak
+    - gocareers
+    - dot_aware
+    - jobs_and_internships_updates
+  # Hacker News ka monthly "Who is hiring?" thread (zyada tar US/remote jobs)
+  hackernews: true
+  keep_days: 7            # posts dashboard pe kitne din rahein

@@ -4,6 +4,7 @@
     python -m crawler run --only careers   # only official career pages
     python -m crawler run --only portals   # only LinkedIn / Indeed / Naukri / Glassdoor
     python -m crawler run --only portals --sites linkedin,glassdoor   # just these portals
+    python -m crawler run --only posts     # Telegram job channels + Hacker News hiring thread
     python -m crawler run --dry-run    # crawl and print, change nothing
     python -m crawler detect <url>...  # which hiring system a careers URL uses
     python -m crawler telegram-test    # send a test message
@@ -26,8 +27,9 @@ def main(argv: list[str] | None = None) -> int:
     p_run.add_argument("--no-notify", action="store_true", help="don't send Telegram alerts")
     p_run.add_argument("--dry-run", action="store_true", help="print results, don't write files or alert")
     p_run.add_argument(
-        "--only", choices=["all", "careers", "portals"], default="all",
-        help="careers = official career pages, portals = LinkedIn/Indeed/Naukri/Glassdoor",
+        "--only", choices=["all", "careers", "portals", "posts"], default="all",
+        help="careers = official career pages, portals = LinkedIn/Indeed/Naukri/Glassdoor, "
+        "posts = Telegram channels + Hacker News",
     )
     p_run.add_argument(
         "--sites", default="",

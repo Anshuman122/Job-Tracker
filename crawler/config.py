@@ -4,7 +4,7 @@ from pathlib import Path
 
 import yaml
 
-from .models import Company, PortalSettings, Profile
+from .models import Company, PortalSettings, PostSettings, Profile
 
 SUPPORTED_PORTALS = ("linkedin", "indeed", "naukri", "glassdoor", "google")
 
@@ -42,6 +42,22 @@ def load_profile(path: Path = PROFILE_FILE) -> Profile:
         max_age_days=int(raw.get("max_age_days") or 0),
         search_terms=[str(x) for x in raw.get("search_terms") or []],
         portals=_load_portals(raw.get("portals")),
+        posts=_load_posts(raw.get("posts")),
+    )
+
+
+def _load_posts(raw: dict | None) -> PostSettings:
+    raw = raw or {}
+    channels = []
+    for ch in raw.get("telegram_channels") or []:
+        # accept "name", "@name", "t.me/name", "https://t.me/s/name"
+        name = str(ch).strip().rstrip("/").split("/")[-1].lstrip("@")
+        if name and name not in channels:
+            channels.append(name)
+    return PostSettings(
+        telegram_channels=channels,
+        hackernews=bool(raw.get("hackernews", False)),
+        keep_days=int(raw.get("keep_days") or PostSettings().keep_days),
     )
 
 
