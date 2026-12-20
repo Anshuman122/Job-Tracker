@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:27:53+00:00",
+ "updated_at": "2026-12-20T05:29:49+00:00",
  "count": 111,
  "companies": {
   "100ms": {
@@ -2945,8 +2945,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 78,
-   "matched": 16
+   "fetched": 76,
+   "matched": 1,
+   "too_senior": 16
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -2958,7 +2959,8 @@
    "ats": "portal",
    "ok": true,
    "fetched": 63,
-   "matched": 8
+   "matched": 4,
+   "too_senior": 4
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3047,23 +3049,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "naukri:nk-201226000085",
-   "company": "Seacross Recruitment Services",
-   "title": "Software Developer",
-   "location": "Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
-   "url": "https://www.naukri.com/job-listings-software-developer-seacross-recruitment-services-hyderabad-pune-chennai-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-201226000085",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T22:59:39+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "naukri:nk-061026025128",
    "company": "M2P Fintech",
    "title": "SDE 1 - DevOps Engineer",
@@ -3076,21 +3061,21 @@
    "first_seen": "2026-12-19T22:59:39+00:00",
    "group": "portal:naukri",
    "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "title"
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "range"
   },
   {
-   "uid": "naukri:nk-081226056504",
-   "company": "Mouri Tech",
-   "title": "Forward Deployed Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-mouri-tech-hyderabad-10-to-15-years-081226056504",
+   "uid": "naukri:nk-201226000085",
+   "company": "Seacross Recruitment Services",
+   "title": "Software Developer",
+   "location": "Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-software-developer-seacross-recruitment-services-hyderabad-pune-chennai-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-201226000085",
    "source": "naukri",
    "posted_at": "2026-12-19",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-19T18:20:55+00:00",
+   "first_seen": "2026-12-19T22:59:39+00:00",
    "group": "portal:naukri",
    "post_url": null,
    "exp_min": null,
@@ -3110,9 +3095,26 @@
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:naukri",
    "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
+   "exp_min": 0.0,
+   "exp_max": 3.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-081226056504",
+   "company": "Mouri Tech",
+   "title": "Forward Deployed Software Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-mouri-tech-hyderabad-10-to-15-years-081226056504",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T18:20:55+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-3ded11dcd7c765f0",
@@ -4135,6 +4137,40 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "naukri:nk-191226014030",
+   "company": "Infossel Soft Solutions",
+   "title": "Software Developer (PHP / Flutter - Forward Deployed Engineer)",
+   "location": "Coimbatore(Gandhipuram), India",
+   "url": "https://www.naukri.com/job-listings-software-developer-php-flutter-forward-deployed-engineer-infossel-soft-solutions-coimbatore-1-to-4-years-191226014030",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 4.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-191226013794",
+   "company": "Mahesh Maruti Jadhav",
+   "title": "Software Developer",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-m-tech-enterprises-hyderabad-pune-bengaluru-0-to-2-years-191226013794",
+   "source": "naukri",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T12:11:49+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
+  {
    "uid": "indeed:in-7cc0e0e3cb571180",
    "company": "Manikstu Agro Pvt Ltd",
    "title": "Backend Engineer",
@@ -4208,40 +4244,6 @@
    "title": "AI & Software Engineer - API development - Pune",
    "location": "Pune, India",
    "url": "https://www.naukri.com/job-listings-ai-software-engineer-api-development-pune-onward-technologies-pune-5-to-10-years-191226015415",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226014030",
-   "company": "Infossel Soft Solutions",
-   "title": "Software Developer (PHP / Flutter - Forward Deployed Engineer)",
-   "location": "Coimbatore(Gandhipuram), India",
-   "url": "https://www.naukri.com/job-listings-software-developer-php-flutter-forward-deployed-engineer-infossel-soft-solutions-coimbatore-1-to-4-years-191226014030",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226013794",
-   "company": "Mahesh Maruti Jadhav",
-   "title": "Software Developer",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-developer-m-tech-enterprises-hyderabad-pune-bengaluru-0-to-2-years-191226013794",
    "source": "naukri",
    "posted_at": "2026-12-19",
    "remote": false,
