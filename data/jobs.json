@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T05:29:49+00:00",
- "count": 111,
+ "updated_at": "2026-12-20T05:41:50+00:00",
+ "count": 92,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -19,6 +19,11 @@
    "ok": true,
    "fetched": 4,
    "matched": 0
+  },
+  "3M": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs"
   },
   "AIG": {
    "ats": "workday",
@@ -50,7 +55,8 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 106,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "Adobe": {
    "ats": "workday",
@@ -83,8 +89,13 @@
   "Agoda": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 299,
+   "fetched": 300,
    "matched": 0
+  },
+  "Air Liquide": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs"
   },
   "Airbnb": {
    "ats": "greenhouse",
@@ -136,6 +147,11 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://ameriprise.wd5.myworkdayjobs.com/wday/cxs/ameriprise/Ameriprise/jobs"
+  },
+  "Amgen": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs"
   },
   "Amplitude": {
    "ats": "ashby",
@@ -276,6 +292,11 @@
    "fetched": 11,
    "matched": 0
   },
+  "BD": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://bdx.wd1.myworkdayjobs.com/wday/cxs/bdx/EXTERNAL_CAREER_SITE_INDIA/jobs"
+  },
   "BMO": {
    "ats": "workday",
    "ok": false,
@@ -401,6 +422,11 @@
    "fetched": 377,
    "matched": 0
   },
+  "Bristol Myers Squibb": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
+  },
   "Broadcom": {
    "ats": "workday",
    "ok": false,
@@ -428,6 +454,11 @@
    "ok": true,
    "fetched": 168,
    "matched": 0
+  },
+  "CIBC": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs"
   },
   "CME Group": {
    "ats": "workday",
@@ -472,6 +503,11 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://cardinalhealth.wd1.myworkdayjobs.com/wday/cxs/cardinalhealth/EXT/jobs"
+  },
+  "Carrier": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs"
   },
   "Cars24": {
    "ats": "smartrecruiters",
@@ -561,6 +597,16 @@
    "ok": false,
    "error": "HTTP 429 for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs"
   },
+  "Clarivate": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://clarivate.wd3.myworkdayjobs.com/wday/cxs/clarivate/Clarivate_Careers/jobs"
+  },
+  "Clearwater Analytics": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://clearwateranalytics.wd1.myworkdayjobs.com/wday/cxs/clearwateranalytics/Clearwater_Analytics_Careers/jobs"
+  },
   "Clerk": {
    "ats": "ashby",
    "ok": true,
@@ -588,7 +634,7 @@
   "Cloudflare": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 561,
+   "fetched": 560,
    "matched": 0
   },
   "Coca-Cola": {
@@ -654,6 +700,11 @@
    "ok": true,
    "fetched": 329,
    "matched": 0
+  },
+  "Corteva": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://corteva.wd5.myworkdayjobs.com/wday/cxs/corteva/Corteva/jobs"
   },
   "Coupa": {
    "ats": "lever",
@@ -975,6 +1026,11 @@
    "fetched": 38,
    "matched": 0
   },
+  "Flex": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs"
+  },
   "Flexport": {
    "ats": "greenhouse",
    "ok": true,
@@ -1065,6 +1121,11 @@
    "ok": false,
    "error": "HTTP 429 for https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
   },
+  "Gilead": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://gilead.wd1.myworkdayjobs.com/wday/cxs/gilead/gileadcareers/jobs"
+  },
   "GitLab": {
    "ats": "greenhouse",
    "ok": true,
@@ -1101,9 +1162,8 @@
   },
   "Goodyear": {
    "ats": "workday",
-   "ok": true,
-   "fetched": 4,
-   "matched": 0
+   "ok": false,
+   "error": "HTTP 429 for https://goodyear.wd1.myworkdayjobs.com/wday/cxs/goodyear/GoodyearCareers/jobs"
   },
   "Gopuff": {
    "ats": "lever",
@@ -1205,6 +1265,11 @@
    "fetched": 77,
    "matched": 0
   },
+  "Hitachi": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs"
+  },
   "Home Depot": {
    "ats": "workday",
    "ok": false,
@@ -1228,6 +1293,11 @@
    "fetched": 81,
    "matched": 0
   },
+  "Humana": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://humana.wd5.myworkdayjobs.com/wday/cxs/humana/Humana_External_Career_Site/jobs"
+  },
   "Huntress": {
    "ats": "greenhouse",
    "ok": true,
@@ -1238,12 +1308,18 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 135,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "IQVIA": {
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+  },
+  "Illumina": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://illumina.wd1.myworkdayjobs.com/wday/cxs/illumina/illumina-careers/jobs"
   },
   "Illumio": {
    "ats": "ashby",
@@ -1297,6 +1373,16 @@
    "fetched": 85,
    "matched": 0
   },
+  "JLL": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+  },
+  "Jabil": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs"
+  },
   "Johnson & Johnson": {
    "ats": "workday",
    "ok": false,
@@ -1341,6 +1427,11 @@
    "fetched": 4,
    "matched": 0
   },
+  "Kimberly-Clark": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs"
+  },
   "Kiwi": {
    "ats": "ashby",
    "ok": true,
@@ -1357,7 +1448,8 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 131,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "Kraft Heinz": {
    "ats": "workday",
@@ -1486,6 +1578,11 @@
    "ok": false,
    "error": "HTTP 429 for https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/LBG_Careers/jobs"
   },
+  "Logitech": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs"
+  },
   "London Stock Exchange Group": {
    "ats": "workday",
    "ok": false,
@@ -1540,6 +1637,11 @@
    "ats": "workday",
    "ok": false,
    "error": "HTTP 429 for https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs"
+  },
+  "Magna": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://magna.wd3.myworkdayjobs.com/wday/cxs/magna/Magna/jobs"
   },
   "Manulife": {
    "ats": "workday",
@@ -1615,7 +1717,8 @@
    "ats": "lever",
    "ok": true,
    "fetched": 18,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "Mixpanel": {
    "ats": "greenhouse",
@@ -1650,7 +1753,8 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 455,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "Moniepoint": {
    "ats": "greenhouse",
@@ -1690,7 +1794,8 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 157,
-   "matched": 8
+   "matched": 1,
+   "too_senior": 7
   },
   "NVIDIA": {
    "ats": "workday",
@@ -1939,7 +2044,8 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 18,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "Philips": {
    "ats": "workday",
@@ -2119,6 +2225,11 @@
    "fetched": 33,
    "matched": 0
   },
+  "ResMed": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://resmed.wd3.myworkdayjobs.com/wday/cxs/resmed/ResMed_External_Careers/jobs"
+  },
   "Rev": {
    "ats": "ashby",
    "ok": true,
@@ -2169,7 +2280,8 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 240,
-   "matched": 3
+   "matched": 1,
+   "too_senior": 2
   },
   "Runway": {
    "ats": "ashby",
@@ -2320,13 +2432,15 @@
    "ats": "ashby",
    "ok": true,
    "fetched": 2,
-   "matched": 2
+   "matched": 1,
+   "too_senior": 1
   },
   "Smartsheet": {
    "ats": "greenhouse",
    "ok": true,
    "fetched": 80,
-   "matched": 2
+   "matched": 0,
+   "too_senior": 2
   },
   "Snap": {
    "ats": "workday",
@@ -2431,7 +2545,8 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 741,
-   "matched": 2
+   "matched": 1,
+   "too_senior": 1
   },
   "Stryker": {
    "ats": "workday",
@@ -2450,17 +2565,24 @@
    "fetched": 25,
    "matched": 0
   },
+  "Sun Life": {
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP 429 for https://sunlife.wd3.myworkdayjobs.com/wday/cxs/sunlife/Experienced-Jobs/jobs"
+  },
   "Supabase": {
    "ats": "ashby",
    "ok": true,
    "fetched": 83,
-   "matched": 5
+   "matched": 2,
+   "too_senior": 3
   },
   "SurveyMonkey": {
    "ats": "ashby",
    "ok": true,
    "fetched": 31,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "Swiggy": {
    "ats": "smartrecruiters",
@@ -2569,7 +2691,8 @@
    "ats": "greenhouse",
    "ok": true,
    "fetched": 89,
-   "matched": 1
+   "matched": 0,
+   "too_senior": 1
   },
   "TransUnion": {
    "ats": "workday",
@@ -2583,9 +2706,8 @@
   },
   "Trellix": {
    "ats": "workday",
-   "ok": true,
-   "fetched": 28,
-   "matched": 0
+   "ok": false,
+   "error": "HTTP 429 for https://trellix.wd1.myworkdayjobs.com/wday/cxs/trellix/EnterpriseCareers/jobs"
   },
   "Trimble": {
    "ats": "workday",
@@ -2922,7 +3044,7 @@
   "Zscaler": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 345,
+   "fetched": 344,
    "matched": 0
   },
   "Zuora": {
@@ -3234,57 +3356,6 @@
    "exp_min": 0.0,
    "exp_max": null,
    "exp_source": "text"
-  },
-  {
-   "uid": "ashby:smallest:ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
-   "company": "Smallest AI",
-   "title": "Backend Engineer - Payments",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
-   "source": "ashby",
-   "posted_at": "2026-12-17T08:53:26.064+00:00",
-   "remote": null,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T13:15:33+00:00",
-   "group": "Smallest AI",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:addepar1:8972729002",
-   "company": "Addepar",
-   "title": "Software Engineer - Trading",
-   "location": "Pune, India",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8972729002",
-   "source": "greenhouse",
-   "posted_at": "2026-12-14T02:16:43-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:15:33+00:00",
-   "group": "Addepar",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "ashby:phantom:d8ee7f59-0f80-437f-908e-bfe603cb078a",
-   "company": "Phantom",
-   "title": "Software Engineer, Backend (Trading)",
-   "location": "Remote",
-   "url": "https://jobs.ashbyhq.com/phantom/d8ee7f59-0f80-437f-908e-bfe603cb078a",
-   "source": "ashby",
-   "posted_at": "2026-11-05T21:44:00.448+00:00",
-   "remote": true,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T13:15:33+00:00",
-   "group": "Phantom",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "ashby:smallest:f0879803-4119-4278-bcfc-4f0b25df943b",
@@ -3695,91 +3766,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "greenhouse:nice:5078904101",
-   "company": "NICE",
-   "title": "Software Engineer (Business Intelligence)",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5078904101?gh_jid=5078904101",
-   "source": "greenhouse",
-   "posted_at": "2026-12-17T01:15:17-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:nice:5078898101",
-   "company": "NICE",
-   "title": "Software Engineer, CX",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5078898101?gh_jid=5078898101",
-   "source": "greenhouse",
-   "posted_at": "2026-12-16T03:37:08-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:nice:5078900101",
-   "company": "NICE",
-   "title": "Software Engineer, CX",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5078900101?gh_jid=5078900101",
-   "source": "greenhouse",
-   "posted_at": "2026-12-15T05:03:18-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:nice:5073576101",
-   "company": "NICE",
-   "title": "Software Engineer, CX",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5073576101?gh_jid=5073576101",
-   "source": "greenhouse",
-   "posted_at": "2026-12-14T01:50:51-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:nice:5073612101",
-   "company": "NICE",
-   "title": "Software Engineer, CX",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5073612101?gh_jid=5073612101",
-   "source": "greenhouse",
-   "posted_at": "2026-12-10T02:31:54-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "greenhouse:deliveroo:8456045",
    "company": "Deliveroo",
    "title": "Software Engineer- (Market Accelerator)",
@@ -3791,23 +3777,6 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Deliveroo",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:rubrik:8405589",
-   "company": "Rubrik",
-   "title": "Software Engineer - Enterprise Apps",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
-   "source": "greenhouse",
-   "posted_at": "2026-12-03T23:52:35-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Rubrik",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -3831,74 +3800,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "greenhouse:imc:5049643101",
-   "company": "IMC Trading",
-   "title": "Software Engineer - Data",
-   "location": "Mumbai, India",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5049643101",
-   "source": "greenhouse",
-   "posted_at": "2026-11-27T08:32:47-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "IMC Trading",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:smartsheet:8418847",
-   "company": "Smartsheet",
-   "title": "Software Engineer - Databricks",
-   "location": "Bangalore, INDIA",
-   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8418847",
-   "source": "greenhouse",
-   "posted_at": "2026-11-26T04:55:26-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Smartsheet",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:nice:5042149101",
-   "company": "NICE",
-   "title": "Specialist Software Engineer (.NET, Azure, AI)",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5042149101?gh_jid=5042149101",
-   "source": "greenhouse",
-   "posted_at": "2026-11-23T04:32:05-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:nice:5040770101",
-   "company": "NICE",
-   "title": "Specialist Software Engineer, CX",
-   "location": "India - Pune",
-   "url": "https://boards.eu.greenhouse.io/nice/jobs/5040770101?gh_jid=5040770101",
-   "source": "greenhouse",
-   "posted_at": "2026-11-23T00:03:13-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
    "company": "Hevo Data",
    "title": "Associate SDE",
@@ -3912,8 +3813,8 @@
    "group": "Hevo Data",
    "post_url": null,
    "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "greenhouse:rubrik:8349847",
@@ -3933,57 +3834,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "greenhouse:rubrik:8377184",
-   "company": "Rubrik",
-   "title": "Software Engineer - UI Test",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184",
-   "source": "greenhouse",
-   "posted_at": "2026-11-12T13:07:31-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Rubrik",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "ashby:supabase:0055f731-cffa-4c74-9c00-8abfa579873d",
-   "company": "Supabase",
-   "title": "Software Engineer - AI Tooling",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d",
-   "source": "ashby",
-   "posted_at": "2026-11-10T17:43:44.365+00:00",
-   "remote": true,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "company": "Supabase",
-   "title": "Software Engineer - AI Tooling Infrastructure",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "source": "ashby",
-   "posted_at": "2026-10-31T08:47:34.051+00:00",
-   "remote": true,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "greenhouse:nice:5020189101",
    "company": "NICE",
    "title": "Specialist Software Engineer, Actimize (.NET Fullstack)",
@@ -3995,40 +3845,6 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "greenhouse:smartsheet:8317352",
-   "company": "Smartsheet",
-   "title": "Software Engineer - Full Stack",
-   "location": "Bangalore, INDIA",
-   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8317352",
-   "source": "greenhouse",
-   "posted_at": "2026-10-27T01:31:00-04:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Smartsheet",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "ashby:supabase:950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "company": "Supabase",
-   "title": "Data API Engineer",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "source": "ashby",
-   "posted_at": "2026-10-24T16:04:20.762+00:00",
-   "remote": true,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Supabase",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4710,9 +4526,9 @@
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000167090678",
@@ -4727,9 +4543,9 @@
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166910799",
@@ -4744,9 +4560,9 @@
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166909859",
@@ -4761,9 +4577,9 @@
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166829990",
@@ -4778,9 +4594,9 @@
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166830198",
@@ -4795,9 +4611,9 @@
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
   },
   {
    "uid": "workday:nvidia:JR2020625",
@@ -4881,25 +4697,8 @@
    "group": "Stripe",
    "post_url": null,
    "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
-   "uid": "greenhouse:stripe:8185012",
-   "company": "Stripe",
-   "title": "Software Engineer, Payin",
-   "location": "Bengaluru",
-   "url": "https://stripe.com/jobs/search?gh_jid=8185012",
-   "source": "greenhouse",
-   "posted_at": "2026-10-20T04:52:23-04:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Stripe",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_max": 1,
+   "exp_source": "text"
   }
  ]
 }
