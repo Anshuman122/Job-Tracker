@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:20:13+00:00",
+ "updated_at": "2026-12-20T02:01:30+00:00",
  "count": 136,
  "companies": {
   "100ms": {
@@ -842,7 +842,7 @@
   "Elastic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 324,
+   "fetched": 323,
    "matched": 0
   },
   "Elevance Health": {
@@ -972,7 +972,7 @@
   "Flatiron Health": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 34,
+   "fetched": 38,
    "matched": 0
   },
   "Flexport": {
@@ -1101,8 +1101,9 @@
   },
   "Goodyear": {
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP 429 for https://goodyear.wd1.myworkdayjobs.com/wday/cxs/goodyear/GoodyearCareers/jobs"
+   "ok": true,
+   "fetched": 4,
+   "matched": 0
   },
   "Gopuff": {
    "ats": "lever",
@@ -1319,9 +1320,8 @@
   },
   "Kantar": {
    "ats": "workday",
-   "ok": true,
-   "fetched": 1,
-   "matched": 0
+   "ok": false,
+   "error": "HTTP 429 for https://kantar.wd3.myworkdayjobs.com/wday/cxs/kantar/KANTAR/jobs"
   },
   "Karat": {
    "ats": "greenhouse",
@@ -1775,7 +1775,7 @@
   "Notion": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 173,
+   "fetched": 172,
    "matched": 0
   },
   "Novartis": {
@@ -1792,7 +1792,7 @@
   "OKX": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 413,
+   "fetched": 412,
    "matched": 0
   },
   "OLX India": {
@@ -2087,7 +2087,7 @@
   "Razorpay": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "matched": 0
   },
   "Red Hat": {
@@ -2140,7 +2140,7 @@
   "Roblox": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 256,
+   "fetched": 257,
    "matched": 0
   },
   "Roboflow": {
@@ -2219,7 +2219,7 @@
   "Samsara": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 313,
+   "fetched": 312,
    "matched": 0
   },
   "Sanity": {
@@ -2778,9 +2778,8 @@
   },
   "Wells Fargo": {
    "ats": "workday",
-   "ok": true,
-   "fetched": 87,
-   "matched": 0
+   "ok": false,
+   "error": "HTTP 429 for https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs"
   },
   "Whoop": {
    "ats": "ashby",
