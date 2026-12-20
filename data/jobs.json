@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T12:01:29+00:00",
- "count": 92,
+ "updated_at": "2026-12-20T17:15:10+00:00",
+ "count": 93,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3067,9 +3067,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 67,
-   "matched": 2,
-   "too_senior": 12
+   "fetched": 39,
+   "matched": 1,
+   "too_senior": 3
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3080,9 +3080,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 42,
-   "matched": 2,
-   "too_senior": 4
+   "fetched": 36,
+   "matched": 1,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3136,6 +3136,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-2416967c079cb65b",
+   "company": "TEACHER TECHNOLOGIES",
+   "title": "Walk in For Software Developer",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=2416967c079cb65b",
+   "source": "indeed",
+   "posted_at": "2026-12-20",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-20T17:15:10+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 7.0,
+   "exp_source": "text"
+  },
   {
    "uid": "telegram:techuprise_updates/11369",
    "company": "Rapid7",
