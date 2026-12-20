@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T17:15:10+00:00",
- "count": 93,
+ "updated_at": "2026-12-20T21:31:12+00:00",
+ "count": 94,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3067,8 +3067,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 39,
-   "matched": 1,
+   "fetched": 50,
+   "matched": 2,
    "too_senior": 3
   },
   "portal:linkedin": {
@@ -3080,9 +3080,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 36,
+   "fetched": 28,
    "matched": 1,
-   "too_senior": 6
+   "too_senior": 4
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3136,6 +3136,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-be8d30751de8ec85",
+   "company": "Stage-X",
+   "title": "Backend Engineer (Fresher)",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=be8d30751de8ec85",
+   "source": "indeed",
+   "posted_at": "2026-12-20",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-20T21:31:12+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-2416967c079cb65b",
    "company": "TEACHER TECHNOLOGIES",
