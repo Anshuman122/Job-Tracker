@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:41:50+00:00",
+ "updated_at": "2026-12-20T12:01:29+00:00",
  "count": 92,
  "companies": {
   "100ms": {
@@ -3067,9 +3067,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 76,
-   "matched": 1,
-   "too_senior": 16
+   "fetched": 67,
+   "matched": 2,
+   "too_senior": 12
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3080,8 +3080,8 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 63,
-   "matched": 4,
+   "fetched": 42,
+   "matched": 2,
    "too_senior": 4
   },
   "posts:hackernews": {
@@ -3205,6 +3205,23 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "indeed:in-cf1a56aa6da206d8",
+   "company": "Nexora Technologies",
+   "title": "Software Developer",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=cf1a56aa6da206d8",
+   "source": "indeed",
+   "posted_at": "2026-12-19",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-19T18:20:55+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 5.0,
+   "exp_source": "text"
+  },
+  {
    "uid": "naukri:nk-191226017001",
    "company": "Galvin Global Solutions",
    "title": "Walk-in || Associate Software Engineer",
@@ -3244,23 +3261,6 @@
    "title": "Full Stack Software Developer",
    "location": "MH, India",
    "url": "https://in.indeed.com/viewjob?jk=3ded11dcd7c765f0",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T18:20:55+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-cf1a56aa6da206d8",
-   "company": "Nexora Technologies",
-   "title": "Software Developer",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=cf1a56aa6da206d8",
    "source": "indeed",
    "posted_at": "2026-12-19",
    "remote": false,
