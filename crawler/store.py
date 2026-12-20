@@ -13,6 +13,7 @@ import json
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from typing import Callable
 
 from .dedupe import dedupe
 from .matcher import parse_date
@@ -52,9 +53,11 @@ def merge(
     incremental_groups: set[str] | frozenset | dict[str, int] = frozenset(),
     keep_days: int = 14,
     now: datetime | None = None,
+    wanted: Callable[[Job], bool] | None = None,
 ) -> MergeResult:
     """incremental_groups: groups whose crawl returns only recent jobs. A dict maps each
-    group to its own keep_days; a set uses `keep_days` for all of them."""
+    group to its own keep_days; a set uses `keep_days` for all of them.
+    wanted: old jobs that fail it are dropped (e.g. the profile's filters got stricter)."""
     now = now or datetime.now(timezone.utc)
     stamp = now.isoformat(timespec="seconds")
     first_run = previous is None
@@ -81,6 +84,8 @@ def merge(
 
     for job in prev.values():
         if job.uid in out:
+            continue
+        if wanted is not None and not wanted(job):
             continue
         group = job.group_key
         if group not in active_groups:

@@ -89,3 +89,15 @@ def fetch(company: Company, profile: Profile) -> list[Job]:
             if len(postings) < PAGE:
                 break
     return list(seen.values())
+
+
+def description(company: Company, job: Job) -> str:
+    """The job's full text, from its detail endpoint. Used to read the experience it asks for."""
+    from ..experience import strip_html
+
+    host, tenant, site = split_slug(company.slug)
+    prefix = f"https://{host}/{site}"
+    if not job.url.startswith(prefix):
+        raise ValueError(f"unexpected Workday job url {job.url}")
+    info = get_json(f"https://{host}/wday/cxs/{tenant}/{site}" + job.url[len(prefix):]).get("jobPostingInfo") or {}
+    return strip_html(info.get("jobDescription"))

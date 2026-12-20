@@ -15,3 +15,10 @@ ADAPTERS: dict[str, Fetcher] = {
     "smartrecruiters": smartrecruiters.fetch,
     "workday": workday.fetch,
 }
+
+# Systems whose job list carries no description: the full text is fetched per job,
+# only for jobs that already match, to read how much experience they ask for.
+DETAILS: dict[str, Callable[[Company, Job], str]] = {
+    "greenhouse": greenhouse.description,
+    "workday": workday.description,
+}

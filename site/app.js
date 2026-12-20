@@ -64,6 +64,19 @@
     return !isNaN(t) && Date.now() - t < DAY;
   }
 
+  function hasExp(job) {
+    return job.exp_min !== null && job.exp_min !== undefined;
+  }
+
+  function expLabel(job) {
+    if (!hasExp(job)) return null;
+    var lo = job.exp_min, hi = job.exp_max;
+    if (lo === 0 && (hi === null || hi === undefined || hi <= 1)) return "Fresher";
+    return hi !== null && hi !== undefined ? lo + "-" + hi + " yrs" : lo + "+ yrs";
+  }
+
+  var EXP_FROM = { range: "portal ne bataya", level: "company ka level", text: "description se", title: "title se" };
+
   function fillSelect(select, values, label, extra, counts) {
     var keep = select.value;
     select.innerHTML = "";
@@ -84,7 +97,9 @@
     var company = $("company").value;
     var source = $("source").value;
     var onlyNew = $("only-new").checked;
+    var onlyExp = $("only-exp").checked;
     return state.data.jobs.filter(function (job) {
+      if (onlyExp && !hasExp(job)) return false;
       var st = state.status[job.uid];
       if (state.view === "all" && st === "hidden") return false;
       if (state.view !== "all" && st !== state.view) return false;
@@ -105,7 +120,11 @@
   function card(job) {
     var st = state.status[job.uid];
     var url = safeUrl(job.url);
+    var exp = expLabel(job);
     var sub = el("div", { class: "sub" }, [
+      exp
+        ? el("span", { class: "badge exp", text: exp, title: "Experience (" + (EXP_FROM[job.exp_source] || "") + ")" })
+        : el("span", { class: "badge exp unknown", text: "exp ?", title: "Job me experience likha nahi mila" }),
       el("b", { text: job.company }),
       job.location ? el("span", { text: job.location }) : null,
       job.posted_at ? el("span", { text: "posted " + ago(job.posted_at) }) : null,
@@ -210,7 +229,7 @@
       render();
     });
   });
-  ["q", "company", "source", "only-new"].forEach(function (id) {
+  ["q", "company", "source", "only-new", "only-exp"].forEach(function (id) {
     $(id).addEventListener("input", function () { state.limit = PAGE; render(); });
   });
 

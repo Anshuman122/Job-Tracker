@@ -25,3 +25,12 @@ def fetch(company: Company, profile: Profile) -> list[Job]:
             )
         )
     return jobs
+
+
+def description(company: Company, job: Job) -> str:
+    """The job's full text (the list API has none). Used to read the experience it asks for."""
+    from ..experience import strip_html
+
+    job_id = job.uid.rsplit(":", 1)[-1]
+    data = get_json(API.format(slug=company.slug) + f"/{job_id}")
+    return strip_html(data.get("content"))

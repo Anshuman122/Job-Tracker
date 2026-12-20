@@ -3,9 +3,11 @@ from __future__ import annotations
 
 import logging
 import math
+import re
 import time
 from datetime import date, datetime
 
+from ..experience import apply, from_range_text
 from ..models import Job, Profile
 from . import group_for
 
@@ -63,7 +65,8 @@ def row_to_job(row: dict, site: str) -> Job | None:
     if not raw_id or not title or not listing:
         return None
     remote = _clean(row.get("is_remote"))
-    return Job(
+    description = _clean(row.get("description"))
+    job = Job(
         uid=f"{site}:{raw_id}",
         company=str(_clean(row.get("company")) or "Unknown").strip(),
         title=str(title).strip(),
@@ -74,7 +77,19 @@ def row_to_job(row: dict, site: str) -> Job | None:
         posted_at=_iso(row.get("date_posted")),
         remote=bool(remote) if remote is not None else None,
         group=group_for(site),
+        text=str(description) if description else None,
     )
+    # Naukri states the range itself ("3-6 Yrs"), and also puts it in the job url.
+    exp = from_range_text(_clean(row.get("experience_range")))
+    if exp is None and site == "naukri":
+        m = _NAUKRI_URL_EXP.search(listing)
+        exp = from_range_text(f"{m.group(1)}-{m.group(2)} years") if m else None
+    if exp:
+        apply(job, exp)
+    return job
+
+
+_NAUKRI_URL_EXP = re.compile(r"-(\d{1,2})-to-(\d{1,2})-years?-", re.I)
 
 
 def _search(site: str, term: str, location: str, profile: Profile, capture: _ErrorCapture) -> list[dict]:

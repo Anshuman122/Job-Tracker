@@ -43,11 +43,21 @@ Posts free-text hote hain, isliye company / role / location post ke text se nika
 
 Portals [JobSpy](https://github.com/speedyapply/JobSpy) se bina login padhe jaate hain. Har search sirf pichhle `hours_old` ghante ke jobs laati hai, isliye portal jobs dashboard pe `keep_days` din tak rehte hain. Same job career page aur portal dono pe ho to sirf career page wala dikhta hai. Do portals pe ho to ek hi dikhta hai (LinkedIn > Naukri > Indeed > Glassdoor).
 
+## Experience filter
+
+Har job kitna experience maangti hai, ye in jagahon se padha jaata hai (pehla jo mile):
+
+1. Portal / company ka diya hua: Naukri ka "0-2 Yrs", SmartRecruiters ka level (entry / associate / mid-senior).
+2. Job description ya post: "2+ years of experience", "Experience: 0-1 yrs", "Freshers", "Batch 2025/2026". Greenhouse aur Workday ki list me description nahi hoti, isliye matching jobs ka detail page ek baar khola jaata hai aur `data/experience.json` me yaad rakha jaata hai.
+3. Title: "SDE 2" / "Engineer II" = 2+ saal, "III" = 4+, "Junior" / "Associate" / "New Grad" = fresher, "AVP" / "Senior" = 5+.
+
+`profile.yaml` me `experience: {years: 0, allow_over: 1}` ka matlab: jo job 0 ya 1 saal maangti hai wo dikhegi, 2+ wali hat jaayegi. Jin jobs me experience likha hi nahi, wo dikhti hain (`hide_unknown: true` se chhup jaayengi). Dashboard pe har job pe badge dikhta hai (`Fresher`, `1-3 yrs`, ya `exp ?`), aur "Sirf jinme experience likha hai" checkbox se unknown wali chhupa sakte ho.
+
 ## Roz ka use
 
 Sirf do files edit karni hain:
 
-- **`profile.yaml`**: roles, exclude words, locations, remote, max age, `portals:` (kaunse portals, kahan search karna hai) aur `posts:` (Telegram channels, Hacker News).
+- **`profile.yaml`**: roles, exclude words, locations, remote, max age, `experience:` (tumhara experience), `portals:` (kaunse portals, kahan search karna hai) aur `posts:` (Telegram channels, Hacker News).
 - **`companies.yaml`**: company ka naam aur careers URL.
 
 GitHub pe edit karke commit karo, crawler apne aap chal jayega.

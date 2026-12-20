@@ -5,6 +5,8 @@
     python -m crawler run --only portals   # only LinkedIn / Indeed / Naukri / Glassdoor
     python -m crawler run --only portals --sites linkedin,glassdoor   # just these portals
     python -m crawler run --only posts     # Telegram job channels + Hacker News hiring thread
+    python -m crawler run --only careers --skip-ats workday   # GitHub: Workday blocks its IPs
+    python -m crawler run --only careers --ats workday        # PC task: only Workday companies
     python -m crawler run --dry-run    # crawl and print, change nothing
     python -m crawler detect <url>...  # which hiring system a careers URL uses
     python -m crawler telegram-test    # send a test message
@@ -35,6 +37,14 @@ def main(argv: list[str] | None = None) -> int:
         "--sites", default="",
         help="comma list: crawl only these portals this run, e.g. linkedin,glassdoor (must be in profile.yaml)",
     )
+    p_run.add_argument(
+        "--ats", default="",
+        help="comma list: crawl only career pages on these hiring systems, e.g. workday",
+    )
+    p_run.add_argument(
+        "--skip-ats", default="",
+        help="comma list: skip career pages on these hiring systems, e.g. workday (they keep their last jobs)",
+    )
 
     p_det = sub.add_parser("detect", help="detect the hiring system of careers URLs")
     p_det.add_argument("urls", nargs="+")
@@ -46,8 +56,13 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "run":
         from .run import crawl
 
-        sites = [s.strip().lower() for s in args.sites.split(",") if s.strip()] or None
-        return crawl(send_alerts=not args.no_notify, dry_run=args.dry_run, scope=args.only, sites=sites)
+        def as_list(text: str) -> list[str] | None:
+            return [s.strip().lower() for s in text.split(",") if s.strip()] or None
+
+        return crawl(
+            send_alerts=not args.no_notify, dry_run=args.dry_run, scope=args.only, sites=as_list(args.sites),
+            ats=as_list(args.ats), skip_ats=as_list(args.skip_ats),
+        )
 
     if args.cmd == "detect":
         for url in args.urls:

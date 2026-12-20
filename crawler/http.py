@@ -1,6 +1,7 @@
 """Small HTTP helper: one session, retries, and a polite delay per host."""
 from __future__ import annotations
 
+import os
 import threading
 import time
 from urllib.parse import urlparse
@@ -14,8 +15,8 @@ USER_AGENT = (
 TIMEOUT = 30
 MIN_GAP_PER_HOST = 0.5  # seconds between two requests to the same host
 # All Workday tenants (<tenant>.wdN.myworkdayjobs.com) share one rate limit per IP,
-# and GitHub's runner IPs hit it fast, so they are throttled as a single host.
-SHARED_HOSTS = {"myworkdayjobs.com": 1.0}
+# so they are throttled as a single host. JT_WORKDAY_GAP (seconds) overrides the gap.
+SHARED_HOSTS = {"myworkdayjobs.com": float(os.environ.get("JT_WORKDAY_GAP") or 1.0)}
 COOLDOWN_AFTER_429 = 20.0  # seconds every request to that host waits after a 429
 
 _session = requests.Session()

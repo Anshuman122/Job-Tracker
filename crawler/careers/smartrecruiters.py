@@ -5,6 +5,7 @@ downloading everything.
 """
 from __future__ import annotations
 
+from ..experience import apply, from_level
 from ..http import get_json
 from ..models import Company, Job, Profile
 
@@ -28,7 +29,7 @@ def fetch(company: Company, profile: Profile) -> list[Job]:
                 raw_loc = loc.get("fullLocation") or ", ".join(
                     x for x in (loc.get("city"), loc.get("region"), loc.get("country")) if x
                 )
-                seen[pid] = Job(
+                job = Job(
                     uid=f"smartrecruiters:{company.slug}:{pid}",
                     company=company.name,
                     title=(p.get("name") or "").strip(),
@@ -39,6 +40,10 @@ def fetch(company: Company, profile: Profile) -> list[Job]:
                     remote=bool(loc.get("remote")) or None,
                     department=(p.get("department") or {}).get("label"),
                 )
+                level = from_level((p.get("experienceLevel") or {}).get("id"))
+                if level:
+                    apply(job, level)
+                seen[pid] = job
             if len(content) < PAGE:
                 break
     return list(seen.values())

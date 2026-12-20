@@ -1,10 +1,11 @@
 <#
 .SYNOPSIS
-  Crawl LinkedIn + Glassdoor from this PC and push the jobs to GitHub.
+  Crawl LinkedIn + Glassdoor and the Workday career sites from this PC and push the jobs to GitHub.
 
 .DESCRIPTION
-  GitHub's servers get blocked by LinkedIn and Glassdoor; a home connection usually
-  does not. Task Scheduler runs this script every few hours (see install-task.ps1).
+  GitHub's servers get blocked by LinkedIn and Glassdoor, and Workday answers them
+  with HTTP 429; a home connection usually is not blocked. Task Scheduler runs this
+  script every few hours (see install-task.ps1).
 
   It works in its OWN copy of the repo (%LOCALAPPDATA%\JobTracker\repo), never in
   your project folder, so your unsaved edits are never committed by mistake.
@@ -15,6 +16,8 @@
 #>
 param(
     [string]$Sites = "linkedin,glassdoor",
+    [string]$CareerAts = "workday",   # career pages GitHub can't crawl; "" = none
+    [string]$WorkdayGap = "0.3",      # seconds between Workday requests (GitHub uses 1.0)
     [string]$Root = (Join-Path $env:LOCALAPPDATA "JobTracker"),
     [string]$RepoUrl = "https://github.com/Anshuman122/Job-Tracker.git"
 )
@@ -41,19 +44,27 @@ function Invoke-Git {
 }
 
 function Invoke-Crawl([switch]$NoNotify) {
-    $crawlArgs = @("-m", "crawler", "run", "--only", "portals", "--sites", $Sites)
-    if ($NoNotify) { $crawlArgs += "--no-notify" }
+    $runs = @()
+    if ($Sites) { $runs += , @("--only", "portals", "--sites", $Sites) }
+    if ($CareerAts) { $runs += , @("--only", "careers", "--ats", $CareerAts) }
     $env:PYTHONIOENCODING = "utf-8"
+    $env:JT_WORKDAY_GAP = $WorkdayGap
+    $worst = 0
     Push-Location $repo
     try {
-        & $py @crawlArgs 2>&1 | ForEach-Object { "$_" } | Add-Content -Path $log -Encoding UTF8
-        return $LASTEXITCODE
+        foreach ($run in $runs) {
+            $crawlArgs = @("-m", "crawler", "run") + $run
+            if ($NoNotify) { $crawlArgs += "--no-notify" }
+            & $py @crawlArgs 2>&1 | ForEach-Object { "$_" } | Add-Content -Path $log -Encoding UTF8
+            if ($LASTEXITCODE -ne 0) { $worst = $LASTEXITCODE }
+        }
+        return $worst
     } finally {
         Pop-Location
     }
 }
 
-Write-Log "=== start (sites: $Sites) ==="
+Write-Log "=== start (sites: $Sites; career pages: $CareerAts) ==="
 
 # 1. Own copy of the repo, reset to the latest main
 if (-not (Test-Path (Join-Path $repo ".git"))) {
@@ -99,7 +110,7 @@ for ($attempt = 1; $attempt -le 3; $attempt++) {
     Invoke-Git add data/ | Out-Null
     & git -C $repo diff --cached --quiet
     if ($LASTEXITCODE -eq 0) { Write-Log "no changes to push"; break }
-    Invoke-Git commit -q -m "data: update portal jobs (PC: $Sites)" | Out-Null
+    Invoke-Git commit -q -m "data: update jobs (PC: $Sites $CareerAts)" | Out-Null
     if ((Invoke-Git push -q origin HEAD:main) -eq 0) { Write-Log "pushed (attempt $attempt)"; break }
     Write-Log "push rejected, redoing on latest main"
     Invoke-Git fetch -q origin main | Out-Null

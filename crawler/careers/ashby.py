@@ -1,6 +1,7 @@
 """Ashby public job board API: api.ashbyhq.com/posting-api/job-board/<slug>"""
 from __future__ import annotations
 
+from ..experience import strip_html
 from ..http import get_json
 from ..models import Company, Job, Profile
 
@@ -30,6 +31,7 @@ def fetch(company: Company, profile: Profile) -> list[Job]:
                 posted_at=j.get("publishedAt"),
                 remote=(workplace == "remote") or bool(j.get("isRemote") and workplace != "onsite") or None,
                 department=j.get("department"),
+                text=j.get("descriptionPlain") or strip_html(j.get("descriptionHtml")),
             )
         )
     return jobs

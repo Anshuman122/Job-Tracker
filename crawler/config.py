@@ -4,7 +4,7 @@ from pathlib import Path
 
 import yaml
 
-from .models import Company, PortalSettings, PostSettings, Profile
+from .models import Company, ExperienceSettings, PortalSettings, PostSettings, Profile
 
 SUPPORTED_PORTALS = ("linkedin", "indeed", "naukri", "glassdoor", "google")
 
@@ -43,6 +43,17 @@ def load_profile(path: Path = PROFILE_FILE) -> Profile:
         search_terms=[str(x) for x in raw.get("search_terms") or []],
         portals=_load_portals(raw.get("portals")),
         posts=_load_posts(raw.get("posts")),
+        experience=_load_experience(raw.get("experience")),
+    )
+
+
+def _load_experience(raw: dict | None) -> ExperienceSettings:
+    raw = raw or {}
+    years = raw.get("years")
+    return ExperienceSettings(
+        years=float(years) if years is not None and str(years).strip() != "" else None,
+        allow_over=float(raw.get("allow_over", 1) or 0),
+        hide_unknown=bool(raw.get("hide_unknown", False)),
     )
 
 

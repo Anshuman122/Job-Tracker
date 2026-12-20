@@ -34,6 +34,13 @@ class PostSettings:
 
 
 @dataclass
+class ExperienceSettings:
+    years: float | None = None   # your experience; None = filter off
+    allow_over: float = 1        # show jobs asking up to years + allow_over
+    hide_unknown: bool = False   # hide jobs that don't say how much experience they want
+
+
+@dataclass
 class Profile:
     roles: list[str] = field(default_factory=list)
     exclude: list[str] = field(default_factory=list)
@@ -43,6 +50,7 @@ class Profile:
     search_terms: list[str] = field(default_factory=list)
     portals: PortalSettings = field(default_factory=PortalSettings)
     posts: PostSettings = field(default_factory=PostSettings)
+    experience: ExperienceSettings = field(default_factory=ExperienceSettings)
 
     @property
     def terms(self) -> list[str]:
@@ -68,15 +76,22 @@ class Job:
     first_seen: str | None = None  # set by the store
     group: str | None = None       # what was crawled to find it: company name, "portal:<site>", "posts:..."
     post_url: str | None = None    # for hiring posts: the post itself (url = the apply link in it)
+    exp_min: float | None = None   # years of experience the job asks for (minimum)
+    exp_max: float | None = None
+    exp_source: str | None = None  # range | level | text | title | unknown; None = not checked yet
+    # Description / post text, used only while crawling to read the experience. Never saved.
+    text: str | None = field(default=None, repr=False, compare=False)
 
     @property
     def group_key(self) -> str:
         return self.group or self.company
 
     def to_dict(self) -> dict:
-        return asdict(self)
+        d = asdict(self)
+        d.pop("text", None)
+        return d
 
     @classmethod
     def from_dict(cls, d: dict) -> "Job":
-        known = {k: d.get(k) for k in cls.__dataclass_fields__}
+        known = {k: d.get(k) for k in cls.__dataclass_fields__ if k != "text"}
         return cls(**known)

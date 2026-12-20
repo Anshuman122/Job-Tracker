@@ -46,7 +46,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
-        run: python -m crawler run --only careers
+        # Workday answers HTTP 429 to GitHub's IPs; the PC task (scripts/windows) crawls it.
+        run: python -m crawler run --only careers --skip-ats workday
 
       - name: Commit data if it changed
         run: |

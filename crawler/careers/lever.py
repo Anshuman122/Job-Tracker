@@ -47,6 +47,17 @@ def fetch(company: Company, profile: Profile) -> list[Job]:
                 posted_at=posted,
                 remote=(workplace == "remote") if workplace else None,
                 department=cats.get("team"),
+                text=_text(p),
             )
         )
     return jobs
+
+
+def _text(p: dict) -> str:
+    from ..experience import strip_html
+
+    parts = [p.get("descriptionPlain") or ""]
+    for item in p.get("lists") or []:
+        parts.append(f"{item.get('text') or ''}\n{strip_html(item.get('content'))}")
+    parts.append(p.get("additionalPlain") or "")
+    return "\n".join(x for x in parts if x)

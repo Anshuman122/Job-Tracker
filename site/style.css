@@ -77,6 +77,8 @@ body {
 .badge { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 .badge.new { background: var(--good-soft); color: var(--good); font-weight: 600; }
 .badge.status { background: var(--warn-soft); color: var(--warn); }
+.badge.exp { background: var(--good-soft); color: var(--good); }
+.badge.exp.unknown { background: transparent; color: var(--muted, #888); border: 1px dashed currentColor; }
 
 .actions { display: flex; gap: 6px; flex-shrink: 0; }
 .btn {

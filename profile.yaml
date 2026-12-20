@@ -43,6 +43,14 @@ remote_ok: true
 # Isse purane jobs mat dikhao (din me). 0 = koi limit nahi.
 max_age_days: 60
 
+# Tumhara experience. Job kitna experience maangti hai, ye title ("SDE 2", "Engineer III",
+# "Junior"), portal ki range (Naukri "0-2 Yrs") ya description ("2+ years of experience",
+# "Batch 2025") se padha jaata hai. Job ka minimum <= years + allow_over ho tabhi dikhegi.
+experience:
+  years: 0                # fresher. Filter band karna ho to ye line hata do.
+  allow_over: 1           # 0-1 aur 1+ saal wali jobs bhi dikhao; 2+ wali hatao
+  hide_unknown: false     # true = jin jobs me experience likha hi nahi, unhe bhi hatao
+
 # Workday / SmartRecruiters jaise bade boards pe ye words search hote hain.
 # Khaali chhodo to upar wale roles use honge.
 search_terms: []

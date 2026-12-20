@@ -1,6 +1,6 @@
 from crawler.http import MIN_GAP_PER_HOST, throttle_key
 from crawler.models import Company
-from crawler.run import RUN_EVERY_SECONDS, WORKDAY_PER_RUN, workday_turn
+from crawler.run import pick_ats
 
 
 def test_all_workday_tenants_share_one_throttle():
@@ -14,26 +14,30 @@ def test_other_hosts_are_throttled_separately():
     assert throttle_key("https://api.lever.co/v0/postings/cred") == ("api.lever.co", MIN_GAP_PER_HOST)
 
 
-def _companies(n_workday: int, n_other: int = 3) -> list[Company]:
-    wd = [Company(f"W{i:03}", "u", "workday", f"t{i}.wd1.myworkdayjobs.com/x") for i in range(n_workday)]
-    other = [Company(f"G{i}", "u", "greenhouse", f"g{i}") for i in range(n_other)]
-    return wd + other
+def _companies() -> list[Company]:
+    return [
+        Company("Adobe", "u", "workday", "adobe.wd5.myworkdayjobs.com/x"),
+        Company("Stripe", "u", "greenhouse", "stripe"),
+        Company("CRED", "u", "lever", "cred"),
+    ]
 
 
-def test_few_workday_companies_all_crawl_every_run():
-    ready = _companies(WORKDAY_PER_RUN)
-    now, later = workday_turn(ready, now=0)
-    assert now == ready and later == []
+def _names(cs: list[Company]) -> list[str]:
+    return [c.name for c in cs]
 
 
-def test_workday_split_covers_every_company_once_per_cycle():
-    ready = _companies(WORKDAY_PER_RUN * 3 + 5)  # needs 4 slots
-    seen: list[str] = []
-    for run in range(4):
-        now, later = workday_turn(ready, now=run * RUN_EVERY_SECONDS)
-        wd_now = [c.name for c in now if c.ats == "workday"]
-        assert len(wd_now) <= WORKDAY_PER_RUN
-        assert {c.name for c in now if c.ats == "greenhouse"} == {"G0", "G1", "G2"}  # never skipped
-        assert len(now) + len(later) == len(ready)
-        seen += wd_now
-    assert sorted(seen) == sorted(c.name for c in ready if c.ats == "workday")
+def test_pick_ats_default_crawls_everything():
+    now, later = pick_ats(_companies())
+    assert _names(now) == ["Adobe", "Stripe", "CRED"] and later == []
+
+
+def test_github_skips_workday():
+    now, later = pick_ats(_companies(), skip=["workday"])
+    assert _names(now) == ["Stripe", "CRED"]
+    assert _names(later) == ["Adobe"]
+
+
+def test_pc_crawls_only_workday():
+    now, later = pick_ats(_companies(), only=["workday"])
+    assert _names(now) == ["Adobe"]
+    assert _names(later) == ["Stripe", "CRED"]
