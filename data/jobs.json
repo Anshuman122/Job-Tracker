@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T04:50:29+00:00",
- "count": 140,
+ "updated_at": "2026-12-20T05:27:53+00:00",
+ "count": 111,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -2964,7 +2964,8 @@
    "ats": "hackernews",
    "ok": true,
    "fetched": 200,
-   "matched": 5
+   "matched": 4,
+   "too_senior": 1
   },
   "posts:telegram:TechUprise_Updates": {
    "ats": "telegram",
@@ -2976,7 +2977,8 @@
    "ats": "telegram",
    "ok": true,
    "fetched": 60,
-   "matched": 12
+   "matched": 9,
+   "too_senior": 3
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
@@ -3011,32 +3013,21 @@
  },
  "jobs": [
   {
-   "uid": "indeed:in-015774c25e7b768c",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III ( Java, AWS, SQL)",
-   "location": "TS, India",
-   "url": "https://JPMorganChase.contacthr.com/154579515",
-   "source": "indeed",
-   "posted_at": "2026-12-20",
-   "remote": false,
+   "uid": "telegram:techuprise_updates/11369",
+   "company": "Rapid7",
+   "title": "Software Engineer II",
+   "location": "",
+   "url": "https://careers.rapid7.com/jobs/software-engineer-ii-pune-india-ceb8142c-d031-4e8b-be59-93970d8fb3c9",
+   "source": "telegram",
+   "posted_at": "2026-12-18T10:15:14+00:00",
+   "remote": null,
    "department": null,
-   "first_seen": "2026-12-20T04:50:29+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-ee013bce96b8e021",
-   "company": "Semtech",
-   "title": "Engineer II, Software Engineer",
-   "location": "MH, India",
-   "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/IND---Pune/Engineer-II--Software-Engineer_REQ3766",
-   "source": "indeed",
-   "posted_at": "2026-12-20",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-20T04:50:29+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "first_seen": "2026-12-20T05:27:53+00:00",
+   "group": "posts:telegram:TechUprise_Updates",
+   "post_url": "https://t.me/TechUprise_Updates/11369",
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
   },
   {
    "uid": "indeed:in-d12d77e4a0b115d5",
@@ -3050,21 +3041,10 @@
    "department": null,
    "first_seen": "2026-12-20T04:50:29+00:00",
    "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-8db6d93261286bd4",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III- SAP ABAP, Fiori, RAP",
-   "location": "MH, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=23895822&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210791264%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III-%2520SAP%2520ABAP%2C%2520Fiori%2C%2520RAP%26utm_term%3D210791264%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210791264&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-20T04:50:29+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-201226000085",
@@ -3078,7 +3058,10 @@
    "department": null,
    "first_seen": "2026-12-19T22:59:39+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-061026025128",
@@ -3092,21 +3075,10 @@
    "department": null,
    "first_seen": "2026-12-19T22:59:39+00:00",
    "group": "portal:naukri",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-dd686843dbd8dec5",
-   "company": "JPMorganChase",
-   "title": "Software Engineer II - AWS",
-   "location": "MH, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333915&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210817290%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520AWS%26utm_term%3D210817290%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210817290&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T22:59:39+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "title"
   },
   {
    "uid": "naukri:nk-081226056504",
@@ -3120,7 +3092,10 @@
    "department": null,
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226017001",
@@ -3134,7 +3109,10 @@
    "department": null,
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "indeed:in-3ded11dcd7c765f0",
@@ -3148,21 +3126,10 @@
    "department": null,
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-fe726e46bf1b0993",
-   "company": "JPMorganChase",
-   "title": "Software Engineer II - C#, .NET Core",
-   "location": "KA, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333725&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210813199%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520C%252523%2C%2520.NET%2520Core%26utm_term%3D210813199%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210813199&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T18:20:55+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-cf1a56aa6da206d8",
@@ -3176,7 +3143,10 @@
    "department": null,
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-f80e030d7dafeb8d",
@@ -3190,7 +3160,10 @@
    "department": null,
    "first_seen": "2026-12-19T18:20:55+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "telegram:internfreak/5500",
@@ -3204,7 +3177,10 @@
    "department": null,
    "first_seen": "2026-12-19T17:51:42+00:00",
    "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5500"
+   "post_url": "https://t.me/internfreak/5500",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15466",
@@ -3218,7 +3194,10 @@
    "department": null,
    "first_seen": "2026-12-19T17:51:42+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15466"
+   "post_url": "https://t.me/dot_aware/15466",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15465",
@@ -3232,7 +3211,10 @@
    "department": null,
    "first_seen": "2026-12-19T17:51:42+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15465"
+   "post_url": "https://t.me/dot_aware/15465",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15463",
@@ -3246,7 +3228,10 @@
    "department": null,
    "first_seen": "2026-12-19T17:51:42+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15463"
+   "post_url": "https://t.me/dot_aware/15463",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
   },
   {
    "uid": "ashby:smallest:ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
@@ -3260,7 +3245,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T13:15:33+00:00",
    "group": "Smallest AI",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:addepar1:8972729002",
@@ -3274,7 +3262,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:15:33+00:00",
    "group": "Addepar",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:phantom:d8ee7f59-0f80-437f-908e-bfe603cb078a",
@@ -3288,7 +3279,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T13:15:33+00:00",
    "group": "Phantom",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:smallest:f0879803-4119-4278-bcfc-4f0b25df943b",
@@ -3302,21 +3296,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T13:15:33+00:00",
    "group": "Smallest AI",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-aad95b6e1d91043b",
-   "company": "FCT",
-   "title": "Software Engineer II",
-   "location": "KA, India",
-   "url": "https://firstam.wd1.myworkdayjobs.com/faicareers/job/IND-Karnataka-Bangalore/Software-Engineer-II_R058386",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T13:04:15+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-0be3456602896419",
@@ -3330,21 +3313,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:04:15+00:00",
    "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-e921d6a4b7ce3116",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III",
-   "location": "MH, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333743&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210814477%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%26utm_term%3D210814477%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210814477&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T13:04:15+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-6414d81d9abb041d",
@@ -3358,7 +3330,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:04:15+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "telegram:dot_aware/15448",
@@ -3372,7 +3347,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15448"
+   "post_url": "https://t.me/dot_aware/15448",
+   "exp_min": 1.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15447",
@@ -3386,7 +3364,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15447"
+   "post_url": "https://t.me/dot_aware/15447",
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15444",
@@ -3400,21 +3381,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15444"
-  },
-  {
-   "uid": "telegram:dot_aware/15443",
-   "company": "Rapid7",
-   "title": "Software Engineer II",
-   "location": "",
-   "url": "https://careers.rapid7.com/jobs/software-engineer-ii-pune-india-ceb8142c-d031-4e8b-be59-93970d8fb3c9",
-   "source": "telegram",
-   "posted_at": "2026-12-17T17:52:00+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15443"
+   "post_url": "https://t.me/dot_aware/15444",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:dot_aware/15442",
@@ -3428,7 +3398,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15442"
+   "post_url": "https://t.me/dot_aware/15442",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:internfreak/5498",
@@ -3442,7 +3415,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5498"
+   "post_url": "https://t.me/internfreak/5498",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:jobs_and_internships_updates/7626",
@@ -3456,7 +3432,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:jobs_and_internships_updates",
-   "post_url": "https://t.me/jobs_and_internships_updates/7626"
+   "post_url": "https://t.me/jobs_and_internships_updates/7626",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:internfreak/5492",
@@ -3470,7 +3449,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5492"
+   "post_url": "https://t.me/internfreak/5492",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15413",
@@ -3484,7 +3466,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15413"
+   "post_url": "https://t.me/dot_aware/15413",
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:techuprise_updates/11366",
@@ -3498,7 +3483,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11366"
+   "post_url": "https://t.me/TechUprise_Updates/11366",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:gocareers/11842",
@@ -3512,7 +3500,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:gocareers",
-   "post_url": "https://t.me/gocareers/11842"
+   "post_url": "https://t.me/gocareers/11842",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:techuprise_updates/11365",
@@ -3526,7 +3517,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11365"
+   "post_url": "https://t.me/TechUprise_Updates/11365",
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15407",
@@ -3540,7 +3534,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15407"
+   "post_url": "https://t.me/dot_aware/15407",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:gocareers/11838",
@@ -3554,7 +3551,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:gocareers",
-   "post_url": "https://t.me/gocareers/11838"
+   "post_url": "https://t.me/gocareers/11838",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:internfreak/5489",
@@ -3568,7 +3568,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5489"
+   "post_url": "https://t.me/internfreak/5489",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:jobs_and_internships_updates/7616",
@@ -3582,7 +3585,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:jobs_and_internships_updates",
-   "post_url": "https://t.me/jobs_and_internships_updates/7616"
+   "post_url": "https://t.me/jobs_and_internships_updates/7616",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "telegram:jobs_and_internships_updates/7614",
@@ -3596,7 +3602,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:telegram:jobs_and_internships_updates",
-   "post_url": "https://t.me/jobs_and_internships_updates/7614"
+   "post_url": "https://t.me/jobs_and_internships_updates/7614",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "hackernews:50798628",
@@ -3610,7 +3619,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50798628"
+   "post_url": "https://news.ycombinator.com/item?id=50798628",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "hackernews:50769237",
@@ -3624,7 +3636,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50769237"
+   "post_url": "https://news.ycombinator.com/item?id=50769237",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "hackernews:50759755",
@@ -3638,7 +3653,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50759755"
+   "post_url": "https://news.ycombinator.com/item?id=50759755",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "hackernews:50739101",
@@ -3652,7 +3670,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50739101"
+   "post_url": "https://news.ycombinator.com/item?id=50739101",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "hackernews:50721228",
@@ -3666,133 +3687,10 @@
    "department": null,
    "first_seen": "2026-12-19T13:02:10+00:00",
    "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50721228"
-  },
-  {
-   "uid": "indeed:in-7ec1d501f9e355ac",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III Java Springboot AWS",
-   "location": "KA, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24238673&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210800940%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520Java%2520Springboot%2520AWS%26utm_term%3D210800940%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210800940&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-d703e5040cab824c",
-   "company": "JPMorganChase",
-   "title": "Software Engineer II - Java",
-   "location": "MH, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333920&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210817306%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520Java%26utm_term%3D210817306%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210817306&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-cb2851441c541469",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
-   "location": "TS, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333760&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210815081%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Java%2520Backend%2C%2520Kafka%2C%2520Cassandra%2C%2520Cloud%26utm_term%3D210815081%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210815081&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-98f5a25d723ec7d3",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III",
-   "location": "MH, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333691&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210805440%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%26utm_term%3D210805440%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210805440&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-97625612cf4dfd9e",
-   "company": "JPMorganChase",
-   "title": "Software Engineer II - Java Automation Engineer (AI/ML)",
-   "location": "KA, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333727&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210813496%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520II%2520-%2520Java%2520Automation%2520Engineer%2520(AI%2FML)%26utm_term%3D210813496%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210813496&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-645f6fa453c4ffa5",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III - Java, Spring Framework, AWS, Python, Kafka",
-   "location": "TS, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333798&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210815927%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Java%2C%2520Spring%2520Framework%2C%2520AWS%2C%2520Python%2C%2520Kafka%26utm_term%3D210815927%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210815927&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-a67955dbb3236815",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III - JavaFullStack, React, AWS",
-   "location": "TS, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333816&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210816474%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520JavaFullStack%2C%2520React%2C%2520AWS%26utm_term%3D210816474%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210816474&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-7252ce2440e677dd",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III - Python, AWS, Amazon Connect",
-   "location": "TS, India",
-   "url": "https://JPMorganChase.contacthr.com/154576535",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:55:17+00:00",
-   "group": "portal:indeed",
-   "post_url": null
-  },
-  {
-   "uid": "ashby:kong:1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
-   "company": "Kong",
-   "title": "Software Engineer 2, Managed Gateways",
-   "location": "Bangalore, India",
-   "url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
-   "source": "ashby",
-   "posted_at": "2026-12-17T07:05:17.125+00:00",
-   "remote": null,
-   "department": "All Cost Center",
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Kong",
-   "post_url": null
+   "post_url": "https://news.ycombinator.com/item?id=50721228",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5078904101",
@@ -3806,7 +3704,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5078898101",
@@ -3820,7 +3721,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5078900101",
@@ -3834,7 +3738,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5073576101",
@@ -3848,7 +3755,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5073612101",
@@ -3862,21 +3772,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
-  },
-  {
-   "uid": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "source": "greenhouse",
-   "posted_at": "2026-12-09T09:44:14-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "MongoDB",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:deliveroo:8456045",
@@ -3890,7 +3789,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Deliveroo",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:rubrik:8405589",
@@ -3904,7 +3806,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Rubrik",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:supabase:d0d03493-8266-4cbc-ae78-cef4195e171d",
@@ -3918,7 +3823,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Supabase",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:imc:5049643101",
@@ -3932,7 +3840,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "IMC Trading",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:smartsheet:8418847",
@@ -3946,21 +3857,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Smartsheet",
-   "post_url": null
-  },
-  {
-   "uid": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
-   "company": "MindTickle",
-   "title": "SDE-III",
-   "location": "Pune, Maharashtra | Bengaluru, Karnataka",
-   "url": "https://jobs.lever.co/mindtickle/2f32712f-bc84-4485-b2fb-99e167f54e21",
-   "source": "lever",
-   "posted_at": "2026-11-24T04:58:29.151000+00:00",
-   "remote": false,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "MindTickle",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5042149101",
@@ -3974,7 +3874,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5040770101",
@@ -3988,7 +3891,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
@@ -4002,7 +3908,10 @@
    "department": "Backend",
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Hevo Data",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "greenhouse:rubrik:8349847",
@@ -4016,21 +3925,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Rubrik",
-   "post_url": null
-  },
-  {
-   "uid": "ashby:surveymonkey:ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-   "company": "SurveyMonkey",
-   "title": "Software Engineer II - Full Stack",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/surveymonkey/ef79b729-ceb3-4725-ab3c-1314c55c1cb2",
-   "source": "ashby",
-   "posted_at": "2026-11-13T14:10:41.880+00:00",
-   "remote": true,
-   "department": "Engineering",
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "SurveyMonkey",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:rubrik:8377184",
@@ -4044,7 +3942,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Rubrik",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:supabase:0055f731-cffa-4c74-9c00-8abfa579873d",
@@ -4058,21 +3959,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Supabase",
-   "post_url": null
-  },
-  {
-   "uid": "greenhouse:towerresearchcapital:8232832",
-   "company": "Tower Research",
-   "title": "Software Engineer II",
-   "location": "Gurgaon",
-   "url": "https://www.tower-research.com/open-positions/?gh_jid=8232832",
-   "source": "greenhouse",
-   "posted_at": "2026-11-01T23:16:33-05:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T12:46:26+00:00",
-   "group": "Tower Research",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
@@ -4086,7 +3976,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Supabase",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:nice:5020189101",
@@ -4100,7 +3993,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "NICE",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:smartsheet:8317352",
@@ -4114,7 +4010,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Smartsheet",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:supabase:950e8ffc-79a5-4626-b1dd-115fcbcddad0",
@@ -4128,7 +4027,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Supabase",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "ashby:supabase:7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
@@ -4142,63 +4044,10 @@
    "department": "Engineering",
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Supabase",
-   "post_url": null
-  },
-  {
-   "uid": "glassdoor:gd-1010358813351",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III-Data Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358813351",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null
-  },
-  {
-   "uid": "linkedin:li-4424687208",
-   "company": "Deloitte",
-   "title": "Fullstack Java With React-Software Engineer II",
-   "location": "Pune Division, Maharashtra, India",
-   "url": "https://www.linkedin.com/jobs/view/4424687208",
-   "source": "linkedin",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null
-  },
-  {
-   "uid": "linkedin:li-4452742586",
-   "company": "Pearson",
-   "title": "Software Engineer III",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://www.linkedin.com/jobs/view/4452742586",
-   "source": "linkedin",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null
-  },
-  {
-   "uid": "linkedin:li-4424683201",
-   "company": "Deloitte",
-   "title": "Fullstack Java With React-Software Engineer III",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://www.linkedin.com/jobs/view/4424683201",
-   "source": "linkedin",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "linkedin:li-4477095214",
@@ -4212,7 +4061,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
    "group": "portal:linkedin",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "linkedin:li-4504134669",
@@ -4226,7 +4078,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
    "group": "portal:linkedin",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "linkedin:li-4414654409",
@@ -4240,21 +4095,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
    "group": "portal:linkedin",
-   "post_url": null
-  },
-  {
-   "uid": "linkedin:li-4503992828",
-   "company": "CIBC India",
-   "title": "Software Engineer II - .NET Fullstack [T500-31288]",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.linkedin.com/jobs/view/4503992828",
-   "source": "linkedin",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "linkedin:li-4493893138",
@@ -4268,49 +4112,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:39:34+00:00",
    "group": "portal:linkedin",
-   "post_url": null
-  },
-  {
-   "uid": "linkedin:li-4487283695",
-   "company": "PUMA Group",
-   "title": "Software Engineer II (Full stack) - Consumer Intelligence & Engagement",
-   "location": "Pune Division, Maharashtra, India",
-   "url": "https://www.linkedin.com/jobs/view/4487283695",
-   "source": "linkedin",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null
-  },
-  {
-   "uid": "linkedin:li-4502936447",
-   "company": "Outcomes®",
-   "title": "Software Engineer II",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4502936447",
-   "source": "linkedin",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null
-  },
-  {
-   "uid": "indeed:in-cdfb083df109900e",
-   "company": "JPMorganChase",
-   "title": "Software Engineer III - Fullstack Business Banking",
-   "location": "TS, India",
-   "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24047509&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210802831%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DSoftware%2520Engineer%2520III%2520-%2520Fullstack%2520Business%2520Banking%26utm_term%3D210802831%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210802831&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:35:39+00:00",
-   "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-168a42bb36f527d4",
@@ -4324,7 +4129,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:35:39+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-7cc0e0e3cb571180",
@@ -4338,7 +4146,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-a38278d26d657507",
@@ -4352,7 +4163,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-524f7c494218718a",
@@ -4366,7 +4180,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226015922",
@@ -4380,7 +4197,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226015415",
@@ -4394,7 +4214,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226014030",
@@ -4408,7 +4231,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226013794",
@@ -4422,7 +4248,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-14a8d99a4ece0da3",
@@ -4436,7 +4265,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226011700",
@@ -4450,7 +4282,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226011592",
@@ -4464,7 +4299,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226010600",
@@ -4478,7 +4316,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-d9f3603d90113ccb",
@@ -4492,7 +4333,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226015660",
@@ -4506,7 +4350,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "naukri:nk-191226010821",
@@ -4520,7 +4367,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "glassdoor:gd-1010358150691",
@@ -4534,21 +4384,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:glassdoor",
-   "post_url": null
-  },
-  {
-   "uid": "glassdoor:gd-1010358211498",
-   "company": "Microsoft",
-   "title": "Software Engineer II",
-   "location": "Hyderābād, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358211498",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "glassdoor:gd-1010358346772",
@@ -4562,7 +4401,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:glassdoor",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "glassdoor:gd-1010358039338",
@@ -4576,7 +4418,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:glassdoor",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "glassdoor:gd-1010358037721",
@@ -4590,7 +4435,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:glassdoor",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-85a74d9cfca3c103",
@@ -4604,7 +4452,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "indeed:in-87d66d75b784c67f",
@@ -4618,7 +4469,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-8bcf5d8397add28e",
@@ -4632,7 +4486,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-a8d2f282952588d3",
@@ -4646,7 +4503,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-84df374dd83dba57",
@@ -4660,7 +4520,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-f4c419f6f987df69",
@@ -4674,7 +4537,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-fbe49e30b4ebbd99",
@@ -4688,7 +4554,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-c08cbae6986a5bc4",
@@ -4702,7 +4571,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-bebee75223191327",
@@ -4716,7 +4588,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-1d9357935e7f481a",
@@ -4730,7 +4605,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-6d612cd6f0697bab",
@@ -4744,7 +4622,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-43a62fed82e9a15a",
@@ -4758,7 +4639,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "indeed:in-188a808cdc2b1955",
@@ -4772,7 +4656,10 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:nvidia:JR2032130",
@@ -4786,7 +4673,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "NVIDIA",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:nvidia:JR2031871",
@@ -4800,7 +4690,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "NVIDIA",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000167187116",
@@ -4814,7 +4707,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000167090678",
@@ -4828,7 +4724,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166910799",
@@ -4842,7 +4741,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166909859",
@@ -4856,7 +4758,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166829990",
@@ -4870,7 +4775,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "smartrecruiters:BoschGroup:744000166830198",
@@ -4884,7 +4792,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Bosch",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:nvidia:JR2020625",
@@ -4898,7 +4809,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "NVIDIA",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:nvidia:JR2030549",
@@ -4912,7 +4826,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "NVIDIA",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:nvidia:JR2022682",
@@ -4926,7 +4843,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "NVIDIA",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:nvidia:JR2025205",
@@ -4940,7 +4860,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "NVIDIA",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:stripe:8130876",
@@ -4954,7 +4877,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Stripe",
-   "post_url": null
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
   },
   {
    "uid": "greenhouse:stripe:8185012",
@@ -4968,7 +4894,10 @@
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
    "group": "Stripe",
-   "post_url": null
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   }
  ]
 }
