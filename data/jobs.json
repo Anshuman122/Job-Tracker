@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T09:40:15+00:00",
- "count": 382,
+ "updated_at": "2026-12-21T19:49:06+00:00",
+ "count": 388,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3267,9 +3267,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 89,
-   "matched": 4,
-   "too_senior": 6
+   "fetched": 95,
+   "matched": 6,
+   "too_senior": 11
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3279,7 +3279,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 73,
+   "fetched": 90,
    "matched": 2,
    "too_senior": 4
   },
@@ -3335,6 +3335,108 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-dadfb966a2588c44",
+   "company": "Lucia Financial Services",
+   "title": "Software Developer",
+   "location": "AP, India",
+   "url": "https://in.indeed.com/viewjob?jk=dadfb966a2588c44",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-6a650b95d672149f",
+   "company": "Exact IT Solutions Inc",
+   "title": "Software Engineer Trainee",
+   "location": "DL, India",
+   "url": "https://www.exactitsolutions.com/careers/",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "indeed:in-0a2dae9d39616ad0",
+   "company": "Innova Technology Solutions",
+   "title": "Software Developer Trainee",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=0a2dae9d39616ad0",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "indeed:in-38bafe6a9d8a7dda",
+   "company": "Indira Infratech Private Limited",
+   "title": "Backend Developer",
+   "location": "PB, India",
+   "url": "https://in.indeed.com/viewjob?jk=38bafe6a9d8a7dda",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "naukri:nk-040824001512",
+   "company": "Independent Recruitment Consultant (freelancer)",
+   "title": "Software Engineer And Developer",
+   "location": "Noida, Gurugram, Delhi / NCR, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-and-developer-independent-recruitment-consultant-freelancer-noida-gurugram-delhi-ncr-0-to-5-years-040824001512",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 5.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-211226025746",
+   "company": "Inquis Research Labs",
+   "title": "Forward Deployed Software Engineer",
+   "location": "India",
+   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-inquis-research-labs-hyderabad-0-to-2-years-211226025746",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
   {
    "uid": "telegram:techuprise_updates/11372",
    "company": "𝐌𝐢𝐜𝐫𝐨𝐬𝐨𝐟𝐭",
