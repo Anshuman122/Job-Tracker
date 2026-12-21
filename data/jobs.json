@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T06:49:42+00:00",
- "count": 377,
+ "updated_at": "2026-12-21T08:48:04+00:00",
+ "count": 381,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3267,9 +3267,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 64,
-   "matched": 1,
-   "too_senior": 1
+   "fetched": 89,
+   "matched": 4,
+   "too_senior": 6
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3279,9 +3279,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 74,
-   "matched": 4,
-   "too_senior": 6
+   "fetched": 73,
+   "matched": 2,
+   "too_senior": 4
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3335,6 +3335,74 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-8be93bc31bcc429d",
+   "company": "Relevance Lab",
+   "title": "Software Engineer - Full-stack",
+   "location": "KA, India",
+   "url": "https://relevancelab.hiresome.ai/apply_form/software-engineer-full-stack-6b28cebdb289adec99ba78db",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T08:48:04+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-bd48359338de34e4",
+   "company": "360digrii",
+   "title": "Software Engineer",
+   "location": "TS, India",
+   "url": "https://in.indeed.com/viewjob?jk=bd48359338de34e4",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T08:48:04+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-301126023371",
+   "company": "World Wide Logistics",
+   "title": "Junior Software Developer",
+   "location": "Chennai(Guindy), India",
+   "url": "https://www.naukri.com/job-listings-junior-software-developer-world-wide-logistics-chennai-0-to-0-years-301126023371",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T08:48:04+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-211226009628",
+   "company": "LeadIT",
+   "title": "Software developer fresher",
+   "location": "Vijayawada, Visakhapatnam, Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-fresher-leadit-vijayawada-visakhapatnam-hyderabad-0-to-0-years-211226009628",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T08:48:04+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "range"
+  },
   {
    "uid": "workday:equifax:J00180036",
    "company": "Equifax",
