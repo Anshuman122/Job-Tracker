@@ -3,11 +3,10 @@ from __future__ import annotations
 
 import logging
 import math
-import re
 import time
 from datetime import date, datetime
 
-from ..experience import apply, from_range_text
+from ..experience import apply, from_naukri_url, from_range_text
 from ..models import Job, Profile
 from . import group_for
 
@@ -82,14 +81,10 @@ def row_to_job(row: dict, site: str) -> Job | None:
     # Naukri states the range itself ("3-6 Yrs"), and also puts it in the job url.
     exp = from_range_text(_clean(row.get("experience_range")))
     if exp is None and site == "naukri":
-        m = _NAUKRI_URL_EXP.search(listing)
-        exp = from_range_text(f"{m.group(1)}-{m.group(2)} years") if m else None
+        exp = from_naukri_url(listing)
     if exp:
         apply(job, exp)
     return job
-
-
-_NAUKRI_URL_EXP = re.compile(r"-(\d{1,2})-to-(\d{1,2})-years?-", re.I)
 
 
 def _search(site: str, term: str, location: str, profile: Profile, capture: _ErrorCapture) -> list[dict]:

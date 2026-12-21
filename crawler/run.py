@@ -228,7 +228,7 @@ def crawl(
 
     previous, old_stats = store.load(JOBS_FILE)
     for j in previous or []:
-        if j.exp_source is None:  # saved before the experience filter existed: judge by title
+        if j.exp_source in (None, "unknown", "title"):  # nothing better known: re-read title / url
             experience.classify(j)
     result = store.merge(
         previous, run.fresh, run.failed, active_groups, incremental_groups=incremental,

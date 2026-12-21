@@ -62,6 +62,19 @@ def test_from_title_unknown(title):
     assert ex.from_title(title) is None
 
 
+def test_title_with_years():
+    assert ex.from_title("Forward Deployed Software Engineer || 5-10 Years | Pune") == ex.Exp(5, 10, "title")
+    assert ex.from_title("Backend Developer (3+ yrs)") == ex.Exp(3, None, "title")
+
+
+def test_old_naukri_job_reads_url():
+    j = job(exp_source="unknown")
+    j.source = "naukri"
+    j.url = "https://www.naukri.com/job-listings-software-engineer-acme-pune-3-to-6-years-191225"
+    ex.classify(j)
+    assert (j.exp_min, j.exp_max, j.exp_source) == (3, 6, "range")
+
+
 def test_range_and_strip_html():
     assert ex.from_range_text("3-6 Yrs") == ex.Exp(3, 6, "range")
     assert ex.from_range_text(None) is None

@@ -51,6 +51,18 @@ def from_range_text(value: str | None) -> Exp | None:
     return Exp(min(lo, hi), max(lo, hi), "range")
 
 
+_NAUKRI_URL = re.compile(r"-(\d{1,2})-to-(\d{1,2})-years?-", re.I)
+
+
+def from_naukri_url(url: str | None) -> Exp | None:
+    """Naukri job urls carry the range: .../job-listings-backend-developer-acme-pune-2-to-5-years-1234"""
+    m = _NAUKRI_URL.search(url or "")
+    if not m:
+        return None
+    lo, hi = sorted((float(m.group(1)), float(m.group(2))))
+    return Exp(lo, hi, "range")
+
+
 _SR_LEVELS = {
     "internship": (0, 1), "entry_level": (0, 1), "associate": (0, 2),
     "mid_senior_level": (3, None), "director": (8, None), "executive": (10, None),
@@ -152,6 +164,11 @@ _SENIOR = re.compile(
 def from_title(title: str | None) -> Exp | None:
     if not title:
         return None
+    stated = _RANGE.search(title) or re.search(rf"{_NUM}\s*\+\s*{_Y}", title, re.I)
+    if stated:  # "Backend Developer || 5-10 Years", "SDE (3+ yrs)"
+        e = from_range_text(stated.group(0))
+        if e and e.min <= MAX_SANE:
+            return Exp(e.min, e.max, "title")
     if _SENIOR.search(title):
         return Exp(5, None, "title")
     m = _TITLE_LEVEL.search(title)
@@ -196,6 +213,8 @@ def classify(job: Job, text: str | None = None) -> None:
     explicit = None
     if job.exp_source in ("range", "level") and job.exp_min is not None:
         explicit = Exp(job.exp_min, job.exp_max, job.exp_source)
+    elif job.source == "naukri":
+        explicit = from_naukri_url(job.url)
     title = from_title(job.title)
     if explicit and explicit.source == "level" and title:
         explicit = None
