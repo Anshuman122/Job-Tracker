@@ -21,6 +21,12 @@ COOLDOWN_AFTER_429 = 20.0  # seconds every request to that host waits after a 42
 
 _session = requests.Session()
 _session.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json, text/html;q=0.9"})
+# requests keeps connection pools for only 10 hosts by default. With hundreds of career
+# sites and 12 threads, pools kept getting evicted, so almost every request paid for a
+# new TLS handshake (and a CA-bundle load): CPU-bound and very slow. Keep one per host.
+_adapter = requests.adapters.HTTPAdapter(pool_connections=1000, pool_maxsize=16)
+_session.mount("https://", _adapter)
+_session.mount("http://", _adapter)
 _last_hit: dict[str, float] = {}
 _host_locks: dict[str, threading.Lock] = {}
 _registry_lock = threading.Lock()
