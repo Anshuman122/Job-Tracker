@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T06:09:45+00:00",
- "count": 462,
+ "updated_at": "2026-12-21T06:27:50+00:00",
+ "count": 465,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3264,7 +3264,7 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 57,
+   "fetched": 64,
    "matched": 1,
    "too_senior": 1
   },
@@ -3278,9 +3278,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 69,
-   "matched": 1,
-   "too_senior": 4
+   "fetched": 74,
+   "matched": 4,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3334,6 +3334,57 @@
   }
  },
  "jobs": [
+  {
+   "uid": "naukri:nk-211226004901",
+   "company": "LatentView",
+   "title": "Software Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-latentview-hyderabad-1-to-3-years-211226004901",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T06:27:50+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-211226004039",
+   "company": "Creative Hands HR",
+   "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
+   "location": "Thane, Navi Mumbai, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-211226004039",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T06:27:50+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 5.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-211226003967",
+   "company": "Creative Hands HR",
+   "title": "Software Engineer",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-211226003967",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T06:27:50+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
   {
    "uid": "workday:bristolmyerssquibb:R1609148",
    "company": "Bristol Myers Squibb",
