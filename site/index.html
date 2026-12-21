@@ -1,56 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Job Tracker</title>
-  <meta name="robots" content="noindex">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="top">
-    <div class="wrap">
-      <div class="brand">
-        <h1>Job Tracker</h1>
-        <p id="meta" class="muted">Loading…</p>
-      </div>
-      <nav class="tabs" role="tablist" aria-label="View">
-        <button class="tab active" data-view="all" role="tab">Sab <span id="n-all"></span></button>
-        <button class="tab" data-view="saved" role="tab">Saved <span id="n-saved"></span></button>
-        <button class="tab" data-view="applied" role="tab">Applied <span id="n-applied"></span></button>
-        <button class="tab" data-view="hidden" role="tab">Hidden <span id="n-hidden"></span></button>
-      </nav>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="filters" aria-label="Filters">
-      <div class="row">
-        <input id="q" type="search" placeholder="Search: title, company, location…" autocomplete="off">
-        <select id="company" aria-label="Company"><option value="">Sab companies</option></select>
-        <select id="source" aria-label="Source"><option value="">Sab sources</option></select>
-      </div>
-      <div class="row toggles">
-        <label class="pill"><input id="only-new" type="checkbox"> Naye (24 ghante)</label>
-        <label class="pill" title="Jin jobs me experience likha hi nahi (exp ?), unhe chhupao">
-          <input id="only-exp" type="checkbox"> Sirf jinme experience likha hai
-        </label>
-        <button id="reset" class="link" type="button" hidden>Filters hatao</button>
-      </div>
-    </section>
-
-    <p id="summary" class="summary muted"></p>
-    <ul id="list" class="list"></ul>
-    <p id="empty" class="empty" hidden>Koi job nahi mila. Filters badal ke dekho.</p>
-  </main>
-
-  <footer class="wrap muted foot">
-    <p>Data: official career pages (har 15 min) · job portals (har 2 ghante) · hiring posts (har ghante).
-      Saved / Applied / Hidden sirf is browser me yaad rehta hai.</p>
-    <p id="health"></p>
-  </footer>
-
-  <script src="config.js"></script>
-  <script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Job Tracker</title>
+    <script type="module" crossorigin src="./assets/index-BEpMmV60.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CBEZbqZz.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

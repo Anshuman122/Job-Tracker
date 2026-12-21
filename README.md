@@ -152,6 +152,21 @@ python -m pytest -q               # tests
 python -m http.server 8000        # phir kholo http://localhost:8000/site/
 ```
 
+### Dashboard (frontend) badalna
+
+Dashboard ka code `web/` me hai: React + Vite + Tailwind, [shadcn/ui](https://ui.shadcn.com) components (`web/src/components/ui/`) aur [React Bits](https://reactbits.dev) ke animated components (Aurora background, SpotlightCard, CountUp, GradientText, ShinyText in `web/src/components/`). Node 22+ chahiye.
+
+```bash
+cd web
+npm install
+npm run dev        # http://localhost:5173, data/jobs.json local se padhta hai, save karte hi reload
+npm run build      # site/ me build (Render yahi folder serve karta hai)
+```
+
+`web/` me badlav push karo to GitHub Action (`site.yml`) khud build karke `site/` commit kar deta hai, isliye local build bhool jao to bhi Render pe naya UI aa jaayega. Naya shadcn component: `npx shadcn@latest add <naam>`. Naya React Bits component: `npx shadcn@latest add https://reactbits.dev/r/<Naam>-TS-TW`.
+
+Dashboard pe: `/` dabao to search, stat cards pe click karo to filter, Save / Applied / Hide ke baad toast me **Undo**, upar se light/dark theme.
+
 ## Folder structure
 
 ```
@@ -166,11 +181,13 @@ crawler/
   store.py                     ← data/jobs.json, naye/closed jobs
   notify.py                    ← Telegram
   run.py, __main__.py          ← CLI
-site/                          ← dashboard (HTML/CSS/JS)
+web/                           ← dashboard ka code (React + shadcn/ui + React Bits)
+site/                          ← web/ ka build (Render ye serve karta hai, haath se edit mat karo)
 data/                          ← jobs.json, detected.json (bot update karta hai)
 .github/workflows/careers.yml  ← career pages, har 15 min
 .github/workflows/portals.yml  ← Indeed + Naukri, har 2 ghante
 .github/workflows/posts.yml    ← hiring posts, har ghante
+.github/workflows/site.yml     ← web/ badle to dashboard build karke site/ commit
 scripts/windows/               ← LinkedIn + Glassdoor PC se (Task Scheduler)
 ```
 

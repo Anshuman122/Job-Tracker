@@ -1,0 +1,55 @@
+name: Build dashboard
+
+# The dashboard's source is in web/ (React + Vite). Render serves the built files in
+# site/, so whenever web/ changes, build it and commit site/. Render redeploys from that.
+on:
+  push:
+    branches: [main]
+    paths:
+      - web/**
+      - .github/workflows/site.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+
+      - name: Commit site/ if it changed
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site/
+          if git diff --cached --quiet; then
+            echo "site/ already up to date"
+            exit 0
+          fi
+          git commit -q -m "site: build dashboard"
+          for attempt in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
