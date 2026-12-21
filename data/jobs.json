@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T05:01:37+00:00",
- "count": 100,
+ "updated_at": "2026-12-21T05:21:52+00:00",
+ "count": 93,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3067,9 +3067,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 50,
-   "matched": 2,
-   "too_senior": 3
+   "fetched": 57,
+   "matched": 1,
+   "too_senior": 1
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3081,7 +3081,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 28,
+   "fetched": 69,
    "matched": 1,
    "too_senior": 4
   },
@@ -3138,21 +3138,38 @@
  },
  "jobs": [
   {
-   "uid": "glassdoor:gd-1010359445854",
+   "uid": "indeed:in-2577d9f594419ddd",
    "company": "MSquare automation",
    "title": "Junior Software Engineer – MERN Stack",
-   "location": "Calicut, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359445854",
-   "source": "glassdoor",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=2577d9f594419ddd",
+   "source": "indeed",
    "posted_at": "2026-12-21",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-21T05:01:37+00:00",
-   "group": "portal:glassdoor",
+   "first_seen": "2026-12-21T05:21:52+00:00",
+   "group": "portal:indeed",
    "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
+   "exp_min": 1.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-211226003909",
+   "company": "Creative Hands HR",
+   "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-211226003909",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:21:52+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 5.0,
+   "exp_source": "range"
   },
   {
    "uid": "linkedin:li-4504549744",
@@ -3194,23 +3211,6 @@
    "title": "Software Engineer - Java Developer",
    "location": "Hyderabad, Telangana, India",
    "url": "https://www.linkedin.com/jobs/view/4471673732",
-   "source": "linkedin",
-   "posted_at": "2026-12-20",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-21T05:01:37+00:00",
-   "group": "portal:linkedin",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "linkedin:li-4488440911",
-   "company": "Cisco",
-   "title": "Software Engineer – Java & Network Management or Networking from 4+ Years",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4488440911",
    "source": "linkedin",
    "posted_at": "2026-12-20",
    "remote": false,
@@ -3325,23 +3325,6 @@
    "exp_source": "range"
   },
   {
-   "uid": "naukri:nk-201226000085",
-   "company": "Seacross Recruitment Services",
-   "title": "Software Developer",
-   "location": "Hyderabad, Pune, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
-   "url": "https://www.naukri.com/job-listings-software-developer-seacross-recruitment-services-hyderabad-pune-chennai-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-201226000085",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T22:59:39+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "indeed:in-cf1a56aa6da206d8",
    "company": "Nexora Technologies",
    "title": "Software Developer",
@@ -3374,23 +3357,6 @@
    "exp_min": 0.0,
    "exp_max": 3.0,
    "exp_source": "range"
-  },
-  {
-   "uid": "naukri:nk-081226056504",
-   "company": "Mouri Tech",
-   "title": "Forward Deployed Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-mouri-tech-hyderabad-10-to-15-years-081226056504",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T18:20:55+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-3ded11dcd7c765f0",
@@ -4056,23 +4022,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "linkedin:li-4493893138",
-   "company": "PhonePe",
-   "title": "Software Engineer, Backend  (3-5 years)",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4493893138",
-   "source": "linkedin",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "indeed:in-168a42bb36f527d4",
    "company": "Cisco",
    "title": "Software Engineer",
@@ -4175,40 +4124,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "naukri:nk-191226015922",
-   "company": "Symphoni Hr",
-   "title": "Software Engineer (PWC)",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-pwc-symphoni-hr-bengaluru-5-to-8-years-191226015922",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226015415",
-   "company": "Onward Technologies",
-   "title": "AI & Software Engineer - API development - Pune",
-   "location": "Pune, India",
-   "url": "https://www.naukri.com/job-listings-ai-software-engineer-api-development-pune-onward-technologies-pune-5-to-10-years-191226015415",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "indeed:in-14a8d99a4ece0da3",
    "company": "Dr Aravinds IVF Fertility centre",
    "title": "Software Developer",
@@ -4220,40 +4135,6 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226011700",
-   "company": "Symphoni Hr",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-symphoni-hr-bengaluru-5-to-10-years-191226011700",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226011592",
-   "company": "Profex Tech",
-   "title": "Forward Deployed Software Engineer || 5-10 Years || Remote",
-   "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
-   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-5-10-years-remote-profex-tech-bengaluru-delhi-ncr-mumbai-all-areas-5-to-10-years-191226011592",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4272,9 +4153,9 @@
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0.0,
+   "exp_max": 0.0,
+   "exp_source": "range"
   },
   {
    "uid": "indeed:in-d9f3603d90113ccb",
@@ -4306,9 +4187,9 @@
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
   },
   {
    "uid": "naukri:nk-191226010821",
@@ -4323,9 +4204,9 @@
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:naukri",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 0.0,
+   "exp_max": 0.0,
+   "exp_source": "range"
   },
   {
    "uid": "glassdoor:gd-1010358150691",
