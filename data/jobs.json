@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T21:31:12+00:00",
- "count": 94,
+ "updated_at": "2026-12-21T05:01:37+00:00",
+ "count": 100,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3061,8 +3061,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 101,
-   "matched": 16
+   "fetched": 19,
+   "matched": 1
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3075,7 +3075,8 @@
    "ats": "portal",
    "ok": true,
    "fetched": 30,
-   "matched": 10
+   "matched": 5,
+   "too_senior": 4
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3136,6 +3137,108 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010359445854",
+   "company": "MSquare automation",
+   "title": "Junior Software Engineer – MERN Stack",
+   "location": "Calicut, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359445854",
+   "source": "glassdoor",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:01:37+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "linkedin:li-4504549744",
+   "company": "Accenture in India",
+   "title": "Custom Software Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4504549744",
+   "source": "linkedin",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:01:37+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4487313777",
+   "company": "Siemens Digital Industries Software",
+   "title": "Software Engineer - Advanced - HyperMesh Solutions Development",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4487313777",
+   "source": "linkedin",
+   "posted_at": "2026-12-20",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:01:37+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4471673732",
+   "company": "The Depository Trust & Clearing Corporation (DTCC)",
+   "title": "Software Engineer - Java Developer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4471673732",
+   "source": "linkedin",
+   "posted_at": "2026-12-20",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:01:37+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4488440911",
+   "company": "Cisco",
+   "title": "Software Engineer – Java & Network Management or Networking from 4+ Years",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4488440911",
+   "source": "linkedin",
+   "posted_at": "2026-12-20",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:01:37+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4504516812",
+   "company": "Flexiple",
+   "title": "Software Engineer (Full Stack)",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://www.linkedin.com/jobs/view/4504516812",
+   "source": "linkedin",
+   "posted_at": "2026-12-20",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T05:01:37+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "indeed:in-be8d30751de8ec85",
    "company": "Stage-X",
