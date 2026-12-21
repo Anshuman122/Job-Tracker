@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T08:48:04+00:00",
- "count": 381,
+ "updated_at": "2026-12-21T09:40:15+00:00",
+ "count": 382,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3293,33 +3293,33 @@
   "posts:telegram:TechUprise_Updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 8,
-   "matched": 3
+   "fetched": 7,
+   "matched": 4
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 60,
+   "fetched": 59,
    "matched": 9,
    "too_senior": 3
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 14,
-   "matched": 2
+   "fetched": 11,
+   "matched": 1
   },
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 11,
-   "matched": 4
+   "fetched": 10,
+   "matched": 2
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 17,
-   "matched": 4
+   "fetched": 11,
+   "matched": 1
   },
   "posts:telegram:offcampus_phodenge": {
    "ats": "telegram",
@@ -3335,6 +3335,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:techuprise_updates/11372",
+   "company": "𝐌𝐢𝐜𝐫𝐨𝐬𝐨𝐟𝐭",
+   "title": "Software Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556978214?domain=microsoft.com&hl=en",
+   "source": "telegram",
+   "posted_at": "2026-12-21T04:19:26+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T09:40:15+00:00",
+   "group": "posts:telegram:TechUprise_Updates",
+   "post_url": "https://t.me/TechUprise_Updates/11372",
+   "exp_min": 0.0,
+   "exp_max": 4.0,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-8be93bc31bcc429d",
    "company": "Relevance Lab",
