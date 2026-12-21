@@ -68,14 +68,39 @@
     return job.exp_min !== null && job.exp_min !== undefined;
   }
 
-  function expLabel(job) {
-    if (!hasExp(job)) return null;
+  var EXP_FROM = { range: "portal ne bataya", level: "company ka level", text: "description se", title: "title se" };
+
+  function expChip(job) {
+    if (!hasExp(job)) {
+      return el("span", { class: "chip exp unknown", text: "exp ?", title: "Job me experience likha nahi mila" });
+    }
     var lo = job.exp_min, hi = job.exp_max;
-    if (lo === 0 && (hi === null || hi === undefined || hi <= 1)) return "Fresher";
-    return hi !== null && hi !== undefined ? lo + "-" + hi + " yrs" : lo + "+ yrs";
+    var hasHi = hi !== null && hi !== undefined;
+    var fresher = lo === 0 && (!hasHi || hi <= 1);
+    var text = fresher ? "Fresher" : hasHi ? lo + "–" + hi + " yrs" : lo + "+ yrs";
+    return el("span", {
+      class: "chip exp " + (lo === 0 ? "fresher" : "junior"),
+      text: text,
+      title: "Experience: " + (hasHi ? lo + "–" + hi : lo + "+") + " saal (" + (EXP_FROM[job.exp_source] || "?") + ")",
+    });
   }
 
-  var EXP_FROM = { range: "portal ne bataya", level: "company ka level", text: "description se", title: "title se" };
+  var SOURCE_NAMES = {
+    linkedin: "LinkedIn", indeed: "Indeed", naukri: "Naukri", glassdoor: "Glassdoor", google: "Google Jobs",
+    telegram: "Telegram post", hackernews: "HN post",
+  };
+
+  function sourceChip(job) {
+    if (isPortal(job) || isPost(job)) {
+      return el("span", { class: "chip", text: SOURCE_NAMES[job.source] || job.source });
+    }
+    return el("span", { class: "chip official", text: "Official site", title: "Company ka career page (" + job.source + ")" });
+  }
+
+  function filtersActive() {
+    return Boolean($("q").value.trim() || $("company").value || $("source").value ||
+      $("only-new").checked || $("only-exp").checked);
+  }
 
   function fillSelect(select, values, label, extra, counts) {
     var keep = select.value;
@@ -120,35 +145,42 @@
   function card(job) {
     var st = state.status[job.uid];
     var url = safeUrl(job.url);
-    var exp = expLabel(job);
-    var sub = el("div", { class: "sub" }, [
-      exp
-        ? el("span", { class: "badge exp", text: exp, title: "Experience (" + (EXP_FROM[job.exp_source] || "") + ")" })
-        : el("span", { class: "badge exp unknown", text: "exp ?", title: "Job me experience likha nahi mila" }),
+    var fresh = isNew(job);
+    var ext = { target: "_blank", rel: "noopener noreferrer" };
+    var link = function (attrs) { return el("a", Object.assign({}, ext, attrs)); };
+    var meta = el("div", { class: "meta" }, [
       el("b", { text: job.company }),
       job.location ? el("span", { text: job.location }) : null,
       job.posted_at ? el("span", { text: "posted " + ago(job.posted_at) }) : null,
-      el("span", { class: "badge", text: job.source }),
-      isNew(job) ? el("span", { class: "badge new", text: "NEW" }) : null,
-      st ? el("span", { class: "badge status", text: st }) : null,
     ]);
-    var actions = el("div", { class: "actions" }, [
-      el("a", { class: "btn primary", href: url, target: "_blank", rel: "noopener noreferrer", text: "Apply →" }),
+    var chips = el("div", { class: "chips" }, [
+      fresh ? el("span", { class: "chip new", text: "NEW" }) : null,
+      expChip(job),
+      sourceChip(job),
       job.post_url && safeUrl(job.post_url) !== url
-        ? el("a", { class: "btn", href: safeUrl(job.post_url), target: "_blank", rel: "noopener noreferrer",
-            text: "Post ↗", title: "Original hiring post" })
+        ? link({ class: "chip", href: safeUrl(job.post_url), text: "Post dekho ↗", title: "Original hiring post" })
         : null,
-      el("button", { class: "btn" + (st === "saved" ? " on" : ""), type: "button", text: st === "saved" ? "★ Saved" : "☆ Save",
-        onclick: function () { setStatus(job.uid, "saved"); } }),
-      el("button", { class: "btn" + (st === "applied" ? " on" : ""), type: "button", text: "✓ Applied",
-        onclick: function () { setStatus(job.uid, "applied"); } }),
-      el("button", { class: "btn" + (st === "hidden" ? " on" : ""), type: "button", text: st === "hidden" ? "Unhide" : "Hide",
-        onclick: function () { setStatus(job.uid, "hidden"); } }),
+      st ? el("span", { class: "chip status", text: { saved: "★ Saved", applied: "✓ Applied", hidden: "Hidden" }[st] }) : null,
     ]);
-    return el("li", { class: "job" + (st === "applied" ? " applied" : "") }, [
+    var toggle = function (value, on, off, label) {
+      var active = st === value;
+      return el("button", {
+        class: "btn icon" + (active ? " on" : ""), type: "button", text: active ? on : off,
+        title: label, "aria-label": label, "aria-pressed": active ? "true" : "false",
+        onclick: function () { setStatus(job.uid, value); },
+      });
+    };
+    var actions = el("div", { class: "actions" }, [
+      link({ class: "btn primary", href: url, text: "Apply →" }),
+      toggle("saved", "★", "☆", st === "saved" ? "Saved se hatao" : "Save karo"),
+      toggle("applied", "✓", "✓", st === "applied" ? "Applied se hatao" : "Applied mark karo"),
+      toggle("hidden", "↺", "✕", st === "hidden" ? "Wapas dikhao" : "Chhupao"),
+    ]);
+    return el("li", { class: "job" + (st === "applied" ? " applied" : "") + (fresh ? " is-new" : "") }, [
       el("div", { class: "main" }, [
-        el("h2", {}, [el("a", { href: url, target: "_blank", rel: "noopener noreferrer", text: job.title })]),
-        sub,
+        el("h2", {}, [link({ href: url, text: job.title })]),
+        meta,
+        chips,
       ]),
       actions,
     ]);
@@ -172,12 +204,15 @@
     list.innerHTML = "";
     jobs.slice(0, state.limit).forEach(function (job) { list.appendChild(card(job)); });
     if (jobs.length > state.limit) {
-      list.appendChild(el("li", {}, [el("button", { class: "btn", type: "button", text: "Aur dikhao (" + (jobs.length - state.limit) + ")",
+      list.appendChild(el("li", { class: "more" }, [el("button", { class: "btn", type: "button", text: "Aur dikhao (" + (jobs.length - state.limit) + ")",
         onclick: function () { state.limit += PAGE; render(); } })]));
     }
     var fresh = jobs.filter(isNew).length;
-    $("summary").textContent = jobs.length + " jobs" + (fresh ? " · " + fresh + " naye (24 ghante)" : "");
+    var known = jobs.filter(hasExp).length;
+    $("summary").textContent = jobs.length + " jobs" + (fresh ? " · " + fresh + " naye (24 ghante)" : "") +
+      (jobs.length ? " · " + known + " me experience likha hai" : "");
     $("empty").hidden = jobs.length !== 0;
+    $("reset").hidden = !filtersActive();
   }
 
   function showMeta(data) {
@@ -208,8 +243,7 @@
         var perCompany = {};
         data.jobs.forEach(function (j) { perCompany[j.company] = (perCompany[j.company] || 0) + 1; });
         var companies = uniq("company");
-        fillSelect($("company"), companies,
-          "Sab companies (" + companies.length + " me matching jobs)", null, perCompany);
+        fillSelect($("company"), companies, "Sab companies (" + companies.length + ")", null, perCompany);
         fillSelect($("source"), uniq("source"), "Sab sources",
           [["@careers", "Career pages (official)"], ["@portals", "Job portals"], ["@posts", "Hiring posts"]]);
         showMeta(data);
@@ -231,6 +265,12 @@
   });
   ["q", "company", "source", "only-new", "only-exp"].forEach(function (id) {
     $(id).addEventListener("input", function () { state.limit = PAGE; render(); });
+  });
+  $("reset").addEventListener("click", function () {
+    $("q").value = ""; $("company").value = ""; $("source").value = "";
+    $("only-new").checked = false; $("only-exp").checked = false;
+    state.limit = PAGE;
+    render();
   });
 
   load();
