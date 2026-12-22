@@ -558,3 +558,14 @@ companies:
   - {name: "ZoomInfo", careers_url: "https://job-boards.greenhouse.io/zoominfo"}
   - {name: "Zscaler", careers_url: "https://job-boards.greenhouse.io/zscaler"}
   - {name: "Zuora", careers_url: "https://job-boards.greenhouse.io/zuora"}
+
+  # ---------- Tier 1 / Tier 2 add-ons (verified 2026-12-22) (9) ----------
+  - {name: "Arista Networks", careers_url: "https://jobs.smartrecruiters.com/aristanetworks"}
+  - {name: "Capital One", careers_url: "https://capitalone.wd12.myworkdayjobs.com/Capital_One"}
+  - {name: "HubSpot", careers_url: "https://job-boards.greenhouse.io/hubspotjobs"}
+  - {name: "Lucid Software", careers_url: "https://job-boards.greenhouse.io/lucidsoftware"}
+  - {name: "Mercury", careers_url: "https://job-boards.greenhouse.io/mercury"}
+  - {name: "Ramp", careers_url: "https://jobs.ashbyhq.com/ramp"}
+  - {name: "Samsung", careers_url: "https://sec.wd3.myworkdayjobs.com/Samsung_Careers"}
+  - {name: "Squarespace", careers_url: "https://job-boards.greenhouse.io/squarespace"}
+  - {name: "Tekion", careers_url: "https://jobs.ashbyhq.com/tekion"}
