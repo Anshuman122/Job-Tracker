@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T05:18:28+00:00",
- "count": 296,
+ "updated_at": "2026-12-22T08:49:19+00:00",
+ "count": 303,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3271,9 +3271,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 95,
-   "matched": 6,
-   "too_senior": 11
+   "fetched": 106,
+   "matched": 10,
+   "too_senior": 9
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3284,8 +3284,8 @@
    "ats": "portal",
    "ok": true,
    "fetched": 90,
-   "matched": 2,
-   "too_senior": 4
+   "matched": 1,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3339,6 +3339,125 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-9aad229f2f9ec4d6",
+   "company": "DEMO Company",
+   "title": "Software Developer",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=9aad229f2f9ec4d6",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-2aee6cfb0722ebec",
+   "company": "ONEFIN",
+   "title": "Backend Engineer (Python, Django)",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=2aee6cfb0722ebec",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-f953b761bd0844d1",
+   "company": "Greendzine Technologies",
+   "title": "Software Engineer - Product development Trainee Program (PTP)",
+   "location": "KA, India",
+   "url": "https://careers.greendzine.in/jobs/Careers/395901000025861030/Software-Engineer---Product-development-Trainee-Program-PTP-?source=CareerSite",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-0f4052f6630ded5b",
+   "company": "KUN AEROSPACE PVT. LTD",
+   "title": "Junior Software Developer",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=0f4052f6630ded5b",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "indeed:in-1379ffc528b9f755",
+   "company": "TechBuddies IT services Pvt Ltd",
+   "title": "Software Developer",
+   "location": "UP, India",
+   "url": "https://in.indeed.com/viewjob?jk=1379ffc528b9f755",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-221226019087",
+   "company": "EMP Monitor",
+   "title": "Software Developer",
+   "location": "Bengaluru(Koramangala), India",
+   "url": "https://www.naukri.com/job-listings-software-developer-emp-monitor-bengaluru-0-to-1-years-221226019087",
+   "source": "naukri",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-a303e771443b98f1",
+   "company": "cookmytech",
+   "title": "Software Developer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=a303e771443b98f1",
+   "source": "indeed",
+   "posted_at": "2026-12-21",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-22T08:49:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
   {
    "uid": "workday:barclays:JR-0000136300",
    "company": "Barclays",
