@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T17:31:47+00:00",
- "count": 214,
+ "updated_at": "2026-12-22T22:59:30+00:00",
+ "count": 215,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3317,9 +3317,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 105,
-   "matched": 9,
-   "too_senior": 8
+   "fetched": 102,
+   "matched": 6,
+   "too_senior": 7
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3331,9 +3331,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 89,
+   "fetched": 91,
    "matched": 1,
-   "too_senior": 6
+   "too_senior": 7
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3388,20 +3388,20 @@
  },
  "jobs": [
   {
-   "uid": "indeed:in-36b61bad84db8a5d",
-   "company": "Optum",
-   "title": "Software Engineer - Application Support",
-   "location": "HR, India",
-   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2405377&lang=en",
+   "uid": "indeed:in-e48655070020ed82",
+   "company": "Deloitte",
+   "title": "T&T | EAID | PDI | Analyst | Backend Developer | Bengaluru",
+   "location": "KA, India",
+   "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T&T-EAID-PDI-Analyst-Backend-Developer-Bengaluru/62595944/",
    "source": "indeed",
    "posted_at": "2026-12-22",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-22T17:31:47+00:00",
+   "first_seen": "2026-12-22T22:59:30+00:00",
    "group": "portal:indeed",
    "post_url": null,
    "exp_min": 1.0,
-   "exp_max": null,
+   "exp_max": 4.0,
    "exp_source": "text"
   },
   {
@@ -3437,6 +3437,57 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-3aacee79740cc074",
+   "company": "Streamline Healthcare Solutions",
+   "title": "Software Engineer",
+   "location": "KA, India",
+   "url": "https://streamlinehealthcare.wd501.myworkdayjobs.com/en-US/Streamline_Healthcare_External_Careers/job/Bangalore-Office/Software-Engineer_R-100375",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T17:31:47+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "naukri:nk-221226032137",
+   "company": "Nxtwave Disruptive Technologies",
+   "title": "Associate Software Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-associate-software-engineer-nxtwave-disruptive-technologies-hyderabad-0-to-1-years-221226032137",
+   "source": "naukri",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T17:31:47+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-36b61bad84db8a5d",
+   "company": "Optum",
+   "title": "Software Engineer - Application Support",
+   "location": "HR, India",
+   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2405377&lang=en",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T17:31:47+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
   },
   {
    "uid": "indeed:in-e0f351bd2eb13aeb",
@@ -3505,40 +3556,6 @@
    "exp_min": 1.0,
    "exp_max": 5.0,
    "exp_source": "text"
-  },
-  {
-   "uid": "indeed:in-3aacee79740cc074",
-   "company": "Streamline Healthcare Solutions",
-   "title": "Software Engineer",
-   "location": "KA, India",
-   "url": "https://streamlinehealthcare.wd501.myworkdayjobs.com/en-US/Streamline_Healthcare_External_Careers/job/Bangalore-Office/Software-Engineer_R-100375",
-   "source": "indeed",
-   "posted_at": "2026-12-22",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-22T17:31:47+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-221226032137",
-   "company": "Nxtwave Disruptive Technologies",
-   "title": "Associate Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://www.naukri.com/job-listings-associate-software-engineer-nxtwave-disruptive-technologies-hyderabad-0-to-1-years-221226032137",
-   "source": "naukri",
-   "posted_at": "2026-12-22",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-22T17:31:47+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 1.0,
-   "exp_source": "range"
   },
   {
    "uid": "telegram:internfreak/5505",
