@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T22:50:42+00:00",
- "count": 387,
+ "updated_at": "2026-12-22T05:18:28+00:00",
+ "count": 296,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -23,26 +23,26 @@
   "3M": {
    "ats": "workday",
    "ok": true,
-   "fetched": 85,
+   "fetched": 83,
    "matched": 0,
    "too_senior": 1
   },
   "AIG": {
    "ats": "workday",
    "ok": true,
-   "fetched": 21,
+   "fetched": 22,
    "matched": 0
   },
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 108,
+   "fetched": 113,
    "matched": 0
   },
   "Abbott": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 150,
    "matched": 0,
    "too_senior": 1
   },
@@ -56,8 +56,8 @@
    "ats": "workday",
    "ok": true,
    "fetched": 457,
-   "matched": 161,
-   "too_senior": 99
+   "matched": 92,
+   "too_senior": 166
   },
   "Addepar": {
    "ats": "greenhouse",
@@ -69,7 +69,7 @@
   "Adobe": {
    "ats": "workday",
    "ok": true,
-   "fetched": 121,
+   "fetched": 123,
    "matched": 0
   },
   "Adyen": {
@@ -87,7 +87,7 @@
   "Agilent": {
    "ats": "workday",
    "ok": true,
-   "fetched": 103,
+   "fetched": 105,
    "matched": 0
   },
   "Agility Robotics": {
@@ -105,7 +105,7 @@
   "Air Liquide": {
    "ats": "workday",
    "ok": true,
-   "fetched": 114,
+   "fetched": 113,
    "matched": 0
   },
   "Airbnb": {
@@ -117,7 +117,7 @@
   "Airbus": {
    "ats": "workday",
    "ok": true,
-   "fetched": 213,
+   "fetched": 210,
    "matched": 2,
    "too_senior": 5
   },
@@ -148,7 +148,7 @@
   "Allstate": {
    "ats": "workday",
    "ok": true,
-   "fetched": 101,
+   "fetched": 95,
    "matched": 0
   },
   "AlphaSense": {
@@ -166,7 +166,7 @@
   "Amgen": {
    "ats": "workday",
    "ok": true,
-   "fetched": 168,
+   "fetched": 167,
    "matched": 0,
    "too_senior": 15
   },
@@ -179,7 +179,7 @@
   "Analog Devices": {
    "ats": "workday",
    "ok": true,
-   "fetched": 158,
+   "fetched": 148,
    "matched": 0
   },
   "Anaplan": {
@@ -258,7 +258,7 @@
   "Aptiv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 168,
+   "fetched": 167,
    "matched": 2,
    "too_senior": 7
   },
@@ -289,7 +289,7 @@
   "AstraZeneca": {
    "ats": "workday",
    "ok": true,
-   "fetched": 94,
+   "fetched": 98,
    "matched": 0
   },
   "Astronomer": {
@@ -319,13 +319,13 @@
   "BD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 9,
+   "fetched": 11,
    "matched": 0
   },
   "BMO": {
    "ats": "workday",
    "ok": true,
-   "fetched": 54,
+   "fetched": 55,
    "matched": 0
   },
   "Babbel": {
@@ -343,14 +343,14 @@
   "Baker Hughes": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 151,
    "matched": 0
   },
   "Barclays": {
    "ats": "workday",
    "ok": true,
-   "fetched": 162,
-   "matched": 23,
+   "fetched": 119,
+   "matched": 5,
    "too_senior": 3
   },
   "Baseten": {
@@ -362,7 +362,7 @@
   "Baxter": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "matched": 0
   },
   "Benchling": {
@@ -392,7 +392,7 @@
   "BlackRock": {
    "ats": "workday",
    "ok": true,
-   "fetched": 72,
+   "fetched": 73,
    "matched": 0
   },
   "Block (Square, Cash App)": {
@@ -410,7 +410,7 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 114,
    "matched": 0,
    "too_senior": 1
   },
@@ -423,7 +423,7 @@
   "BorgWarner": {
    "ats": "workday",
    "ok": true,
-   "fetched": 98,
+   "fetched": 99,
    "matched": 0
   },
   "Bosch": {
@@ -459,20 +459,20 @@
   "Bristol Myers Squibb": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
-   "matched": 1,
+   "fetched": 113,
+   "matched": 0,
    "too_senior": 4
   },
   "Broadcom": {
    "ats": "workday",
    "ok": true,
-   "fetched": 141,
+   "fetched": 140,
    "matched": 0
   },
   "Broadridge": {
    "ats": "workday",
    "ok": true,
-   "fetched": 107,
+   "fetched": 105,
    "matched": 0
   },
   "Buffer": {
@@ -496,13 +496,13 @@
   "CIBC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 48,
+   "fetched": 50,
    "matched": 0
   },
   "CME Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 25,
+   "fetched": 27,
    "matched": 0
   },
   "CRED": {
@@ -514,13 +514,13 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 131,
+   "fetched": 136,
    "matched": 0
   },
   "Cadence": {
    "ats": "workday",
    "ok": true,
-   "fetched": 186,
+   "fetched": 185,
    "matched": 0,
    "too_senior": 4
   },
@@ -575,8 +575,9 @@
   "Caterpillar": {
    "ats": "workday",
    "ok": true,
-   "fetched": 139,
-   "matched": 0
+   "fetched": 150,
+   "matched": 0,
+   "too_senior": 1
   },
   "Celonis": {
    "ats": "greenhouse",
@@ -587,7 +588,7 @@
   "Centene": {
    "ats": "workday",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "matched": 0
   },
   "Cerebras": {
@@ -599,13 +600,13 @@
   "Chevron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "matched": 0
   },
   "Chewy": {
    "ats": "workday",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "matched": 0
   },
   "Chime": {
@@ -617,14 +618,14 @@
   "Ciena": {
    "ats": "workday",
    "ok": true,
-   "fetched": 93,
+   "fetched": 92,
    "matched": 0,
    "too_senior": 1
   },
   "Cigna": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 116,
    "matched": 0
   },
   "Circle": {
@@ -642,14 +643,14 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 304,
-   "matched": 15,
-   "too_senior": 30
+   "fetched": 303,
+   "matched": 7,
+   "too_senior": 38
   },
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 302,
+   "fetched": 299,
    "matched": 1,
    "too_senior": 8
   },
@@ -662,7 +663,7 @@
   "Clearwater Analytics": {
    "ats": "workday",
    "ok": true,
-   "fetched": 70,
+   "fetched": 67,
    "matched": 0
   },
   "Clerk": {
@@ -698,7 +699,7 @@
   "Coca-Cola": {
    "ats": "workday",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "matched": 0
   },
   "Cockroach Labs": {
@@ -782,9 +783,8 @@
   "CrowdStrike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
-   "matched": 0,
-   "too_senior": 2
+   "fetched": 161,
+   "matched": 0
   },
   "Crusoe": {
    "ats": "ashby",
@@ -807,7 +807,7 @@
   "Danaher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 155,
+   "fetched": 151,
    "matched": 0
   },
   "Databricks": {
@@ -849,7 +849,7 @@
   "Deutsche Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 136,
+   "fetched": 126,
    "matched": 1,
    "too_senior": 2
   },
@@ -904,9 +904,9 @@
   "Dow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 32,
+   "fetched": 31,
    "matched": 0,
-   "too_senior": 2
+   "too_senior": 1
   },
   "Drata": {
    "ats": "ashby",
@@ -929,7 +929,7 @@
   "DuPont": {
    "ats": "workday",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "matched": 0
   },
   "Dune": {
@@ -971,7 +971,7 @@
   "Elevance Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 13,
+   "fetched": 17,
    "matched": 0
   },
   "ElevenLabs": {
@@ -990,13 +990,13 @@
    "ats": "workday",
    "ok": true,
    "fetched": 67,
-   "matched": 1,
+   "matched": 0,
    "too_senior": 4
   },
   "Equinix": {
    "ats": "workday",
    "ok": true,
-   "fetched": 73,
+   "fetched": 75,
    "matched": 0
   },
   "Even Healthcare": {
@@ -1014,7 +1014,7 @@
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 47,
+   "fetched": 44,
    "matched": 0
   },
   "Experian": {
@@ -1057,7 +1057,7 @@
   "Fidelity Investments": {
    "ats": "workday",
    "ok": true,
-   "fetched": 153,
+   "fetched": 151,
    "matched": 0
   },
   "Figma": {
@@ -1069,7 +1069,7 @@
   "Finastra": {
    "ats": "workday",
    "ok": true,
-   "fetched": 103,
+   "fetched": 102,
    "matched": 0
   },
   "Firecrawl": {
@@ -1087,7 +1087,7 @@
   "Fiserv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 126,
+   "fetched": 129,
    "matched": 0
   },
   "Five9": {
@@ -1111,7 +1111,7 @@
   "Flex": {
    "ats": "workday",
    "ok": true,
-   "fetched": 119,
+   "fetched": 122,
    "matched": 0
   },
   "Flexport": {
@@ -1159,16 +1159,16 @@
   "GE HealthCare": {
    "ats": "workday",
    "ok": true,
-   "fetched": 153,
-   "matched": 6,
-   "too_senior": 4
+   "fetched": 155,
+   "matched": 3,
+   "too_senior": 6
   },
   "GE Vernova": {
    "ats": "workday",
    "ok": true,
-   "fetched": 183,
+   "fetched": 188,
    "matched": 0,
-   "too_senior": 2
+   "too_senior": 3
   },
   "GOAT": {
    "ats": "greenhouse",
@@ -1179,7 +1179,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 100,
+   "fetched": 98,
    "matched": 0
   },
   "Gainsight": {
@@ -1197,9 +1197,9 @@
   "Gartner": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 116,
    "matched": 0,
-   "too_senior": 1
+   "too_senior": 2
   },
   "Gemini": {
    "ats": "greenhouse",
@@ -1216,7 +1216,7 @@
   "Gilead": {
    "ats": "workday",
    "ok": true,
-   "fetched": 38,
+   "fetched": 42,
    "matched": 0
   },
   "GitLab": {
@@ -1240,14 +1240,16 @@
   "Global Payments": {
    "ats": "workday",
    "ok": true,
-   "fetched": 127,
-   "matched": 3
+   "fetched": 126,
+   "matched": 0,
+   "too_senior": 4
   },
   "GlobalFoundries": {
    "ats": "workday",
    "ok": true,
-   "fetched": 145,
-   "matched": 2
+   "fetched": 143,
+   "matched": 1,
+   "too_senior": 1
   },
   "Gong": {
    "ats": "greenhouse",
@@ -1258,7 +1260,7 @@
   "Goodyear": {
    "ats": "workday",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "matched": 0
   },
   "Gopuff": {
@@ -1300,15 +1302,15 @@
   "HP": {
    "ats": "workday",
    "ok": true,
-   "fetched": 197,
+   "fetched": 191,
    "matched": 0
   },
   "HPE (Hewlett Packard Enterprise)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 260,
+   "fetched": 261,
    "matched": 19,
-   "too_senior": 4
+   "too_senior": 5
   },
   "Hackerrank": {
    "ats": "greenhouse",
@@ -1367,13 +1369,14 @@
   "Hitachi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 212,
-   "matched": 2
+   "fetched": 210,
+   "matched": 0,
+   "too_senior": 2
   },
   "Home Depot": {
    "ats": "workday",
    "ok": true,
-   "fetched": 121,
+   "fetched": 120,
    "matched": 0
   },
   "Honeycomb": {
@@ -1397,7 +1400,7 @@
   "Humana": {
    "ats": "workday",
    "ok": true,
-   "fetched": 104,
+   "fetched": 100,
    "matched": 0
   },
   "Huntress": {
@@ -1416,13 +1419,13 @@
   "IQVIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 158,
    "matched": 0
   },
   "Illumina": {
    "ats": "workday",
    "ok": true,
-   "fetched": 71,
+   "fetched": 72,
    "matched": 0
   },
   "Illumio": {
@@ -1446,7 +1449,7 @@
   "Intel": {
    "ats": "workday",
    "ok": true,
-   "fetched": 161,
+   "fetched": 158,
    "matched": 0
   },
   "Intercom": {
@@ -1458,7 +1461,7 @@
   "Invesco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "matched": 0
   },
   "Iterable": {
@@ -1483,25 +1486,25 @@
   "JLL": {
    "ats": "workday",
    "ok": true,
-   "fetched": 157,
+   "fetched": 156,
    "matched": 0
   },
   "Jabil": {
    "ats": "workday",
    "ok": true,
-   "fetched": 182,
+   "fetched": 180,
    "matched": 0
   },
   "Johnson & Johnson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 140,
+   "fetched": 141,
    "matched": 0
   },
   "Johnson Controls": {
    "ats": "workday",
    "ok": true,
-   "fetched": 139,
+   "fetched": 136,
    "matched": 0
   },
   "Jump Trading": {
@@ -1513,7 +1516,7 @@
   "KLA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 149,
+   "fetched": 150,
    "matched": 7
   },
   "Kantar": {
@@ -1543,7 +1546,7 @@
   "Kimberly-Clark": {
    "ats": "workday",
    "ok": true,
-   "fetched": 10,
+   "fetched": 12,
    "matched": 0
   },
   "Kiwi": {
@@ -1586,13 +1589,13 @@
   "LPL Financial": {
    "ats": "workday",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "matched": 0
   },
   "Labcorp": {
    "ats": "workday",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "matched": 0
   },
   "Labelbox": {
@@ -1694,13 +1697,13 @@
   "Lloyds Banking Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "matched": 0
   },
   "Logitech": {
    "ats": "workday",
    "ok": true,
-   "fetched": 49,
+   "fetched": 46,
    "matched": 0
   },
   "London Stock Exchange Group": {
@@ -1718,8 +1721,8 @@
   "Lowe's": {
    "ats": "workday",
    "ok": true,
-   "fetched": 42,
-   "matched": 0
+   "fetched": 43,
+   "matched": 1
   },
   "Lumos Labs": {
    "ats": "ashby",
@@ -1748,19 +1751,19 @@
   "MSD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 111,
+   "fetched": 114,
    "matched": 0
   },
   "MUFG": {
    "ats": "workday",
    "ok": true,
-   "fetched": 158,
+   "fetched": 157,
    "matched": 1
   },
   "Maersk": {
    "ats": "workday",
    "ok": true,
-   "fetched": 29,
+   "fetched": 27,
    "matched": 1
   },
   "Magna": {
@@ -1784,19 +1787,19 @@
   "Marsh McLennan (Oliver Wyman, Mercer)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 154,
    "matched": 0
   },
   "Marvell": {
    "ats": "workday",
    "ok": true,
-   "fetched": 117,
+   "fetched": 116,
    "matched": 0
   },
   "Mastercard": {
    "ats": "workday",
    "ok": true,
-   "fetched": 129,
+   "fetched": 132,
    "matched": 1,
    "too_senior": 3
   },
@@ -1833,7 +1836,7 @@
   "Micron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 296,
+   "fetched": 294,
    "matched": 1
   },
   "Midjourney": {
@@ -1882,7 +1885,7 @@
   "Mondelez": {
    "ats": "workday",
    "ok": true,
-   "fetched": 67,
+   "fetched": 63,
    "matched": 0
   },
   "MongoDB": {
@@ -1907,14 +1910,14 @@
   "Morgan Stanley": {
    "ats": "workday",
    "ok": true,
-   "fetched": 131,
+   "fetched": 130,
    "matched": 0,
    "too_senior": 1
   },
   "Motorola Solutions": {
    "ats": "workday",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "matched": 1
   },
   "Mozilla": {
@@ -1939,8 +1942,8 @@
   "NVIDIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 385,
-   "matched": 6
+   "fetched": 383,
+   "matched": 5
   },
   "Nasdaq": {
    "ats": "workday",
@@ -2001,7 +2004,7 @@
    "ok": true,
    "fetched": 89,
    "matched": 0,
-   "too_senior": 11
+   "too_senior": 12
   },
   "Nium": {
    "ats": "lever",
@@ -2018,7 +2021,7 @@
   "Northern Trust": {
    "ats": "workday",
    "ok": true,
-   "fetched": 140,
+   "fetched": 136,
    "matched": 1
   },
   "Notion": {
@@ -2030,7 +2033,7 @@
   "Novartis": {
    "ats": "workday",
    "ok": true,
-   "fetched": 99,
+   "fetched": 97,
    "matched": 0
   },
   "Nubank": {
@@ -2126,13 +2129,13 @@
   "PNC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "matched": 0
   },
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 140,
+   "fetched": 142,
    "matched": 2
   },
   "PagerDuty": {
@@ -2186,7 +2189,7 @@
   "Pfizer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 63,
+   "fetched": 68,
    "matched": 0
   },
   "Phantom": {
@@ -2199,7 +2202,7 @@
   "Philips": {
    "ats": "workday",
    "ok": true,
-   "fetched": 129,
+   "fetched": 127,
    "matched": 0
   },
   "Pinecone": {
@@ -2277,7 +2280,7 @@
   "Procter & Gamble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 100,
+   "fetched": 104,
    "matched": 2
   },
   "Proton": {
@@ -2289,7 +2292,7 @@
   "Prudential": {
    "ats": "workday",
    "ok": true,
-   "fetched": 21,
+   "fetched": 23,
    "matched": 0
   },
   "Pure Storage": {
@@ -2301,7 +2304,7 @@
   "PwC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 258,
+   "fetched": 255,
    "matched": 0
   },
   "Qualtrics": {
@@ -2325,14 +2328,14 @@
   "RELX (Elsevier, LexisNexis)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 145,
+   "fetched": 141,
    "matched": 0,
-   "too_senior": 5
+   "too_senior": 6
   },
   "RTX": {
    "ats": "workday",
    "ok": true,
-   "fetched": 226,
+   "fetched": 222,
    "matched": 0
   },
   "Railway": {
@@ -2344,7 +2347,7 @@
   "Raymond James": {
    "ats": "workday",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "matched": 0
   },
   "Razorpay": {
@@ -2356,7 +2359,7 @@
   "Red Hat": {
    "ats": "workday",
    "ok": true,
-   "fetched": 97,
+   "fetched": 96,
    "matched": 1
   },
   "Reddit": {
@@ -2434,7 +2437,7 @@
   "Rolls-Royce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 85,
+   "fetched": 89,
    "matched": 0
   },
   "Rubrik": {
@@ -2453,20 +2456,20 @@
   "S&P Global": {
    "ats": "workday",
    "ok": true,
-   "fetched": 136,
+   "fetched": 134,
    "matched": 0,
    "too_senior": 1
   },
   "SS&C": {
    "ats": "workday",
    "ok": true,
-   "fetched": 111,
+   "fetched": 112,
    "matched": 1
   },
   "Sabre": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "matched": 0,
    "too_senior": 2
   },
@@ -2479,7 +2482,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 244,
+   "fetched": 238,
    "matched": 0
   },
   "Salesloft": {
@@ -2613,7 +2616,7 @@
   "Snap": {
    "ats": "workday",
    "ok": true,
-   "fetched": 86,
+   "fetched": 87,
    "matched": 0
   },
   "Snorkel AI": {
@@ -2691,7 +2694,7 @@
   "State Street": {
    "ats": "workday",
    "ok": true,
-   "fetched": 170,
+   "fetched": 167,
    "matched": 0
   },
   "StockX": {
@@ -2721,8 +2724,8 @@
   "Stryker": {
    "ats": "workday",
    "ok": true,
-   "fetched": 136,
-   "matched": 1
+   "fetched": 132,
+   "matched": 3
   },
   "SumUp": {
    "ats": "greenhouse",
@@ -2771,7 +2774,7 @@
   "T-Mobile": {
    "ats": "workday",
    "ok": true,
-   "fetched": 126,
+   "fetched": 130,
    "matched": 0
   },
   "TD Bank": {
@@ -2801,7 +2804,7 @@
   "Target": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 114,
    "matched": 0
   },
   "TaskRabbit": {
@@ -2825,7 +2828,7 @@
   "Thermo Fisher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 232,
+   "fetched": 234,
    "matched": 4
   },
   "Thomson Reuters": {
@@ -2874,13 +2877,13 @@
   "TransUnion": {
    "ats": "workday",
    "ok": true,
-   "fetched": 34,
+   "fetched": 31,
    "matched": 0
   },
   "Travelers": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 114,
    "matched": 0
   },
   "Trellix": {
@@ -2892,8 +2895,9 @@
   "Trimble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 119,
-   "matched": 0
+   "fetched": 121,
+   "matched": 0,
+   "too_senior": 1
   },
   "Truecaller": {
    "ats": "greenhouse",
@@ -2904,7 +2908,7 @@
   "Truist": {
    "ats": "workday",
    "ok": true,
-   "fetched": 127,
+   "fetched": 129,
    "matched": 0
   },
   "Turing": {
@@ -2940,7 +2944,7 @@
   "US Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 106,
+   "fetched": 108,
    "matched": 1
   },
   "Ubisoft": {
@@ -2970,7 +2974,7 @@
   "Unilever": {
    "ats": "workday",
    "ok": true,
-   "fetched": 16,
+   "fetched": 18,
    "matched": 0
   },
   "Uniswap Labs": {
@@ -2982,7 +2986,7 @@
   "Unisys": {
    "ats": "workday",
    "ok": true,
-   "fetched": 125,
+   "fetched": 124,
    "matched": 0
   },
   "Unstructured": {
@@ -3000,13 +3004,13 @@
   "Valeo": {
    "ats": "workday",
    "ok": true,
-   "fetched": 148,
+   "fetched": 146,
    "matched": 0
   },
   "Vanguard": {
    "ats": "workday",
    "ok": true,
-   "fetched": 123,
+   "fetched": 125,
    "matched": 0
   },
   "Vanta": {
@@ -3042,7 +3046,7 @@
   "Visa": {
    "ats": "workday",
    "ok": true,
-   "fetched": 185,
+   "fetched": 186,
    "matched": 0
   },
   "WalkMe": {
@@ -3090,7 +3094,7 @@
   "Wells Fargo": {
    "ats": "workday",
    "ok": true,
-   "fetched": 78,
+   "fetched": 91,
    "matched": 0
   },
   "Whoop": {
@@ -3126,7 +3130,7 @@
   "Wolters Kluwer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 135,
+   "fetched": 137,
    "matched": 7,
    "too_senior": 1
   },
@@ -3139,7 +3143,7 @@
   "Workday": {
    "ats": "workday",
    "ok": true,
-   "fetched": 134,
+   "fetched": 132,
    "matched": 0
   },
   "WorldQuant": {
@@ -3205,7 +3209,7 @@
   "Zillow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 67,
+   "fetched": 73,
    "matched": 0
   },
   "Zinier": {
@@ -3229,7 +3233,7 @@
   "Zoom": {
    "ats": "workday",
    "ok": true,
-   "fetched": 6,
+   "fetched": 5,
    "matched": 0
   },
   "ZoomInfo": {
@@ -3253,16 +3257,16 @@
   "eBay": {
    "ats": "workday",
    "ok": true,
-   "fetched": 120,
+   "fetched": 119,
    "matched": 0,
-   "too_senior": 8
+   "too_senior": 7
   },
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 80,
-   "matched": 3,
-   "too_senior": 3
+   "fetched": 101,
+   "matched": 17,
+   "too_senior": 6
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3335,6 +3339,414 @@
   }
  },
  "jobs": [
+  {
+   "uid": "workday:barclays:JR-0000136300",
+   "company": "Barclays",
+   "title": "Software Engineer – AI",
+   "location": "Pune, Gera Commerzone SEZ",
+   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000136300-1",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Barclays",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5901467-S2079056",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5901467-S2079056-1",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5984421-S2079461",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Gurugram/Custom-Software-Engineer_ATCI-5984421-S2079461-1",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:hpe:1219753",
+   "company": "HPE (Hewlett Packard Enterprise)",
+   "title": "Networking Software Engineer – Data Plane",
+   "location": "Bengaluru, Karnātaka, India",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Networking-Software-Engineer---Data-Plane_1219753-1",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "HPE (Hewlett Packard Enterprise)",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:hpe:1219513",
+   "company": "HPE (Hewlett Packard Enterprise)",
+   "title": "Software Engineer Testing - Routing Protocols",
+   "location": "Bengaluru, Karnātaka, India",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer-Testing---Routing-Protocols_1219513-2",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "HPE (Hewlett Packard Enterprise)",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:lowes:JR-02611378",
+   "company": "Lowe's",
+   "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
+   "location": "Bengaluru",
+   "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/Software-Engineer-Java-Springboot-Microservices-Kafka_JR-02611378-1",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Lowe's",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:stryker:R578634",
+   "company": "Stryker",
+   "title": "Software Engineer-Computer Vision",
+   "location": "Bengaluru, India",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Bengaluru-India/Software-Engineer-Computer-Vision_R578634",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Stryker",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:stryker:R578631",
+   "company": "Stryker",
+   "title": "Software Engineer- Computer Vision",
+   "location": "Bengaluru, India",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Bengaluru-India/Software-Engineer--Computer-Vision_R578631",
+   "source": "workday",
+   "posted_at": "2026-12-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Stryker",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:cisco:2031430",
+   "company": "Cisco",
+   "title": "Software Engineer - Python/Go - 5 to 8 yrs - BLR",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Python-Go---5-to-8-yrs---BLR_2031430",
+   "source": "workday",
+   "posted_at": "2026-12-01",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Cisco",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "workday:cisco:2031432",
+   "company": "Cisco",
+   "title": "Software Engineer  - Go/Python Distributed Systems - 7 to 12 yrs - BLR",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer----Go-Python-Distributed-Systems---7-to-12-yrs---BLR_2031432",
+   "source": "workday",
+   "posted_at": "2026-12-01",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Cisco",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "workday:cisco:2027309",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1",
+   "source": "workday",
+   "posted_at": "2026-11-22",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-22T05:18:28+00:00",
+   "group": "Cisco",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 4.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "glassdoor:gd-1010359826524",
+   "company": "Siemens",
+   "title": "Software Engineer",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359826524",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359834157",
+   "company": "Royal Sports & Fitness Pvt Ltd",
+   "title": "Software Engineer",
+   "location": "India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359834157",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359802783",
+   "company": "GE Vernova",
+   "title": "Software Engineer",
+   "location": "India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359802783",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359720470",
+   "company": "Caterpillar",
+   "title": "Embedded Software Engineer",
+   "location": "Chennai, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359720470",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010360146448",
+   "company": "Autodesk",
+   "title": "Software Engineer - Intelligent Experiences",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360146448",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359578198",
+   "company": "Smartstream Limited",
+   "title": "SMSTR155 - Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359578198",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010360070377",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Networking Software Engineer – Data Plane",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360070377",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359487901",
+   "company": "Equifax",
+   "title": "Software Engineer - Career",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359487901",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359598698",
+   "company": "Hansen Technologies",
+   "title": "Software Developer",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359598698",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359573043",
+   "company": "ProtocolNine",
+   "title": "Backend Engineer",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359573043",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359625664",
+   "company": "Scopely",
+   "title": "Software Engineer (Backend) - WWE Champions",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359625664",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010359614281",
+   "company": "Kisan4u",
+   "title": "Backend Developer",
+   "location": "Mumbai, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010359614281",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010360327305",
+   "company": "UST",
+   "title": "Java cloud backend developer",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360327305",
+   "source": "glassdoor",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-22T05:02:47+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "indeed:in-dadfb966a2588c44",
    "company": "Lucia Financial Services",
@@ -3523,23 +3935,6 @@
    "exp_source": "range"
   },
   {
-   "uid": "workday:equifax:J00180036",
-   "company": "Equifax",
-   "title": "Software Engineer II",
-   "location": "IND-Pune-Equifax Analytics-PEC",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180036",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:49:42+00:00",
-   "group": "Equifax",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
-  },
-  {
    "uid": "glassdoor:gd-1010359151615",
    "company": "Stalwarts Servicios",
    "title": "Backend Developer-Core. net",
@@ -3608,23 +4003,6 @@
    "exp_source": "range"
   },
   {
-   "uid": "workday:bristolmyerssquibb:R1609148",
-   "company": "Bristol Myers Squibb",
-   "title": "Associate Software Engineer",
-   "location": "Hyderabad - TS - IN",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Associate-Software-Engineer_R1609148",
-   "source": "workday",
-   "posted_at": "2026-12-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Bristol Myers Squibb",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
    "uid": "workday:accenture:ATCI-5806704-S2077988",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -3689,25 +4067,8 @@
    "group": "Accenture",
    "post_url": null,
    "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
-   "uid": "workday:tsys:R0078040",
-   "company": "Global Payments",
-   "title": "Software Engineer - SDET",
-   "location": "PUNE, , INDIA",
-   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer---SDET_R0078040-1",
-   "source": "workday",
-   "posted_at": "2026-12-19",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Global Payments",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "workday:hpe:1219784",
@@ -3778,62 +4139,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:barclays:JR-0000130923",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000130923",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:barclays:JR-0000135932",
    "company": "Barclays",
    "title": "Software Engineer - AI",
    "location": "Pune, Gera Commerzone SEZ",
    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000135932",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137784",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137784",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137787",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137787-1",
    "source": "workday",
    "posted_at": "2026-12-18",
    "remote": null,
@@ -3857,74 +4167,6 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000119489",
-   "company": "Barclays",
-   "title": "Software Engineer",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer_JR-0000119489-1",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000135931",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000135931-1",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000135936",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000135936",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2026385",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026385",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -3982,23 +4224,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:maersk:R204588",
-   "company": "Maersk",
-   "title": "Software Engineer",
-   "location": "India, Bengaluru, 560064",
-   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/India-Bengaluru-560064/Software-Engineer_R204588-1",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Maersk",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:hpe:1219785",
    "company": "HPE (Hewlett Packard Enterprise)",
    "title": "Systems software Engineer",
@@ -4010,6 +4235,23 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "HPE (Hewlett Packard Enterprise)",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:maersk:R204588",
+   "company": "Maersk",
+   "title": "Software Engineer",
+   "location": "India, Bengaluru, 560064",
+   "url": "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/India-Bengaluru-560064/Software-Engineer_R204588-1",
+   "source": "workday",
+   "posted_at": "2026-12-18",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Maersk",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4101,91 +4343,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:barclays:JR-0000137780",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137780",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137783",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137783",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137791",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/DevOps-Engineer---Automation--Cloud---AI_JR-0000137791",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137798",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/DevOps-Engineer---Automation--Cloud---AI_JR-0000137798",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000131322",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000131322",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:barclays:JR-0000144480",
    "company": "Barclays",
    "title": "Software Engineer – Mainframe BA4",
@@ -4197,74 +4354,6 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000136056",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000136056",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137723",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137723-3",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137598",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137598-2",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2030976",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030976",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4283,9 +4372,9 @@
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Cisco",
    "post_url": null,
-   "exp_min": null,
+   "exp_min": 1.0,
    "exp_max": null,
-   "exp_source": "unknown"
+   "exp_source": "text"
   },
   {
    "uid": "workday:cisco:2031093",
@@ -4300,94 +4389,9 @@
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Cisco",
    "post_url": null,
-   "exp_min": null,
+   "exp_min": 1.0,
    "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5773912-S2070471",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Custom-Software-Engineer_ATCI-5773912-S2070471-1",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5773913-S2070470",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5773913-S2070470-1",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5773918-S2072388",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5773918-S2072388",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:tsys:R0078135",
-   "company": "Global Payments",
-   "title": "Software Engineer - SDET",
-   "location": "PUNE, , INDIA",
-   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer---SDET_R0078135-1",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Global Payments",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:hpe:1218296",
-   "company": "HPE (Hewlett Packard Enterprise)",
-   "title": "System Software Engineer",
-   "location": "Bengaluru, Karnātaka, India",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1218296-3",
-   "source": "workday",
-   "posted_at": "2026-12-17",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "HPE (Hewlett Packard Enterprise)",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_source": "text"
   },
   {
    "uid": "workday:hpe:1218880",
@@ -4424,91 +4428,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:barclays:JR-0000131049",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000131049",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000137744",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000137744-1",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000088850",
-   "company": "Barclays",
-   "title": "Software Engineer",
-   "location": "Bengaluru, Maruthi Onyx - TESCO TSA",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Data-Engineer_JR-0000088850-9",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000131037",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000131037",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:barclays:JR-0000131045",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000131045",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:barclays:JR-0000139342",
    "company": "Barclays",
    "title": "Software Engineer - JAVA",
@@ -4520,23 +4439,6 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5709292-S2062982",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Custom-Software-Engineer_ATCI-5709292-S2062982-1",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4594,74 +4496,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:cisco:2027719",
-   "company": "Cisco",
-   "title": "Software Engineer - Intersight Software and Product Security",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Intersight-Software-and-Product-Security_2027719-1",
-   "source": "workday",
-   "posted_at": "2026-12-15",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2031998",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031998-1",
-   "source": "workday",
-   "posted_at": "2026-12-15",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2031813",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031813-1",
-   "source": "workday",
-   "posted_at": "2026-12-15",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:kla:2637738",
-   "company": "KLA",
-   "title": "Software Engineer (Object Oriented | Java, C++, C# | System Integration)",
-   "location": "Chennai, India",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
-   "source": "workday",
-   "posted_at": "2026-12-15",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "KLA",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:hpe:1218335",
    "company": "HPE (Hewlett Packard Enterprise)",
    "title": "System Software Engineer",
@@ -4679,51 +4513,17 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:cisco:2029906",
-   "company": "Cisco",
-   "title": "Software Engineer",
+   "uid": "workday:kla:2637738",
+   "company": "KLA",
+   "title": "Software Engineer (Object Oriented | Java, C++, C# | System Integration)",
    "location": "Chennai, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Chennai-India/Software-Engineer_2029906-1",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--Object-Oriented---Java--C----C----System-Integration-_2637738",
    "source": "workday",
-   "posted_at": "2026-12-14",
+   "posted_at": "2026-12-15",
    "remote": null,
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2031259",
-   "company": "Cisco",
-   "title": "Software Engineer - Wi-Fi QA test automation (Open)",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation--Open-_2031259",
-   "source": "workday",
-   "posted_at": "2026-12-12",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5816704-S2071849",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5816704-S2071849-1",
-   "source": "workday",
-   "posted_at": "2026-12-12",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
+   "group": "KLA",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4758,91 +4558,6 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Magna",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2030040",
-   "company": "Cisco",
-   "title": "Software Engineer - Wi-Fi QA test automation",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Wi-Fi-QA-test-automation_2030040-1",
-   "source": "workday",
-   "posted_at": "2026-12-11",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5958230-S2078470",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5958230-S2078470-1",
-   "source": "workday",
-   "posted_at": "2026-12-11",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5958231-S2078471",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5958231-S2078471-1",
-   "source": "workday",
-   "posted_at": "2026-12-11",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5957279-S2078474",
-   "company": "Accenture",
-   "title": "AI Native Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/AI-Native-Software-Engineer_ATCI-5957279-S2078474-1",
-   "source": "workday",
-   "posted_at": "2026-12-11",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5957280-S2078475",
-   "company": "Accenture",
-   "title": "AI Native Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/AI-Native-Software-Engineer_ATCI-5957280-S2078475-1",
-   "source": "workday",
-   "posted_at": "2026-12-11",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -4912,9 +4627,9 @@
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Cisco",
    "post_url": null,
-   "exp_min": null,
+   "exp_min": 0.0,
    "exp_max": null,
-   "exp_source": "unknown"
+   "exp_source": "text"
   },
   {
    "uid": "workday:globalfoundries:JR-2602192",
@@ -4929,9 +4644,9 @@
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "GlobalFoundries",
    "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_min": 1.0,
+   "exp_max": 4.0,
+   "exp_source": "text"
   },
   {
    "uid": "workday:thomsonreuters:Hyderabad; Bangalore",
@@ -5030,23 +4745,6 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Thermo Fisher",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:hitachi:R0149150",
-   "company": "Hitachi",
-   "title": "Control & Protection Software Engineer- HVDC Service",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Chennai-Tamil-Nadu-India/Control---Protection-Software-Engineer--HVDC-Service_R0149150",
-   "source": "workday",
-   "posted_at": "2026-12-08",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Hitachi",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -5155,23 +4853,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:cisco:2030402",
-   "company": "Cisco",
-   "title": "Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030402-1",
-   "source": "workday",
-   "posted_at": "2026-12-04",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5724283-S2065130",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -5217,40 +4898,6 @@
    "department": null,
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5145403-S1897929",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5145403-S1897929-1",
-   "source": "workday",
-   "posted_at": "2026-12-03",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:tsys:R0078162",
-   "company": "Global Payments",
-   "title": "Software Engineer - SDET",
-   "location": "PUNE, , INDIA",
-   "url": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer---SDET_R0078162-1",
-   "source": "workday",
-   "posted_at": "2026-12-03",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Global Payments",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -5456,9 +5103,9 @@
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "GE HealthCare",
    "post_url": null,
-   "exp_min": null,
+   "exp_min": 1.0,
    "exp_max": null,
-   "exp_source": "unknown"
+   "exp_source": "text"
   },
   {
    "uid": "workday:accenture:ATCI-5908977-S2076856",
@@ -5631,40 +5278,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:cisco:2031308",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031308",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:cisco:2025525",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025525-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Cisco",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:gehc:R4049729",
    "company": "GE HealthCare",
    "title": "Software Engineer",
@@ -5677,60 +5290,9 @@
    "first_seen": "2026-12-21T06:09:45+00:00",
    "group": "GE HealthCare",
    "post_url": null,
-   "exp_min": null,
+   "exp_min": 1.0,
    "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:gehc:R4049534",
-   "company": "GE HealthCare",
-   "title": "Software Engineer",
-   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4049534-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GE HealthCare",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:gehc:R4049103",
-   "company": "GE HealthCare",
-   "title": "Software Engineer",
-   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4049103-2",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GE HealthCare",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:gehc:R4047701",
-   "company": "GE HealthCare",
-   "title": "Software Engineer",
-   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4047701-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GE HealthCare",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
+   "exp_source": "text"
   },
   {
    "uid": "workday:accenture:R00240664",
@@ -5767,300 +5329,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:R00362617",
-   "company": "Accenture",
-   "title": "Software Developer, IBM BAW",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Petaling-Jaya-Plaza-33/Software-Developer--IBM-BAW_R00362617",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:R00331038",
    "company": "Accenture",
    "title": "Embedded MCU Software Developer to Accenture Industry X",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Gothenburg/Embedded-MCU-Software-Developer-to-Accenture-Industry-X_R00331038",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-R1-S1871724",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Engineer_ATCI-R1-S1871724",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5083112-S1881330",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Application-Developer_ATCI-5083112-S1881330-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5083113-S1881320",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Application-Developer_ATCI-5083113-S1881320-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5100590-S1886810",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Application-Developer_ATCI-5100590-S1886810-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5264904-S1928195",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5264904-S1928195-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5264897-S1928202",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5264897-S1928202-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5264902-S1928197",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5264902-S1928197-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5264900-S1928200",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5264900-S1928200-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5264903-S1928194",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5264903-S1928194-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5210706-S1931880",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5210706-S1931880-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5385066-S1983314",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5385066-S1983314-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5211302-S1912177",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Application-Lead_ATCI-5211302-S1912177-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5145497-S1897961",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5145497-S1897961",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151385-S1901602",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151385-S1901602",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5199734-S1906686",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Software-Development-Engineer_ATCI-5199734-S1906686",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5290614-S1933456",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5290614-S1933456-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -6090,487 +5363,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-R1-S1861958",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Indore/Software-Development-Engineer_ATCI-R1-S1861958-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5008130-S1864313",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbatore/Software-Development-Lead_ATCI-5008130-S1864313-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5098125-S1886281",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chennai/Software-Development-Engineer_ATCI-5098125-S1886281-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5098115-S1886282",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Software-Development-Engineer_ATCI-5098115-S1886282-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5111315-S1890755",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chennai/Software-Development-Lead_ATCI-5111315-S1890755-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5111341-S1890760",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Software-Development-Engineer_ATCI-5111341-S1890760-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5144287-S1894394",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Software-Development-Engineer_ATCI-5144287-S1894394-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5141742-S1895537",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Software-Development-Lead_ATCI-5141742-S1895537-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5145544-S1897395",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5145544-S1897395-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5145593-S1898010",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5145593-S1898010-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151265-S1901632",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151265-S1901632-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151386-S1901650",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151386-S1901650-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151279-S1901637",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Software-Development-Lead_ATCI-5151279-S1901637-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151306-S1901634",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151306-S1901634-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151391-S1901647",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151391-S1901647-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151399-S1901638",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151399-S1901638-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151250-S1901641",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Engineer_ATCI-5151250-S1901641-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5150978-S1901643",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5150978-S1901643-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151401-S1901640",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151401-S1901640-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151291-S1901654",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151291-S1901654-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151396-S1901652",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151396-S1901652-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151379-S1901651",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151379-S1901651-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5151376-S1901646",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Software-Development-Lead_ATCI-5151376-S1901646-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5139090-S1903653",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Software-Development-Lead_ATCI-5139090-S1903653-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5139097-S1903672",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Software-Development-Lead_ATCI-5139097-S1903672-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5199733-S1906687",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Software-Development-Engineer_ATCI-5199733-S1906687-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5199735-S1906691",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Software-Development-Engineer_ATCI-5199735-S1906691-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:R00283525",
    "company": "Accenture",
    "title": "Backend Developer (all genders)",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kaiserslautern/Backend-Developer--all-genders-_R00283525",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:14009234",
-   "company": "Accenture",
-   "title": "Software Engineer - Backend (Java)",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kuala-Lumpur-Vertical-Corp-Tower-B/Software-Engineer---Backend--Java-_14009234",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -6617,11 +5414,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5544758-S2019442",
+   "uid": "workday:accenture:ATCI-5392912-S1961888",
    "company": "Accenture",
    "title": "Custom Software Engineer",
    "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5544758-S2019442-1",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5392912-S1961888-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -6634,11 +5431,198 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5544763-S2019437",
+   "uid": "workday:accenture:ATCI-5393569-S1962032",
    "company": "Accenture",
    "title": "Custom Software Engineer",
    "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5544763-S2019437-1",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393569-S1962032-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5392909-S1961818",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5392909-S1961818-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393546-S1961926",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393546-S1961926-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393523-S1962018",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393523-S1962018-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393522-S1962029",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393522-S1962029",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393567-S1962026",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393567-S1962026-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393545-S1961944",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393545-S1961944-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393571-S1962027",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393571-S1962027-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393540-S1961896",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393540-S1961896-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393530-S1962019",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393530-S1962019-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393568-S1962033",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393568-S1962033-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5393525-S1962024",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393525-S1962024-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -6736,113 +5720,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-4832162-S1926056",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Software-Development-Engineer_ATCI-4832162-S1926056-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-4673073-S1925706",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Software-Development-Engineer_ATCI-4673073-S1925706-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5322145-S1941773",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5322145-S1941773-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5322148-S1941877",
    "company": "Accenture",
    "title": "Custom Software Engineer",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5322148-S1941877-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5322146-S1941779",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5322146-S1941779-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5322140-S1941680",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5322140-S1941680-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5324738-S1943624",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5324738-S1943624-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -6872,23 +5754,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5392911-S1961954",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5392911-S1961954-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5393627-S1961905",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -6906,130 +5771,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5393543-S1961953",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393543-S1961953-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393537-S1961962",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393537-S1961962-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393550-S1961960",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393550-S1961960-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393531-S1962023",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393531-S1962023-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393527-S1962030",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393527-S1962030-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5393593-S1961942",
    "company": "Accenture",
    "title": "Custom Software Engineer",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5393593-S1961942-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5392912-S1961888",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5392912-S1961888-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393569-S1962032",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393569-S1962032-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -7076,96 +5822,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5392909-S1961818",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5392909-S1961818-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393546-S1961926",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393546-S1961926-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393523-S1962018",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393523-S1962018-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393522-S1962029",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393522-S1962029",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5393595-S1961878",
    "company": "Accenture",
    "title": "Custom Software Engineer",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5393595-S1961878-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393567-S1962026",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393567-S1962026-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -7212,23 +5873,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5393545-S1961944",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393545-S1961944-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5393583-S1961935",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -7251,23 +5895,6 @@
    "title": "Custom Software Engineer",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5393580-S1962013-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393571-S1962027",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393571-S1962027-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -7348,40 +5975,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5393540-S1961896",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393540-S1961896-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393530-S1962019",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393530-S1962019-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5392945-S1961862",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -7399,62 +5992,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5393568-S1962033",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5393568-S1962033-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5393525-S1962024",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5393525-S1962024-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5393590-S1962017",
    "company": "Accenture",
    "title": "Custom Software Engineer",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5393590-S1962017-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-R1-S1927510",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Application-Support-Engineer_ATCI-R1-S1927510",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -7518,57 +6060,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5000537-S1872745",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Application-Developer_ATCI-5000537-S1872745-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5351441-S1955321",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5351441-S1955321-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:ATCI-5781322-S2070228",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5781322-S2070228-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5816686-S2071847",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -7603,11 +6094,62 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "workday:accenture:ATCI-5000537-S1872745",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Application-Developer_ATCI-5000537-S1872745-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5351441-S1955321",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5351441-S1955321-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "workday:accenture:R00329376",
    "company": "Accenture",
    "title": "AI_API Engineer – Agentic AI Solutions - Specialist",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai-MDC2B/AI-API-Engineer---Agentic-AI-Solutions---Specialist_R00329376",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:ATCI-5319477-S1942725",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bhubaneswar/Custom-Software-Engineer_ATCI-5319477-S1942725-1",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -7841,23 +6383,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5319477-S1942725",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bhubaneswar/Custom-Software-Engineer_ATCI-5319477-S1942725-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5619375-S2065988",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -7994,6 +6519,23 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "workday:accenture:ATCI-5220413-S1920029",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Application-Lead_ATCI-5220413-S1920029-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "workday:accenture:ATCI-5090884-S1893973",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -8028,113 +6570,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:ATCI-5220413-S1920029",
-   "company": "Accenture",
-   "title": "Custom Software Engineer",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pune/Application-Lead_ATCI-5220413-S1920029-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:globalfoundries:JR-2606179",
-   "company": "GlobalFoundries",
-   "title": "Embedded Software Engineer - Zephyr RTOS",
-   "location": "IND - Maharashtra - Pune | IND - Karnataka - Bengaluru - Central",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/IND---Maharashtra---Pune/Embedded-Software-Engineer---Zephyr-RTOS_JR-2606179-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GlobalFoundries",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:hitachi:R0150473",
-   "company": "Hitachi",
-   "title": "Full Stack Software Engineer – Product Security Platforms",
-   "location": "Pune, Maharashtra, India | Hyderabad, Telangana, India",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pune-Maharashtra-India/Full-Stack-Software-Engineer---Product-Security-Platforms_R0150473",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Hitachi",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:kla:2643047",
-   "company": "KLA",
-   "title": "Software Engineer",
-   "location": "Chennai, India",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer_2643047",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "KLA",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:kla:2636690",
-   "company": "KLA",
-   "title": "Software Engineer (Full Stack)",
-   "location": "Chennai, India",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--Full-Stack-_2636690",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "KLA",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:hpe:1211366",
    "company": "HPE (Hewlett Packard Enterprise)",
    "title": "Software Engineer",
    "location": "Bengaluru, Karnātaka, India",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer_1211366-2",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "HPE (Hewlett Packard Enterprise)",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:hpe:1213673",
-   "company": "HPE (Hewlett Packard Enterprise)",
-   "title": "Software Engineer",
-   "location": "Bengaluru, Karnātaka, India",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-Engineer_1213673-2",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -8249,6 +6689,40 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "workday:kla:2643047",
+   "company": "KLA",
+   "title": "Software Engineer",
+   "location": "Chennai, India",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer_2643047",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "KLA",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:kla:2636690",
+   "company": "KLA",
+   "title": "Software Engineer (Full Stack)",
+   "location": "Chennai, India",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/Software-Engineer--Full-Stack-_2636690",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "KLA",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "workday:micron:JR112270",
    "company": "Micron",
    "title": "Software Engineer - IT Enterprise Applications",
@@ -8270,7 +6744,7 @@
    "company": "Motorola Solutions",
    "title": "Software Engineer",
    "location": "Bangalore, India",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer_R68252",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer_R69470",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -9705,23 +8179,6 @@
    "department": null,
    "first_seen": "2026-12-19T12:11:49+00:00",
    "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:nvidia:JR2032130",
-   "company": "NVIDIA",
-   "title": "System Security Software Engineer",
-   "location": "India, Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130",
-   "source": "workday",
-   "posted_at": "2026-12-18",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "NVIDIA",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
