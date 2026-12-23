@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T06:53:43+00:00",
+ "updated_at": "2026-12-23T09:31:23+00:00",
  "count": 210,
  "companies": {
   "100ms": {
@@ -11,13 +11,13 @@
   "1Password": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 61,
+   "fetched": 60,
    "matched": 0
   },
   "2U (edX)": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 4,
+   "fetched": 6,
    "matched": 0
   },
   "3M": {
@@ -49,7 +49,7 @@
   "Abridge": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "matched": 0
   },
   "Accenture": {
@@ -62,7 +62,7 @@
   "Addepar": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 104,
+   "fetched": 106,
    "matched": 0,
    "too_senior": 1
   },
@@ -75,13 +75,13 @@
   "Adyen": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 201,
+   "fetched": 199,
    "matched": 0
   },
   "Affirm": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 211,
+   "fetched": 208,
    "matched": 0
   },
   "Agilent": {
@@ -93,13 +93,13 @@
   "Agility Robotics": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 59,
+   "fetched": 58,
    "matched": 0
   },
   "Agoda": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 297,
+   "fetched": 299,
    "matched": 0
   },
   "Air Liquide": {
@@ -111,7 +111,7 @@
   "Airbnb": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 194,
+   "fetched": 198,
    "matched": 0
   },
   "Airbus": {
@@ -142,7 +142,7 @@
   "Algolia": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 21,
+   "fetched": 19,
    "matched": 0
   },
   "Allstate": {
@@ -154,7 +154,7 @@
   "AlphaSense": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 165,
+   "fetched": 163,
    "matched": 0
   },
   "Ameriprise": {
@@ -173,7 +173,7 @@
   "Amplitude": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "matched": 0
   },
   "Analog Devices": {
@@ -185,7 +185,7 @@
   "Anaplan": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 122,
+   "fetched": 121,
    "matched": 0
   },
   "Anchorage Digital": {
@@ -197,7 +197,7 @@
   "Anduril": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 2647,
+   "fetched": 2651,
    "matched": 0
   },
   "Animoca Brands": {
@@ -209,7 +209,7 @@
   "Anthropic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 731,
+   "fetched": 737,
    "matched": 0
   },
   "Anyscale": {
@@ -221,7 +221,7 @@
   "Apollo.io": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 27,
+   "fetched": 28,
    "matched": 0
   },
   "AppLovin": {
@@ -239,7 +239,7 @@
   "Appian": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 160,
+   "fetched": 159,
    "matched": 0
   },
   "Applied Materials": {
@@ -271,7 +271,7 @@
   "Arista Networks": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 218,
+   "fetched": 186,
    "matched": 0,
    "too_senior": 3
   },
@@ -308,7 +308,7 @@
   "Atlan": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 8,
+   "fetched": 6,
    "matched": 0
   },
   "Autodesk": {
@@ -338,13 +338,13 @@
   "Babbel": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 6,
+   "fetched": 8,
    "matched": 0
   },
   "Backblaze": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 34,
+   "fetched": 32,
    "matched": 0
   },
   "Baker Hughes": {
@@ -393,7 +393,7 @@
   "Bitwarden": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "matched": 0
   },
   "BlackRock": {
@@ -405,7 +405,7 @@
   "Block (Square, Cash App)": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 174,
+   "fetched": 176,
    "matched": 0
   },
   "Blockdaemon": {
@@ -436,19 +436,19 @@
   "Bosch": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 442,
-   "matched": 5
+   "fetched": 444,
+   "matched": 4
   },
   "Bounce": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "matched": 0
   },
   "Branch": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 11,
+   "fetched": 9,
    "matched": 0
   },
   "Brave": {
@@ -460,7 +460,7 @@
   "Braze": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 378,
+   "fetched": 389,
    "matched": 0
   },
   "Bristol Myers Squibb": {
@@ -497,7 +497,7 @@
   "Bybit": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 176,
+   "fetched": 173,
    "matched": 0
   },
   "CIBC": {
@@ -576,7 +576,7 @@
   "Carta": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 63,
+   "fetched": 62,
    "matched": 0
   },
   "Carvana": {
@@ -625,7 +625,7 @@
   "Chime": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 77,
+   "fetched": 74,
    "matched": 0
   },
   "Ciena": {
@@ -650,7 +650,7 @@
   "CircleCI": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "matched": 0
   },
   "Cisco": {
@@ -688,7 +688,7 @@
   "ClickHouse": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 221,
+   "fetched": 229,
    "matched": 0
   },
   "ClickUp": {
@@ -706,7 +706,7 @@
   "Cloudflare": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 557,
+   "fetched": 549,
    "matched": 0
   },
   "Coca-Cola": {
@@ -730,19 +730,19 @@
   "Cognition": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 181,
+   "fetched": 188,
    "matched": 0
   },
   "Cohere": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 139,
+   "fetched": 137,
    "matched": 0
   },
   "Coinbase": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 218,
+   "fetched": 220,
    "matched": 0
   },
   "Commonwealth Bank": {
@@ -772,7 +772,7 @@
   "CoreWeave": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 332,
+   "fetched": 335,
    "matched": 0
   },
   "Corteva": {
@@ -784,13 +784,13 @@
   "Coupa": {
    "ats": "lever",
    "ok": true,
-   "fetched": 42,
+   "fetched": 39,
    "matched": 0
   },
   "Coupang": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 658,
+   "fetched": 659,
    "matched": 0
   },
   "CrowdStrike": {
@@ -802,7 +802,7 @@
   "Crusoe": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 237,
+   "fetched": 241,
    "matched": 0
   },
   "Customer.io": {
@@ -826,13 +826,13 @@
   "Databricks": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 726,
+   "fetched": 730,
    "matched": 0
   },
   "Datadog": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 396,
+   "fetched": 390,
    "matched": 0
   },
   "Decagon": {
@@ -875,13 +875,13 @@
   "Dialpad": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "matched": 0
   },
   "Discord": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 24,
+   "fetched": 27,
    "matched": 0
   },
   "Disney": {
@@ -899,13 +899,13 @@
   "Docker": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "matched": 0
   },
   "DoorDash": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 386,
+   "fetched": 391,
    "matched": 0
   },
   "Dovetail": {
@@ -924,7 +924,7 @@
   "Drata": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 5,
+   "fetched": 7,
    "matched": 0
   },
   "Dropbox": {
@@ -966,7 +966,7 @@
   "EBANX": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 47,
+   "fetched": 51,
    "matched": 0
   },
   "Eigen Labs": {
@@ -978,7 +978,7 @@
   "Elastic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 328,
+   "fetched": 318,
    "matched": 0
   },
   "Elevance Health": {
@@ -990,7 +990,7 @@
   "ElevenLabs": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 79,
+   "fetched": 74,
    "matched": 0
   },
   "Ema": {
@@ -1033,7 +1033,7 @@
   "Experian": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 236,
+   "fetched": 238,
    "matched": 0
   },
   "F5": {
@@ -1053,13 +1053,13 @@
   "Fampay": {
    "ats": "lever",
    "ok": true,
-   "fetched": 8,
+   "fetched": 9,
    "matched": 0
   },
   "Fastly": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 48,
+   "fetched": 50,
    "matched": 0
   },
   "Fi Money": {
@@ -1095,7 +1095,7 @@
   "Fireworks AI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 99,
+   "fetched": 100,
    "matched": 0
   },
   "Fiserv": {
@@ -1107,13 +1107,13 @@
   "Five9": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 95,
+   "fetched": 96,
    "matched": 0
   },
   "Fivetran": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 168,
+   "fetched": 174,
    "matched": 0
   },
   "Flatiron Health": {
@@ -1131,7 +1131,7 @@
   "Flexport": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 227,
+   "fetched": 226,
    "matched": 0
   },
   "Fly.io": {
@@ -1187,7 +1187,7 @@
   "GOAT": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 11,
+   "fetched": 10,
    "matched": 0
   },
   "GSK": {
@@ -1205,7 +1205,7 @@
   "Galileo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 14,
+   "fetched": 15,
    "matched": 0
   },
   "Gartner": {
@@ -1236,8 +1236,8 @@
   "GitLab": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 231,
-   "matched": 0
+   "fetched": 232,
+   "matched": 1
   },
   "Glance": {
    "ats": "greenhouse",
@@ -1248,7 +1248,7 @@
   "Glean": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 112,
+   "fetched": 113,
    "matched": 0
   },
   "Global Payments": {
@@ -1268,7 +1268,7 @@
   "Gong": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 63,
+   "fetched": 65,
    "matched": 0
   },
   "Goodyear": {
@@ -1280,7 +1280,7 @@
   "Gopuff": {
    "ats": "lever",
    "ok": true,
-   "fetched": 755,
+   "fetched": 756,
    "matched": 0
   },
   "Gorgias": {
@@ -1292,7 +1292,7 @@
   "Grafana Labs": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 104,
+   "fetched": 97,
    "matched": 0
   },
   "Graphcore": {
@@ -1310,7 +1310,7 @@
   "Gusto": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 82,
+   "fetched": 83,
    "matched": 0
   },
   "HP": {
@@ -1335,13 +1335,13 @@
   "Harness": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 60,
+   "fetched": 59,
    "matched": 0
   },
   "Harvey": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 322,
+   "fetched": 324,
    "matched": 0
   },
   "Help Scout": {
@@ -1353,13 +1353,13 @@
   "Hevo Data": {
    "ats": "lever",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "matched": 1
   },
   "HighRadius": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 62,
+   "fetched": 61,
    "matched": 0
   },
   "Hightouch": {
@@ -1371,7 +1371,7 @@
   "Hims & Hers": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 152,
+   "fetched": 142,
    "matched": 0
   },
   "Hinge Health": {
@@ -1402,7 +1402,7 @@
   "Hootsuite": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 19,
+   "fetched": 21,
    "matched": 0
   },
   "HubSpot": {
@@ -1426,7 +1426,7 @@
   "Huntress": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 48,
+   "fetched": 45,
    "matched": 0
   },
   "IMC Trading": {
@@ -1451,7 +1451,7 @@
   "Illumio": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 95,
+   "fetched": 96,
    "matched": 0
   },
   "InMobi": {
@@ -1463,7 +1463,7 @@
   "Instacart": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 72,
+   "fetched": 65,
    "matched": 0
   },
   "Intel": {
@@ -1475,7 +1475,7 @@
   "Intercom": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 158,
+   "fetched": 162,
    "matched": 0
   },
   "Invesco": {
@@ -1500,7 +1500,7 @@
   "JFrog": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 85,
+   "fetched": 84,
    "matched": 0
   },
   "JLL": {
@@ -1530,7 +1530,7 @@
   "Jump Trading": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 57,
+   "fetched": 56,
    "matched": 0
   },
   "KLA": {
@@ -1584,7 +1584,7 @@
   "Kong": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 129,
+   "fetched": 140,
    "matched": 0,
    "too_senior": 1
   },
@@ -1603,7 +1603,7 @@
   "Kraken": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 43,
+   "fetched": 46,
    "matched": 0
   },
   "LPL Financial": {
@@ -1627,31 +1627,31 @@
   "Lambda": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 116,
+   "fetched": 118,
    "matched": 0
   },
   "LangChain": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 99,
+   "fetched": 100,
    "matched": 0
   },
   "Later": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "matched": 0
   },
   "Lattice": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 10,
+   "fetched": 11,
    "matched": 0
   },
   "LaunchDarkly": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "matched": 0
   },
   "LayerZero": {
@@ -1687,13 +1687,13 @@
   "Liftoff": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 32,
+   "fetched": 31,
    "matched": 0
   },
   "Lightning AI": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "matched": 0
   },
   "Linear": {
@@ -1705,7 +1705,7 @@
   "Liquid AI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "matched": 0
   },
   "LlamaIndex": {
@@ -1748,7 +1748,7 @@
   "Lucid Software": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "matched": 0
   },
   "Lumos Labs": {
@@ -1760,19 +1760,19 @@
   "Lyft": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 151,
+   "fetched": 158,
    "matched": 0
   },
   "Lyra Health": {
    "ats": "lever",
    "ok": true,
-   "fetched": 418,
+   "fetched": 423,
    "matched": 0
   },
   "M-KOPA": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "matched": 0
   },
   "MSD": {
@@ -1854,7 +1854,7 @@
   "Meesho": {
    "ats": "lever",
    "ok": true,
-   "fetched": 62,
+   "fetched": 63,
    "matched": 0
   },
   "Mendix": {
@@ -1866,7 +1866,7 @@
   "Mercury": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 59,
+   "fetched": 56,
    "matched": 0
   },
   "Micron": {
@@ -1928,14 +1928,14 @@
   "MongoDB": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 450,
+   "fetched": 446,
    "matched": 0,
    "too_senior": 1
   },
   "Moniepoint": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 59,
+   "fetched": 56,
    "matched": 0
   },
   "Monzo": {
@@ -1960,7 +1960,7 @@
   "Mozilla": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 156,
+   "fetched": 129,
    "matched": 0
   },
   "Mysten Labs": {
@@ -1972,7 +1972,7 @@
   "NICE": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 152,
+   "fetched": 160,
    "matched": 1,
    "too_senior": 6
   },
@@ -1992,7 +1992,7 @@
   "Nebius": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 318,
+   "fetched": 312,
    "matched": 0
   },
   "Neon": {
@@ -2010,13 +2010,13 @@
   "Netskope": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 130,
+   "fetched": 132,
    "matched": 0
   },
   "New Relic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "matched": 0
   },
   "Newton School": {
@@ -2028,13 +2028,13 @@
   "Nextdoor": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 27,
+   "fetched": 34,
    "matched": 0
   },
   "Nextiva": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 23,
+   "fetched": 21,
    "matched": 0
   },
   "Nike": {
@@ -2066,7 +2066,7 @@
   "Notion": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 176,
+   "fetched": 174,
    "matched": 0
   },
   "Novartis": {
@@ -2078,19 +2078,19 @@
   "Nubank": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 93,
+   "fetched": 87,
    "matched": 0
   },
   "OKX": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 416,
+   "fetched": 423,
    "matched": 0
   },
   "OLX India": {
    "ats": "lever",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "matched": 0
   },
   "Observe.AI": {
@@ -2108,19 +2108,19 @@
   "Okta": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 335,
+   "fetched": 327,
    "matched": 0
   },
   "Omada Health": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "matched": 0
   },
   "OpenAI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 893,
+   "fetched": 892,
    "matched": 0
   },
   "Optimism": {
@@ -2138,7 +2138,7 @@
   "Oscar Health": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 165,
+   "fetched": 161,
    "matched": 0
   },
   "Oura": {
@@ -2180,13 +2180,13 @@
   "PagerDuty": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 44,
+   "fetched": 46,
    "matched": 0
   },
   "Paxos": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 26,
+   "fetched": 25,
    "matched": 0
   },
   "PayPal": {
@@ -2198,13 +2198,13 @@
   "Payoneer": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 103,
+   "fetched": 100,
    "matched": 0
   },
   "Paytm": {
    "ats": "lever",
    "ok": true,
-   "fetched": 187,
+   "fetched": 185,
    "matched": 0
   },
   "Pendo": {
@@ -2216,13 +2216,13 @@
   "People.ai": {
    "ats": "lever",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "matched": 0
   },
   "Perplexity": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 151,
+   "fetched": 148,
    "matched": 0
   },
   "Pfizer": {
@@ -2247,13 +2247,13 @@
   "Pinecone": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "matched": 0
   },
   "Pinterest": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 127,
+   "fetched": 124,
    "matched": 0
   },
   "Plaid": {
@@ -2265,7 +2265,7 @@
   "PlanetScale": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 5,
+   "fetched": 6,
    "matched": 0
   },
   "Pocket FM": {
@@ -2289,7 +2289,7 @@
   "Poshmark": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "matched": 0
   },
   "PostHog": {
@@ -2313,7 +2313,7 @@
   "Preply": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 105,
+   "fetched": 102,
    "matched": 0
   },
   "Procter & Gamble": {
@@ -2338,7 +2338,7 @@
   "Pure Storage": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 466,
+   "fetched": 462,
    "matched": 0
   },
   "PwC": {
@@ -2350,7 +2350,7 @@
   "Qualtrics": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 211,
+   "fetched": 209,
    "matched": 0
   },
   "Quicknode": {
@@ -2387,7 +2387,7 @@
   "Ramp": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 181,
+   "fetched": 180,
    "matched": 0
   },
   "Raymond James": {
@@ -2399,7 +2399,7 @@
   "Razorpay": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "matched": 0
   },
   "Red Hat": {
@@ -2411,7 +2411,7 @@
   "Reddit": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 174,
+   "fetched": 170,
    "matched": 0
   },
   "Reka": {
@@ -2423,13 +2423,13 @@
   "Render": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "matched": 0
   },
   "Replit": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 33,
+   "fetched": 31,
    "matched": 0
   },
   "ResMed": {
@@ -2489,7 +2489,7 @@
   "Rubrik": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 239,
+   "fetched": 232,
    "matched": 1,
    "too_senior": 2
   },
@@ -2522,7 +2522,7 @@
   "Safe": {
    "ats": "lever",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "matched": 0
   },
   "Salesforce": {
@@ -2534,7 +2534,7 @@
   "Salesloft": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "matched": 0
   },
   "SambaNova": {
@@ -2546,7 +2546,7 @@
   "Samsara": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 318,
+   "fetched": 314,
    "matched": 0
   },
   "Samsung": {
@@ -2570,7 +2570,7 @@
   "Sarvam AI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "matched": 0
   },
   "Sauce Labs": {
@@ -2582,7 +2582,7 @@
   "Scale AI": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 150,
+   "fetched": 151,
    "matched": 0
   },
   "Scaler": {
@@ -2600,7 +2600,7 @@
   "Sentry": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 36,
+   "fetched": 32,
    "matched": 0
   },
   "Shell": {
@@ -2612,7 +2612,7 @@
   "Sierra": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 191,
+   "fetched": 194,
    "matched": 0
   },
   "Sigmoid": {
@@ -2642,13 +2642,13 @@
   "Sixt": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 188,
+   "fetched": 182,
    "matched": 0
   },
   "Slice": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 7,
+   "fetched": 5,
    "matched": 0
   },
   "Smallest AI": {
@@ -2661,7 +2661,7 @@
   "Smartsheet": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 79,
+   "fetched": 75,
    "matched": 0,
    "too_senior": 2
   },
@@ -2674,19 +2674,19 @@
   "Snorkel AI": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 42,
+   "fetched": 40,
    "matched": 0
   },
   "Snowflake": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 397,
+   "fetched": 399,
    "matched": 0
   },
   "Snyk": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 37,
+   "fetched": 39,
    "matched": 0
   },
   "Sonar": {
@@ -2704,7 +2704,7 @@
   "SpaceX": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 3610,
+   "fetched": 3628,
    "matched": 0
   },
   "Speechmatics": {
@@ -2716,7 +2716,7 @@
   "Sprout Social": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "matched": 0
   },
   "Squarepoint": {
@@ -2764,19 +2764,19 @@
   "Storyblok": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 7,
+   "fetched": 9,
    "matched": 0
   },
   "Strava": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 26,
+   "fetched": 29,
    "matched": 0
   },
   "Stripe": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 732,
+   "fetched": 727,
    "matched": 0
   },
   "Stryker": {
@@ -2788,13 +2788,13 @@
   "SumUp": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 318,
+   "fetched": 316,
    "matched": 0
   },
   "Sumo Logic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 26,
+   "fetched": 27,
    "matched": 0
   },
   "Sun Life": {
@@ -2806,7 +2806,7 @@
   "Supabase": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 83,
+   "fetched": 80,
    "matched": 1,
    "too_senior": 3
   },
@@ -2820,7 +2820,7 @@
   "Swiggy": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "matched": 0
   },
   "Synthesia": {
@@ -2844,13 +2844,13 @@
   "Taboola": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 28,
+   "fetched": 24,
    "matched": 0
   },
   "Tailscale": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 95,
+   "fetched": 97,
    "matched": 0
   },
   "Tamara": {
@@ -2868,7 +2868,7 @@
   "TaskRabbit": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "matched": 0
   },
   "Tavily": {
@@ -2886,7 +2886,7 @@
   "Temporal": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 98,
+   "fetched": 97,
    "matched": 0
   },
   "Thermo Fisher": {
@@ -2905,13 +2905,13 @@
   "Tines": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "matched": 0
   },
   "Toast": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 318,
+   "fetched": 311,
    "matched": 0
   },
   "Together AI": {
@@ -2923,7 +2923,7 @@
   "Too Good To Go": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 54,
+   "fetched": 56,
    "matched": 0
   },
   "Toptal": {
@@ -2978,7 +2978,7 @@
   "Turing": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 29,
+   "fetched": 31,
    "matched": 0
   },
   "Turtlemint": {
@@ -2990,7 +2990,7 @@
   "Twilio": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 107,
+   "fetched": 109,
    "matched": 0
   },
   "Typeface": {
@@ -3014,7 +3014,7 @@
   "Ubisoft": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 138,
+   "fetched": 134,
    "matched": 0
   },
   "Udacity": {
@@ -3026,7 +3026,7 @@
   "UiPath": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 104,
+   "fetched": 103,
    "matched": 0
   },
   "Unacademy": {
@@ -3080,13 +3080,13 @@
   "Vanta": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "matched": 0
   },
   "Veeva": {
    "ats": "lever",
    "ok": true,
-   "fetched": 868,
+   "fetched": 860,
    "matched": 0
   },
   "Vegrow": {
@@ -3116,7 +3116,7 @@
   "WalkMe": {
    "ats": "lever",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "matched": 0
   },
   "Warner Bros Discovery": {
@@ -3128,13 +3128,13 @@
   "Warp": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "matched": 0
   },
   "Waymo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 311,
+   "fetched": 309,
    "matched": 0
   },
   "Weaviate": {
@@ -3146,13 +3146,13 @@
   "Webflow": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 18,
+   "fetched": 16,
    "matched": 0
   },
   "Wellhub (Gympass)": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 73,
+   "fetched": 69,
    "matched": 0
   },
   "Wells Fargo": {
@@ -3164,31 +3164,31 @@
   "Whoop": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 73,
+   "fetched": 72,
    "matched": 0
   },
   "Wikimedia": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 15,
+   "fetched": 17,
    "matched": 0
   },
   "Wise": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 242,
+   "fetched": 230,
    "matched": 0
   },
   "Wiz": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 82,
+   "fetched": 81,
    "matched": 0
   },
   "Wolt": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 185,
+   "fetched": 187,
    "matched": 0
   },
   "Wolters Kluwer": {
@@ -3201,7 +3201,7 @@
   "WorkOS": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 27,
+   "fetched": 29,
    "matched": 0
   },
   "Workday": {
@@ -3219,13 +3219,13 @@
   "Wrike": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 58,
+   "fetched": 60,
    "matched": 0
   },
   "Writer": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 47,
+   "fetched": 45,
    "matched": 0
   },
   "Xendit": {
@@ -3250,7 +3250,7 @@
   "Yugabyte": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "matched": 0
   },
   "Zapier": {
@@ -3286,13 +3286,13 @@
   "Zipline": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 254,
+   "fetched": 252,
    "matched": 0
   },
   "Zocdoc": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 62,
+   "fetched": 60,
    "matched": 0
   },
   "Zoom": {
@@ -3304,13 +3304,13 @@
   "ZoomInfo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 82,
+   "fetched": 79,
    "matched": 0
   },
   "Zscaler": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 335,
+   "fetched": 331,
    "matched": 0
   },
   "Zuora": {
@@ -3404,6 +3404,40 @@
   }
  },
  "jobs": [
+  {
+   "uid": "smartrecruiters:BoschGroup:744000168678530",
+   "company": "Bosch",
+   "title": "Software Engineer_Full_Stack",
+   "location": "coimbatore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530",
+   "source": "smartrecruiters",
+   "posted_at": "2026-12-23T05:01:59.148Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T09:31:23+00:00",
+   "group": "Bosch",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "level"
+  },
+  {
+   "uid": "greenhouse:gitlab:8916232002",
+   "company": "GitLab",
+   "title": "Software Engineer, Delivery : Release",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+   "source": "greenhouse",
+   "posted_at": "2026-10-28T00:26:37-04:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T09:31:23+00:00",
+   "group": "GitLab",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "workday:barclays:JR-0000121541",
    "company": "Barclays",
@@ -6907,23 +6941,6 @@
    "exp_source": "level"
   },
   {
-   "uid": "smartrecruiters:BoschGroup:744000167090678",
-   "company": "Bosch",
-   "title": "Embedded Software Engineer with Automotive ECU product test concepts development and Hardware design validation experience",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167090678",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-15T06:02:36.611Z",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "level"
-  },
-  {
    "uid": "smartrecruiters:BoschGroup:744000166910799",
    "company": "Bosch",
    "title": "Software Engineer_Full_Stack",
@@ -6948,23 +6965,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166909859",
    "source": "smartrecruiters",
    "posted_at": "2026-12-14T09:55:00.900Z",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T11:50:34+00:00",
-   "group": "Bosch",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "level"
-  },
-  {
-   "uid": "smartrecruiters:BoschGroup:744000166830198",
-   "company": "Bosch",
-   "title": "Embedded software developer",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198",
-   "source": "smartrecruiters",
-   "posted_at": "2026-12-13T19:05:16.928Z",
    "remote": null,
    "department": null,
    "first_seen": "2026-12-19T11:50:34+00:00",
