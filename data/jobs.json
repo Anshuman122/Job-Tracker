@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T09:49:22+00:00",
- "count": 212,
+ "updated_at": "2026-12-23T10:51:05+00:00",
+ "count": 214,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3363,12 +3363,12 @@
    "ats": "telegram",
    "ok": true,
    "fetched": 7,
-   "matched": 3
+   "matched": 4
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 43,
+   "fetched": 33,
    "matched": 5,
    "too_senior": 4
   },
@@ -3381,14 +3381,14 @@
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 8,
+   "fetched": 10,
    "matched": 2
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 12,
-   "matched": 1
+   "fetched": 17,
+   "matched": 3
   },
   "posts:telegram:offcampus_phodenge": {
    "ats": "telegram",
@@ -3404,6 +3404,40 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:techuprise_updates/11374",
+   "company": "Nokia",
+   "title": "Applied R&D Engineer Software",
+   "location": "Across India",
+   "url": "https://jobs.nokia.com/en/sites/CX_1/jobs/preview/42764/?keyword=Applied+R%26D+Engineer+SW&location=India&locationId=300000000471745&locationLevel=country&mode=location",
+   "source": "telegram",
+   "posted_at": "2026-12-23T05:16:45+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T10:51:05+00:00",
+   "group": "posts:telegram:TechUprise_Updates",
+   "post_url": "https://t.me/TechUprise_Updates/11374",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "telegram:jobs_and_internships_updates/7640",
+   "company": "micro1",
+   "title": "5 more of my referrals got hired this week at micro1",
+   "location": "",
+   "url": "https://bit.ly/4fOL2tv",
+   "source": "telegram",
+   "posted_at": "2026-12-23T05:15:10+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T10:51:05+00:00",
+   "group": "posts:telegram:jobs_and_internships_updates",
+   "post_url": "https://t.me/jobs_and_internships_updates/7640",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "workday:barclays:JR-0000131322",
    "company": "Barclays",
