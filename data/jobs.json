@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T05:33:24+00:00",
- "count": 206,
+ "updated_at": "2026-12-23T05:52:44+00:00",
+ "count": 209,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3336,9 +3336,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 102,
-   "matched": 6,
-   "too_senior": 7
+   "fetched": 100,
+   "matched": 11,
+   "too_senior": 10
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3350,9 +3350,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 91,
+   "fetched": 89,
    "matched": 1,
-   "too_senior": 7
+   "too_senior": 23
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3406,6 +3406,74 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-2e68c50da0deaa67",
+   "company": "Optum",
+   "title": "Software Engineer",
+   "location": "HR, India",
+   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2404047&lang=en",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:52:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-f3587e93d5665722",
+   "company": "HOUSE OF MOIRANGTHEM ENTERPRISES PRIVATE LIMITED",
+   "title": "Software Developer",
+   "location": "AP, India",
+   "url": "https://in.indeed.com/viewjob?jk=f3587e93d5665722",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:52:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-51ed767acfb546b0",
+   "company": "SLB",
+   "title": "Full Stack Software Engineer",
+   "location": "MH, India",
+   "url": "https://careers.slb.com/jobdescription.aspx?id=EF24754-en_US%201",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:52:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-4888f054a55cb4ed",
+   "company": "5100 Kyndryl Solutions Private Limited",
+   "title": "FS Backend Java Software Engineer",
+   "location": "KA, India",
+   "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=16572&source=Indeed",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:52:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "workday:blackrock:R267635",
    "company": "BlackRock",
@@ -3633,23 +3701,6 @@
    "title": "Software Engineer",
    "location": "Gurgaon, India",
    "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360685333",
-   "source": "glassdoor",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T05:07:30+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010361218474",
-   "company": "5100 Kyndryl Solutions Private Limited",
-   "title": "FS Backend Java Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361218474",
    "source": "glassdoor",
    "posted_at": "2026-12-23",
    "remote": false,
