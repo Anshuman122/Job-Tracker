@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T13:38:28+00:00",
- "count": 221,
+ "updated_at": "2026-12-23T19:56:19+00:00",
+ "count": 223,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3336,9 +3336,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 107,
+   "fetched": 112,
    "matched": 14,
-   "too_senior": 18
+   "too_senior": 23
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3348,9 +3348,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 88,
+   "fetched": 91,
    "matched": 1,
-   "too_senior": 7
+   "too_senior": 8
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3405,6 +3405,57 @@
  },
  "jobs": [
   {
+   "uid": "indeed:in-10293220eb19a569",
+   "company": "Cognizant",
+   "title": "Agentic Software Engineer",
+   "location": "UP, India",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000409539/agentic-software-engineer/",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T19:56:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-1e207331765a2b2e",
+   "company": "UBS",
+   "title": "Software Engineer – API Design, Onboarding & Technical Support",
+   "location": "MH, India",
+   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351732&codes=IINDD",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T19:56:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-a0974a95a5a89f1b",
+   "company": "5100 Kyndryl Solutions Private Limited",
+   "title": "Software Engineer Application Developer",
+   "location": "TN, India",
+   "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12623&source=Indeed",
+   "source": "indeed",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T19:56:19+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "indeed:in-b9b1fcb9124b234b",
    "company": "Ispier Tech Private Limited",
    "title": "Software Developer",
@@ -3419,6 +3470,23 @@
    "post_url": null,
    "exp_min": 1.0,
    "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-3548bd53b65d1784",
+   "company": "Flextrade",
+   "title": "Associate Software Engineer",
+   "location": "MH, India",
+   "url": "https://careers.flextrade.com/o/associate-software-engineer-2?source=Indeed",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T13:38:28+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
    "exp_source": "text"
   },
   {
@@ -3439,11 +3507,11 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-3548bd53b65d1784",
-   "company": "Flextrade",
-   "title": "Associate Software Engineer",
-   "location": "MH, India",
-   "url": "https://careers.flextrade.com/o/associate-software-engineer-2?source=Indeed",
+   "uid": "indeed:in-6f87fae8d4ea46b9",
+   "company": "MSquare automation",
+   "title": "Software Engineer",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=6f87fae8d4ea46b9",
    "source": "indeed",
    "posted_at": "2026-12-23",
    "remote": false,
@@ -3451,8 +3519,25 @@
    "first_seen": "2026-12-23T13:38:28+00:00",
    "group": "portal:indeed",
    "post_url": null,
-   "exp_min": 0.0,
+   "exp_min": 1.0,
    "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-77a8e0c313079513",
+   "company": "HouseBanao",
+   "title": "Backend Developer",
+   "location": "DL, India",
+   "url": "https://in.indeed.com/viewjob?jk=77a8e0c313079513",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T13:38:28+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
    "exp_source": "text"
   },
   {
@@ -3488,40 +3573,6 @@
    "exp_min": 0,
    "exp_max": 2,
    "exp_source": "title"
-  },
-  {
-   "uid": "indeed:in-6f87fae8d4ea46b9",
-   "company": "MSquare automation",
-   "title": "Software Engineer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=6f87fae8d4ea46b9",
-   "source": "indeed",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T13:38:28+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": 2.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "indeed:in-77a8e0c313079513",
-   "company": "HouseBanao",
-   "title": "Backend Developer",
-   "location": "DL, India",
-   "url": "https://in.indeed.com/viewjob?jk=77a8e0c313079513",
-   "source": "indeed",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T13:38:28+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
   },
   {
    "uid": "naukri:nk-231226926820",
@@ -3728,23 +3779,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "indeed:in-2e68c50da0deaa67",
-   "company": "Optum",
-   "title": "Software Engineer",
-   "location": "HR, India",
-   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2404047&lang=en",
-   "source": "indeed",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T05:52:44+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
-  },
-  {
    "uid": "indeed:in-f3587e93d5665722",
    "company": "HOUSE OF MOIRANGTHEM ENTERPRISES PRIVATE LIMITED",
    "title": "Software Developer",
@@ -3759,6 +3793,23 @@
    "post_url": null,
    "exp_min": 0,
    "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-2e68c50da0deaa67",
+   "company": "Optum",
+   "title": "Software Engineer",
+   "location": "HR, India",
+   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2404047&lang=en",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:52:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
    "exp_source": "text"
   },
   {
@@ -3954,23 +4005,6 @@
    "title": "Intermediate Software Engineer",
    "location": "Bengaluru, India",
    "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360643615",
-   "source": "glassdoor",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T05:07:30+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010361217770",
-   "company": "5100 Kyndryl Solutions Private Limited",
-   "title": "Software Engineer Application Developer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361217770",
    "source": "glassdoor",
    "posted_at": "2026-12-23",
    "remote": false,
@@ -4816,6 +4850,23 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "naukri:nk-040824001512",
+   "company": "Independent Recruitment Consultant (freelancer)",
+   "title": "Software Engineer And Developer",
+   "location": "Noida, Gurugram, Delhi / NCR, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-and-developer-independent-recruitment-consultant-freelancer-noida-gurugram-delhi-ncr-0-to-5-years-040824001512",
+   "source": "naukri",
+   "posted_at": "2026-12-21",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-21T19:49:06+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 5.0,
+   "exp_source": "range"
+  },
+  {
    "uid": "indeed:in-dadfb966a2588c44",
    "company": "Lucia Financial Services",
    "title": "Software Developer",
@@ -4882,23 +4933,6 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-040824001512",
-   "company": "Independent Recruitment Consultant (freelancer)",
-   "title": "Software Engineer And Developer",
-   "location": "Noida, Gurugram, Delhi / NCR, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-and-developer-independent-recruitment-consultant-freelancer-noida-gurugram-delhi-ncr-0-to-5-years-040824001512",
-   "source": "naukri",
-   "posted_at": "2026-12-21",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-21T19:49:06+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 5.0,
-   "exp_source": "range"
   },
   {
    "uid": "naukri:nk-211226025746",
