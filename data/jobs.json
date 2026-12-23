@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T05:52:44+00:00",
- "count": 209,
+ "updated_at": "2026-12-23T06:53:43+00:00",
+ "count": 210,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -69,7 +69,7 @@
   "Adobe": {
    "ats": "workday",
    "ok": true,
-   "fetched": 123,
+   "fetched": 125,
    "matched": 0
   },
   "Adyen": {
@@ -296,7 +296,7 @@
   "AstraZeneca": {
    "ats": "workday",
    "ok": true,
-   "fetched": 104,
+   "fetched": 103,
    "matched": 0
   },
   "Astronomer": {
@@ -350,14 +350,14 @@
   "Baker Hughes": {
    "ats": "workday",
    "ok": true,
-   "fetched": 151,
+   "fetched": 152,
    "matched": 0
   },
   "Barclays": {
    "ats": "workday",
    "ok": true,
-   "fetched": 121,
-   "matched": 3,
+   "fetched": 124,
+   "matched": 4,
    "too_senior": 2
   },
   "Baseten": {
@@ -521,7 +521,7 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 140,
+   "fetched": 139,
    "matched": 0
   },
   "Cadence": {
@@ -564,7 +564,7 @@
   "Carrier": {
    "ats": "workday",
    "ok": true,
-   "fetched": 130,
+   "fetched": 129,
    "matched": 0
   },
   "Cars24": {
@@ -601,7 +601,7 @@
   "Centene": {
    "ats": "workday",
    "ok": true,
-   "fetched": 17,
+   "fetched": 15,
    "matched": 0
   },
   "Cerebras": {
@@ -613,7 +613,7 @@
   "Chevron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "matched": 0
   },
   "Chewy": {
@@ -638,7 +638,7 @@
   "Cigna": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 114,
    "matched": 0
   },
   "Circle": {
@@ -656,15 +656,15 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 299,
+   "fetched": 301,
    "matched": 7,
    "too_senior": 35
   },
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 300,
-   "matched": 1,
+   "fetched": 299,
+   "matched": 0,
    "too_senior": 8
   },
   "Clarivate": {
@@ -820,7 +820,7 @@
   "Danaher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 145,
+   "fetched": 147,
    "matched": 0
   },
   "Databricks": {
@@ -862,7 +862,7 @@
   "Deutsche Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 123,
+   "fetched": 124,
    "matched": 0,
    "too_senior": 1
   },
@@ -917,7 +917,7 @@
   "Dow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 34,
+   "fetched": 38,
    "matched": 0,
    "too_senior": 3
   },
@@ -1046,7 +1046,7 @@
   "FIS": {
    "ats": "workday",
    "ok": true,
-   "fetched": 126,
+   "fetched": 125,
    "matched": 0,
    "too_senior": 2
   },
@@ -1193,7 +1193,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 105,
+   "fetched": 106,
    "matched": 0
   },
   "Gainsight": {
@@ -1261,7 +1261,7 @@
   "GlobalFoundries": {
    "ats": "workday",
    "ok": true,
-   "fetched": 143,
+   "fetched": 144,
    "matched": 1,
    "too_senior": 1
   },
@@ -1383,7 +1383,7 @@
   "Hitachi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 207,
+   "fetched": 210,
    "matched": 0,
    "too_senior": 2
   },
@@ -1469,7 +1469,7 @@
   "Intel": {
    "ats": "workday",
    "ok": true,
-   "fetched": 159,
+   "fetched": 162,
    "matched": 0
   },
   "Intercom": {
@@ -1524,7 +1524,7 @@
   "Johnson Controls": {
    "ats": "workday",
    "ok": true,
-   "fetched": 135,
+   "fetched": 137,
    "matched": 0
   },
   "Jump Trading": {
@@ -1536,7 +1536,7 @@
   "KLA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 157,
    "matched": 7
   },
   "Kantar": {
@@ -1681,7 +1681,7 @@
   "Levi Strauss": {
    "ats": "workday",
    "ok": true,
-   "fetched": 46,
+   "fetched": 44,
    "matched": 0
   },
   "Liftoff": {
@@ -1805,13 +1805,13 @@
   "Manulife": {
    "ats": "workday",
    "ok": true,
-   "fetched": 131,
+   "fetched": 130,
    "matched": 0
   },
   "Mars": {
    "ats": "workday",
    "ok": true,
-   "fetched": 31,
+   "fetched": 29,
    "matched": 0
   },
   "Marsh McLennan (Oliver Wyman, Mercer)": {
@@ -1848,7 +1848,7 @@
   "Medtronic": {
    "ats": "workday",
    "ok": true,
-   "fetched": 117,
+   "fetched": 118,
    "matched": 0
   },
   "Meesho": {
@@ -1872,7 +1872,7 @@
   "Micron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 289,
+   "fetched": 290,
    "matched": 0,
    "too_senior": 1
   },
@@ -1979,7 +1979,7 @@
   "NVIDIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 381,
+   "fetched": 380,
    "matched": 0,
    "too_senior": 5
   },
@@ -2040,7 +2040,7 @@
   "Nike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 89,
+   "fetched": 90,
    "matched": 0,
    "too_senior": 12
   },
@@ -2174,7 +2174,7 @@
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 138,
+   "fetched": 137,
    "matched": 2
   },
   "PagerDuty": {
@@ -2228,7 +2228,7 @@
   "Pfizer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 69,
+   "fetched": 67,
    "matched": 0
   },
   "Phantom": {
@@ -2405,7 +2405,7 @@
   "Red Hat": {
    "ats": "workday",
    "ok": true,
-   "fetched": 94,
+   "fetched": 92,
    "matched": 1
   },
   "Reddit": {
@@ -2477,7 +2477,7 @@
   "Rockwell Automation": {
    "ats": "workday",
    "ok": true,
-   "fetched": 141,
+   "fetched": 140,
    "matched": 0
   },
   "Rolls-Royce": {
@@ -2502,7 +2502,7 @@
   "S&P Global": {
    "ats": "workday",
    "ok": true,
-   "fetched": 133,
+   "fetched": 132,
    "matched": 1,
    "too_senior": 1
   },
@@ -2528,7 +2528,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 240,
+   "fetched": 239,
    "matched": 0
   },
   "Salesloft": {
@@ -2564,7 +2564,7 @@
   "Sanofi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 58,
+   "fetched": 59,
    "matched": 0
   },
   "Sarvam AI": {
@@ -2800,7 +2800,7 @@
   "Sun Life": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "matched": 0
   },
   "Supabase": {
@@ -2892,7 +2892,7 @@
   "Thermo Fisher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 227,
+   "fetched": 225,
    "matched": 0,
    "too_senior": 4
   },
@@ -3008,7 +3008,7 @@
   "US Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 109,
+   "fetched": 108,
    "matched": 1
   },
   "Ubisoft": {
@@ -3104,7 +3104,7 @@
   "Verizon": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "matched": 0
   },
   "Visa": {
@@ -3237,7 +3237,7 @@
   "Xylem": {
    "ats": "workday",
    "ok": true,
-   "fetched": 49,
+   "fetched": 50,
    "matched": 1,
    "too_senior": 1
   },
@@ -3274,7 +3274,7 @@
   "Zillow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 71,
+   "fetched": 70,
    "matched": 0
   },
   "Zinier": {
@@ -3329,8 +3329,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 101,
-   "matched": 15,
+   "fetched": 103,
+   "matched": 17,
    "too_senior": 5
   },
   "portal:indeed": {
@@ -3342,10 +3342,8 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": true,
-   "fetched": 30,
-   "matched": 6,
-   "too_senior": 6
+   "ok": false,
+   "error": "blocked: response status code 429 (blocked: use a proxy)"
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3406,6 +3404,40 @@
   }
  },
  "jobs": [
+  {
+   "uid": "workday:barclays:JR-0000121541",
+   "company": "Barclays",
+   "title": "Software Engineer",
+   "location": "Pune, Gera Commerzone SEZ",
+   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Java-Technical-Lead_JR-0000121541",
+   "source": "workday",
+   "posted_at": "2026-12-23",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T06:53:43+00:00",
+   "group": "Barclays",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361655179",
+   "company": "Ishitva Robotic Systems Pvt Ltd",
+   "title": "Backend Developer",
+   "location": "Ahmedabad, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361655179",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T06:36:20+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "indeed:in-2e68c50da0deaa67",
    "company": "Optum",
@@ -3509,23 +3541,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:barclays:JR-0000130923",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000130923",
-   "source": "workday",
-   "posted_at": "2026-12-23",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-23T05:33:23+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5991630-S2080077",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -3541,6 +3556,23 @@
    "exp_min": 1.0,
    "exp_max": 2.0,
    "exp_source": "text"
+  },
+  {
+   "uid": "workday:barclays:JR-0000130923",
+   "company": "Barclays",
+   "title": "Software Engineer - AI",
+   "location": "Pune, Gera Commerzone SEZ",
+   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000130923",
+   "source": "workday",
+   "posted_at": "2026-12-23",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T05:33:23+00:00",
+   "group": "Barclays",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:lowes:JR-02707305",
@@ -4815,23 +4847,6 @@
    "post_url": null,
    "exp_min": 0,
    "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "workday:citi:261012853",
-   "company": "Citi",
-   "title": "Java Backend Developer-Legacy Application",
-   "location": "Pune Maharashtra India",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Java-Backend-Developer-Legacy-Application_261012853-1",
-   "source": "workday",
-   "posted_at": "2026-12-19",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Citi",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
    "exp_source": "text"
   },
   {
