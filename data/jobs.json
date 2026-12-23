@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T19:56:19+00:00",
- "count": 223,
+ "updated_at": "2026-12-23T23:13:48+00:00",
+ "count": 231,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -23,7 +23,7 @@
   "3M": {
    "ats": "workday",
    "ok": true,
-   "fetched": 79,
+   "fetched": 78,
    "matched": 0,
    "too_senior": 1
   },
@@ -36,13 +36,13 @@
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 114,
    "matched": 0
   },
   "Abbott": {
    "ats": "workday",
    "ok": true,
-   "fetched": 149,
+   "fetched": 148,
    "matched": 0,
    "too_senior": 1
   },
@@ -55,9 +55,9 @@
   "Accenture": {
    "ats": "workday",
    "ok": true,
-   "fetched": 458,
-   "matched": 12,
-   "too_senior": 244
+   "fetched": 459,
+   "matched": 11,
+   "too_senior": 249
   },
   "Addepar": {
    "ats": "greenhouse",
@@ -87,7 +87,7 @@
   "Agilent": {
    "ats": "workday",
    "ok": true,
-   "fetched": 103,
+   "fetched": 102,
    "matched": 0
   },
   "Agility Robotics": {
@@ -105,7 +105,7 @@
   "Air Liquide": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 114,
    "matched": 0
   },
   "Airbnb": {
@@ -117,7 +117,7 @@
   "Airbus": {
    "ats": "workday",
    "ok": true,
-   "fetched": 210,
+   "fetched": 209,
    "matched": 2,
    "too_senior": 5
   },
@@ -148,7 +148,7 @@
   "Allstate": {
    "ats": "workday",
    "ok": true,
-   "fetched": 100,
+   "fetched": 99,
    "matched": 0
   },
   "AlphaSense": {
@@ -160,7 +160,7 @@
   "Ameriprise": {
    "ats": "workday",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "matched": 0
   },
   "Amgen": {
@@ -258,8 +258,8 @@
   "Aptiv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 169,
-   "matched": 2,
+   "fetched": 170,
+   "matched": 1,
    "too_senior": 6
   },
   "Aptos Labs": {
@@ -296,7 +296,7 @@
   "AstraZeneca": {
    "ats": "workday",
    "ok": true,
-   "fetched": 103,
+   "fetched": 105,
    "matched": 0
   },
   "Astronomer": {
@@ -332,7 +332,7 @@
   "BMO": {
    "ats": "workday",
    "ok": true,
-   "fetched": 57,
+   "fetched": 58,
    "matched": 0
   },
   "Babbel": {
@@ -350,14 +350,14 @@
   "Baker Hughes": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 150,
    "matched": 0
   },
   "Barclays": {
    "ats": "workday",
    "ok": true,
-   "fetched": 126,
-   "matched": 7,
+   "fetched": 124,
+   "matched": 6,
    "too_senior": 2
   },
   "Baseten": {
@@ -369,7 +369,7 @@
   "Baxter": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 61,
    "matched": 0
   },
   "Benchling": {
@@ -417,7 +417,7 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 117,
+   "fetched": 125,
    "matched": 0,
    "too_senior": 1
   },
@@ -430,7 +430,7 @@
   "BorgWarner": {
    "ats": "workday",
    "ok": true,
-   "fetched": 99,
+   "fetched": 102,
    "matched": 0
   },
   "Bosch": {
@@ -479,7 +479,7 @@
   "Broadridge": {
    "ats": "workday",
    "ok": true,
-   "fetched": 100,
+   "fetched": 101,
    "matched": 0
   },
   "Buffer": {
@@ -509,7 +509,7 @@
   "CME Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 27,
+   "fetched": 25,
    "matched": 0
   },
   "CRED": {
@@ -521,13 +521,13 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 139,
+   "fetched": 152,
    "matched": 0
   },
   "Cadence": {
    "ats": "workday",
    "ok": true,
-   "fetched": 178,
+   "fetched": 179,
    "matched": 0,
    "too_senior": 4
   },
@@ -546,7 +546,7 @@
   "Capital One": {
    "ats": "workday",
    "ok": true,
-   "fetched": 209,
+   "fetched": 208,
    "matched": 0
   },
   "Captain Fresh": {
@@ -558,13 +558,13 @@
   "Cardinal Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 118,
+   "fetched": 116,
    "matched": 0
   },
   "Carrier": {
    "ats": "workday",
    "ok": true,
-   "fetched": 128,
+   "fetched": 130,
    "matched": 0
   },
   "Cars24": {
@@ -588,7 +588,7 @@
   "Caterpillar": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 151,
    "matched": 0,
    "too_senior": 1
   },
@@ -601,7 +601,7 @@
   "Centene": {
    "ats": "workday",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "matched": 0
   },
   "Cerebras": {
@@ -613,7 +613,7 @@
   "Chevron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "matched": 0
   },
   "Chewy": {
@@ -631,7 +631,7 @@
   "Ciena": {
    "ats": "workday",
    "ok": true,
-   "fetched": 89,
+   "fetched": 87,
    "matched": 0,
    "too_senior": 1
   },
@@ -656,21 +656,21 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 298,
+   "fetched": 299,
    "matched": 7,
-   "too_senior": 34
+   "too_senior": 33
   },
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 301,
+   "fetched": 302,
    "matched": 0,
    "too_senior": 8
   },
   "Clarivate": {
    "ats": "workday",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "matched": 0
   },
   "Clearwater Analytics": {
@@ -712,7 +712,7 @@
   "Coca-Cola": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 35,
    "matched": 0
   },
   "Cockroach Labs": {
@@ -748,7 +748,7 @@
   "Commonwealth Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 4,
+   "fetched": 3,
    "matched": 0
   },
   "Composio": {
@@ -778,7 +778,7 @@
   "Corteva": {
    "ats": "workday",
    "ok": true,
-   "fetched": 6,
+   "fetched": 4,
    "matched": 0
   },
   "Coupa": {
@@ -796,7 +796,7 @@
   "CrowdStrike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 174,
+   "fetched": 171,
    "matched": 0
   },
   "Crusoe": {
@@ -820,7 +820,7 @@
   "Danaher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 147,
+   "fetched": 145,
    "matched": 0
   },
   "Databricks": {
@@ -862,7 +862,7 @@
   "Deutsche Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 122,
    "matched": 0,
    "too_senior": 1
   },
@@ -984,7 +984,7 @@
   "Elevance Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 15,
+   "fetched": 18,
    "matched": 0
   },
   "ElevenLabs": {
@@ -1002,9 +1002,9 @@
   "Equifax": {
    "ats": "workday",
    "ok": true,
-   "fetched": 70,
+   "fetched": 67,
    "matched": 0,
-   "too_senior": 5
+   "too_senior": 4
   },
   "Equinix": {
    "ats": "workday",
@@ -1027,7 +1027,7 @@
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "matched": 0
   },
   "Experian": {
@@ -1040,15 +1040,14 @@
    "ats": "workday",
    "ok": true,
    "fetched": 1,
-   "matched": 0,
-   "too_senior": 1
+   "matched": 0
   },
   "FIS": {
    "ats": "workday",
    "ok": true,
    "fetched": 125,
    "matched": 0,
-   "too_senior": 2
+   "too_senior": 1
   },
   "Fampay": {
    "ats": "lever",
@@ -1071,7 +1070,7 @@
   "Fidelity Investments": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 149,
    "matched": 0
   },
   "Figma": {
@@ -1125,7 +1124,7 @@
   "Flex": {
    "ats": "workday",
    "ok": true,
-   "fetched": 119,
+   "fetched": 120,
    "matched": 0
   },
   "Flexport": {
@@ -1173,16 +1172,16 @@
   "GE HealthCare": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 157,
    "matched": 3,
    "too_senior": 6
   },
   "GE Vernova": {
    "ats": "workday",
    "ok": true,
-   "fetched": 189,
+   "fetched": 190,
    "matched": 0,
-   "too_senior": 3
+   "too_senior": 2
   },
   "GOAT": {
    "ats": "greenhouse",
@@ -1193,7 +1192,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 109,
+   "fetched": 102,
    "matched": 0
   },
   "Gainsight": {
@@ -1211,9 +1210,9 @@
   "Gartner": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 115,
    "matched": 0,
-   "too_senior": 2
+   "too_senior": 1
   },
   "Gemini": {
    "ats": "greenhouse",
@@ -1230,7 +1229,7 @@
   "Gilead": {
    "ats": "workday",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "matched": 0
   },
   "GitLab": {
@@ -1254,14 +1253,14 @@
   "Global Payments": {
    "ats": "workday",
    "ok": true,
-   "fetched": 120,
+   "fetched": 119,
    "matched": 0,
-   "too_senior": 4
+   "too_senior": 3
   },
   "GlobalFoundries": {
    "ats": "workday",
    "ok": true,
-   "fetched": 144,
+   "fetched": 143,
    "matched": 1,
    "too_senior": 1
   },
@@ -1316,7 +1315,7 @@
   "HP": {
    "ats": "workday",
    "ok": true,
-   "fetched": 191,
+   "fetched": 190,
    "matched": 0
   },
   "HPE (Hewlett Packard Enterprise)": {
@@ -1383,14 +1382,14 @@
   "Hitachi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 210,
+   "fetched": 211,
    "matched": 0,
    "too_senior": 2
   },
   "Home Depot": {
    "ats": "workday",
    "ok": true,
-   "fetched": 121,
+   "fetched": 119,
    "matched": 0
   },
   "Honeycomb": {
@@ -1420,7 +1419,7 @@
   "Humana": {
    "ats": "workday",
    "ok": true,
-   "fetched": 95,
+   "fetched": 102,
    "matched": 0
   },
   "Huntress": {
@@ -1439,13 +1438,13 @@
   "IQVIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 154,
+   "fetched": 158,
    "matched": 0
   },
   "Illumina": {
    "ats": "workday",
    "ok": true,
-   "fetched": 73,
+   "fetched": 75,
    "matched": 0
   },
   "Illumio": {
@@ -1481,7 +1480,7 @@
   "Invesco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "matched": 0
   },
   "Iterable": {
@@ -1506,25 +1505,25 @@
   "JLL": {
    "ats": "workday",
    "ok": true,
-   "fetched": 159,
+   "fetched": 158,
    "matched": 0
   },
   "Jabil": {
    "ats": "workday",
    "ok": true,
-   "fetched": 180,
+   "fetched": 181,
    "matched": 0
   },
   "Johnson & Johnson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 153,
+   "fetched": 159,
    "matched": 0
   },
   "Johnson Controls": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 134,
    "matched": 0
   },
   "Jump Trading": {
@@ -1536,7 +1535,7 @@
   "KLA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 154,
    "matched": 7
   },
   "Kantar": {
@@ -1566,7 +1565,7 @@
   "Kimberly-Clark": {
    "ats": "workday",
    "ok": true,
-   "fetched": 13,
+   "fetched": 17,
    "matched": 0
   },
   "Kiwi": {
@@ -1591,7 +1590,7 @@
   "Kraft Heinz": {
    "ats": "workday",
    "ok": true,
-   "fetched": 104,
+   "fetched": 103,
    "matched": 0
   },
   "Krafton": {
@@ -1609,13 +1608,13 @@
   "LPL Financial": {
    "ats": "workday",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "matched": 0
   },
   "Labcorp": {
    "ats": "workday",
    "ok": true,
-   "fetched": 26,
+   "fetched": 25,
    "matched": 0
   },
   "Labelbox": {
@@ -1717,13 +1716,13 @@
   "Lloyds Banking Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 13,
+   "fetched": 15,
    "matched": 0
   },
   "Logitech": {
    "ats": "workday",
    "ok": true,
-   "fetched": 50,
+   "fetched": 48,
    "matched": 0
   },
   "London Stock Exchange Group": {
@@ -1741,7 +1740,7 @@
   "Lowe's": {
    "ats": "workday",
    "ok": true,
-   "fetched": 42,
+   "fetched": 38,
    "matched": 0,
    "too_senior": 1
   },
@@ -1778,13 +1777,13 @@
   "MSD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 111,
    "matched": 0
   },
   "MUFG": {
    "ats": "workday",
    "ok": true,
-   "fetched": 155,
+   "fetched": 152,
    "matched": 0,
    "too_senior": 1
   },
@@ -1805,7 +1804,7 @@
   "Manulife": {
    "ats": "workday",
    "ok": true,
-   "fetched": 130,
+   "fetched": 129,
    "matched": 0
   },
   "Mars": {
@@ -1817,21 +1816,21 @@
   "Marsh McLennan (Oliver Wyman, Mercer)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 154,
    "matched": 0
   },
   "Marvell": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 122,
    "matched": 0
   },
   "Mastercard": {
    "ats": "workday",
    "ok": true,
-   "fetched": 125,
+   "fetched": 122,
    "matched": 0,
-   "too_senior": 4
+   "too_senior": 3
   },
   "Matter Labs": {
    "ats": "ashby",
@@ -1842,13 +1841,13 @@
   "McKesson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 143,
+   "fetched": 144,
    "matched": 0
   },
   "Medtronic": {
    "ats": "workday",
    "ok": true,
-   "fetched": 118,
+   "fetched": 117,
    "matched": 0
   },
   "Meesho": {
@@ -1922,7 +1921,7 @@
   "Mondelez": {
    "ats": "workday",
    "ok": true,
-   "fetched": 62,
+   "fetched": 64,
    "matched": 0
   },
   "MongoDB": {
@@ -1953,7 +1952,7 @@
   "Motorola Solutions": {
    "ats": "workday",
    "ok": true,
-   "fetched": 54,
+   "fetched": 52,
    "matched": 0,
    "too_senior": 1
   },
@@ -2040,9 +2039,9 @@
   "Nike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 88,
+   "fetched": 85,
    "matched": 0,
-   "too_senior": 12
+   "too_senior": 10
   },
   "Nium": {
    "ats": "lever",
@@ -2059,7 +2058,7 @@
   "Northern Trust": {
    "ats": "workday",
    "ok": true,
-   "fetched": 138,
+   "fetched": 137,
    "matched": 0,
    "too_senior": 1
   },
@@ -2072,7 +2071,7 @@
   "Novartis": {
    "ats": "workday",
    "ok": true,
-   "fetched": 96,
+   "fetched": 98,
    "matched": 0
   },
   "Nubank": {
@@ -2168,13 +2167,13 @@
   "PNC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "matched": 0
   },
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 132,
+   "fetched": 137,
    "matched": 0
   },
   "PagerDuty": {
@@ -2193,7 +2192,7 @@
    "ats": "workday",
    "ok": true,
    "fetched": 122,
-   "matched": 7
+   "matched": 5
   },
   "Payoneer": {
    "ats": "greenhouse",
@@ -2228,7 +2227,7 @@
   "Pfizer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 69,
+   "fetched": 72,
    "matched": 0
   },
   "Phantom": {
@@ -2241,7 +2240,7 @@
   "Philips": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 126,
    "matched": 0
   },
   "Pinecone": {
@@ -2319,7 +2318,7 @@
   "Procter & Gamble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 101,
+   "fetched": 100,
    "matched": 1,
    "too_senior": 1
   },
@@ -2332,7 +2331,7 @@
   "Prudential": {
    "ats": "workday",
    "ok": true,
-   "fetched": 23,
+   "fetched": 24,
    "matched": 0
   },
   "Pure Storage": {
@@ -2344,7 +2343,7 @@
   "PwC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 257,
+   "fetched": 253,
    "matched": 0
   },
   "Qualtrics": {
@@ -2393,7 +2392,7 @@
   "Raymond James": {
    "ats": "workday",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "matched": 0
   },
   "Razorpay": {
@@ -2405,7 +2404,7 @@
   "Red Hat": {
    "ats": "workday",
    "ok": true,
-   "fetched": 92,
+   "fetched": 93,
    "matched": 1
   },
   "Reddit": {
@@ -2435,7 +2434,7 @@
   "ResMed": {
    "ats": "workday",
    "ok": true,
-   "fetched": 64,
+   "fetched": 66,
    "matched": 0
   },
   "Rev": {
@@ -2483,7 +2482,7 @@
   "Rolls-Royce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 97,
+   "fetched": 101,
    "matched": 0
   },
   "Rubrik": {
@@ -2503,13 +2502,12 @@
    "ats": "workday",
    "ok": true,
    "fetched": 132,
-   "matched": 0,
-   "too_senior": 1
+   "matched": 0
   },
   "SS&C": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 115,
    "matched": 1
   },
   "Sabre": {
@@ -2528,7 +2526,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 239,
+   "fetched": 241,
    "matched": 0
   },
   "Salesloft": {
@@ -2552,7 +2550,7 @@
   "Samsung": {
    "ats": "workday",
    "ok": true,
-   "fetched": 135,
+   "fetched": 134,
    "matched": 0
   },
   "Sanity": {
@@ -2564,7 +2562,7 @@
   "Sanofi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 59,
+   "fetched": 57,
    "matched": 0
   },
   "Sarvam AI": {
@@ -2752,7 +2750,7 @@
   "State Street": {
    "ats": "workday",
    "ok": true,
-   "fetched": 164,
+   "fetched": 167,
    "matched": 0
   },
   "StockX": {
@@ -2782,7 +2780,7 @@
   "Stryker": {
    "ats": "workday",
    "ok": true,
-   "fetched": 132,
+   "fetched": 130,
    "matched": 0
   },
   "SumUp": {
@@ -2800,7 +2798,7 @@
   "Sun Life": {
    "ats": "workday",
    "ok": true,
-   "fetched": 35,
+   "fetched": 39,
    "matched": 0
   },
   "Supabase": {
@@ -2862,7 +2860,7 @@
   "Target": {
    "ats": "workday",
    "ok": true,
-   "fetched": 114,
+   "fetched": 113,
    "matched": 0
   },
   "TaskRabbit": {
@@ -2892,15 +2890,16 @@
   "Thermo Fisher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 227,
+   "fetched": 228,
    "matched": 0,
    "too_senior": 4
   },
   "Thomson Reuters": {
    "ats": "workday",
    "ok": true,
-   "fetched": 51,
-   "matched": 0
+   "fetched": 53,
+   "matched": 0,
+   "too_senior": 1
   },
   "Tines": {
    "ats": "greenhouse",
@@ -2948,7 +2947,7 @@
   "Travelers": {
    "ats": "workday",
    "ok": true,
-   "fetched": 114,
+   "fetched": 113,
    "matched": 0
   },
   "Trellix": {
@@ -2960,7 +2959,7 @@
   "Trimble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 117,
+   "fetched": 119,
    "matched": 0
   },
   "Truecaller": {
@@ -2972,7 +2971,7 @@
   "Truist": {
    "ats": "workday",
    "ok": true,
-   "fetched": 128,
+   "fetched": 127,
    "matched": 0
   },
   "Turing": {
@@ -3104,13 +3103,13 @@
   "Verizon": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 37,
    "matched": 0
   },
   "Visa": {
    "ats": "workday",
    "ok": true,
-   "fetched": 183,
+   "fetched": 185,
    "matched": 0
   },
   "WalkMe": {
@@ -3158,7 +3157,7 @@
   "Wells Fargo": {
    "ats": "workday",
    "ok": true,
-   "fetched": 85,
+   "fetched": 87,
    "matched": 0
   },
   "Whoop": {
@@ -3194,9 +3193,9 @@
   "Wolters Kluwer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 134,
+   "fetched": 135,
    "matched": 0,
-   "too_senior": 7
+   "too_senior": 6
   },
   "WorkOS": {
    "ats": "ashby",
@@ -3274,7 +3273,7 @@
   "Zillow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 70,
+   "fetched": 71,
    "matched": 0
   },
   "Zinier": {
@@ -3298,7 +3297,7 @@
   "Zoom": {
    "ats": "workday",
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "matched": 0
   },
   "ZoomInfo": {
@@ -3329,9 +3328,9 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 107,
-   "matched": 15,
-   "too_senior": 6
+   "fetched": 100,
+   "matched": 22,
+   "too_senior": 2
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3342,8 +3341,10 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": false,
-   "error": "blocked: response status code 429 (blocked: use a proxy)"
+   "ok": true,
+   "fetched": 30,
+   "matched": 6,
+   "too_senior": 7
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3404,6 +3405,278 @@
   }
  },
  "jobs": [
+  {
+   "uid": "workday:paypal:R0139641",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India | Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
+   "source": "workday",
+   "posted_at": "2026-12-23",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-23T23:13:48+00:00",
+   "group": "PayPal",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "glassdoor:gd-1010361900820",
+   "company": "Moody's",
+   "title": "Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361900820",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010362165396",
+   "company": "Cigres Technologies",
+   "title": "Software Engineer - EIS Developer - N S",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010362165396",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361941272",
+   "company": "UBS",
+   "title": "Software Engineer – API Design & Governance Specialist",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361941272",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010362028125",
+   "company": "Société Générale",
+   "title": "Software Engineer (ERP Configurator)",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010362028125",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361941319",
+   "company": "UBS",
+   "title": "Software Engineer – API Platform Engineering",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361941319",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361943248",
+   "company": "Oracle",
+   "title": "Data Systems Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361943248",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361884519",
+   "company": "GREEN ALLIANCE ENGINEERING SERVICES PRIVATE LIMITED",
+   "title": "Software Developer (Python)",
+   "location": "India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361884519",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361869898",
+   "company": "Codes For Tomorrow",
+   "title": "Backend Developer",
+   "location": "Indore, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361869898",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010362051503",
+   "company": "Parexel",
+   "title": "Software Engineer",
+   "location": "Noida, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010362051503",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361910679",
+   "company": "Alpha pro",
+   "title": "Backend Developer",
+   "location": "Delhi, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361910679",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010361291189",
+   "company": "Optum",
+   "title": "Software Engineer - Python, AI",
+   "location": "Hyderābād, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361291189",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4503569697",
+   "company": "SLB",
+   "title": "Full Stack Software Engineer",
+   "location": "Pune Division, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4503569697",
+   "source": "linkedin",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4503803418",
+   "company": "Siemens Healthineers",
+   "title": "Software Developer - C#",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4503803418",
+   "source": "linkedin",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4495189353",
+   "company": "HARMAN India",
+   "title": "Software Engineer - Dot Net developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4495189353",
+   "source": "linkedin",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4496296456",
+   "company": "Lowe's India",
+   "title": "Software Engineer_Java_Springboot_Microservices_Kafka",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4496296456",
+   "source": "linkedin",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T23:01:19+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "indeed:in-10293220eb19a569",
    "company": "Cognizant",
@@ -3626,23 +3899,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:barclays:JR-0000131322",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000131322",
-   "source": "workday",
-   "posted_at": "2026-12-23",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-23T09:49:22+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:barclays:JR-0000145381",
    "company": "Barclays",
    "title": "Software Engineer - AI",
@@ -3671,40 +3927,6 @@
    "department": null,
    "first_seen": "2026-12-23T09:49:22+00:00",
    "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:paypal:R0139491",
-   "company": "PayPal",
-   "title": "Software Engineer, Back End",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139491-1",
-   "source": "workday",
-   "posted_at": "2026-12-23",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-23T09:49:22+00:00",
-   "group": "PayPal",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
-  },
-  {
-   "uid": "glassdoor:gd-1010361754909",
-   "company": "Siemens Healthineers",
-   "title": "Software Developer - C#",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361754909",
-   "source": "glassdoor",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T09:36:25+00:00",
-   "group": "portal:glassdoor",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -3813,23 +4035,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-51ed767acfb546b0",
-   "company": "SLB",
-   "title": "Full Stack Software Engineer",
-   "location": "MH, India",
-   "url": "https://careers.slb.com/jobdescription.aspx?id=EF24754-en_US%201",
-   "source": "indeed",
-   "posted_at": "2026-12-22",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T05:52:44+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "indeed:in-4888f054a55cb4ed",
    "company": "5100 Kyndryl Solutions Private Limited",
    "title": "FS Backend Java Software Engineer",
@@ -3932,23 +4137,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "workday:paypal:R0139595",
-   "company": "PayPal",
-   "title": "Software Engineer, Back End",
-   "location": "Bangalore, Karnataka, India | Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139595",
-   "source": "workday",
-   "posted_at": "2026-12-23",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-23T05:33:23+00:00",
-   "group": "PayPal",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
-  },
-  {
    "uid": "glassdoor:gd-1010361270231",
    "company": "Schlumberger",
    "title": "Full Stack Software Engineer",
@@ -3966,11 +4154,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010360854704",
-   "company": "Bayer",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360854704",
+   "uid": "glassdoor:gd-1010361270927",
+   "company": "Schlumberger",
+   "title": "Back End Software Engineer",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361270927",
    "source": "glassdoor",
    "posted_at": "2026-12-23",
    "remote": false,
@@ -3983,11 +4171,45 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010361270927",
-   "company": "Schlumberger",
-   "title": "Back End Software Engineer",
-   "location": "Pune, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361270927",
+   "uid": "glassdoor:gd-1010361626290",
+   "company": "acharyaz pvt ltd",
+   "title": "Backend Developer",
+   "location": "Hyderābād, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361626290",
+   "source": "glassdoor",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:07:30+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4505612921",
+   "company": "EngRadar",
+   "title": "Software Engineer",
+   "location": "Pune Division, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4505612921",
+   "source": "linkedin",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T05:07:30+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010360854704",
+   "company": "Bayer",
+   "title": "Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010360854704",
    "source": "glassdoor",
    "posted_at": "2026-12-23",
    "remote": false,
@@ -4034,23 +4256,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010361626290",
-   "company": "acharyaz pvt ltd",
-   "title": "Backend Developer",
-   "location": "Hyderābād, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010361626290",
-   "source": "glassdoor",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T05:07:30+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "glassdoor:gd-1010360854701",
    "company": "Bayer",
    "title": "Software Engineer",
@@ -4062,23 +4267,6 @@
    "department": null,
    "first_seen": "2026-12-23T05:07:30+00:00",
    "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "linkedin:li-4505612921",
-   "company": "EngRadar",
-   "title": "Software Engineer",
-   "location": "Pune Division, Maharashtra, India",
-   "url": "https://www.linkedin.com/jobs/view/4505612921",
-   "source": "linkedin",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T05:07:30+00:00",
-   "group": "portal:linkedin",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -5122,23 +5310,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:accenture:R00360727",
-   "company": "Accenture",
-   "title": "Junior Software Engineer AI Enabled",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Software-Engineer-AI-Enabled_R00360727",
-   "source": "workday",
-   "posted_at": "2026-12-19",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
    "uid": "workday:pg:R000162563",
    "company": "Procter & Gamble",
    "title": "IT Software Engineer– WMS PrIME E2E Configuration Solution Expert",
@@ -5343,23 +5514,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "workday:paypal:R0139456",
-   "company": "PayPal",
-   "title": "Software Engineer, Android",
-   "location": "Bangalore, Karnataka, India | Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456",
-   "source": "workday",
-   "posted_at": "2026-12-11",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "PayPal",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": 3.0,
-   "exp_source": "text"
-  },
-  {
    "uid": "workday:cisco:2030943",
    "company": "Cisco",
    "title": "Software Engineer",
@@ -5392,23 +5546,6 @@
    "exp_min": 1.0,
    "exp_max": 4.0,
    "exp_source": "text"
-  },
-  {
-   "uid": "workday:aptiv:J000704057",
-   "company": "Aptiv",
-   "title": "Advance Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Bangalore-India/Advance-Software-Engineer_J000704057",
-   "source": "workday",
-   "posted_at": "2026-12-09",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Aptiv",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "workday:accenture:R00299753",
