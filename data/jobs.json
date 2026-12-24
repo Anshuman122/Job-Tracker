@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T06:48:32+00:00",
- "count": 240,
+ "updated_at": "2026-12-24T08:45:46+00:00",
+ "count": 243,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3334,9 +3334,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 95,
-   "matched": 10,
-   "too_senior": 19
+   "fetched": 108,
+   "matched": 14,
+   "too_senior": 13
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3346,9 +3346,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 92,
+   "fetched": 86,
    "matched": 1,
-   "too_senior": 8
+   "too_senior": 3
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3403,21 +3403,89 @@
  },
  "jobs": [
   {
-   "uid": "glassdoor:gd-1010362699628",
-   "company": "MetaUpSpace LLP",
-   "title": "Associate Software Engineer (Fullstack)",
-   "location": "",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010362699628",
-   "source": "glassdoor",
+   "uid": "indeed:in-04bc8b74661e1f4e",
+   "company": "Samrisa Infotech Pvt Ltd",
+   "title": "Software Developer",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=04bc8b74661e1f4e",
+   "source": "indeed",
    "posted_at": "2026-12-24",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-24T06:36:08+00:00",
-   "group": "portal:glassdoor",
+   "first_seen": "2026-12-24T08:45:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-da335a5038b7ba87",
+   "company": "metaupspace",
+   "title": "Associate Software Engineer (Fullstack)",
+   "location": "UP, India",
+   "url": "https://in.indeed.com/viewjob?jk=da335a5038b7ba87",
+   "source": "indeed",
+   "posted_at": "2026-12-24",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T08:45:46+00:00",
+   "group": "portal:indeed",
    "post_url": null,
    "exp_min": 0,
    "exp_max": 2,
    "exp_source": "title"
+  },
+  {
+   "uid": "indeed:in-d4572882bfe1e79b",
+   "company": "Punarvritt",
+   "title": "Backend Developer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=d4572882bfe1e79b",
+   "source": "indeed",
+   "posted_at": "2026-12-24",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-24T08:45:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-d26f09c2e7c8df6f",
+   "company": "Quest Global",
+   "title": "Java Backend Developer",
+   "location": "TN, India",
+   "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125809EXTERNALENGLOBAL/Java-Backend-Developer?utm_source=indeed&utm_medium=phenom-feeds",
+   "source": "indeed",
+   "posted_at": "2026-12-24",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T08:45:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "naukri:nk-241226013835",
+   "company": "Pri India It Services",
+   "title": "Software Developer",
+   "location": "Kochi, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-pri-india-it-services-kochi-1-to-4-years-241226013835",
+   "source": "naukri",
+   "posted_at": "2026-12-24",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T08:45:46+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 4.0,
+   "exp_source": "range"
   },
   {
    "uid": "glassdoor:gd-1010362695416",
@@ -3425,23 +3493,6 @@
    "title": "Software Engineer (Full Stack)",
    "location": "Hyderābād, India",
    "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010362695416",
-   "source": "glassdoor",
-   "posted_at": "2026-12-24",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-24T06:36:08+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010362680522",
-   "company": "Samrisa Infotech Pvt Ltd",
-   "title": "Software Developer",
-   "location": "Gāndhīnagar, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010362680522",
    "source": "glassdoor",
    "posted_at": "2026-12-24",
    "remote": false,
@@ -3913,23 +3964,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "indeed:in-b9b1fcb9124b234b",
-   "company": "Ispier Tech Private Limited",
-   "title": "Software Developer",
-   "location": "HR, India",
-   "url": "https://in.indeed.com/viewjob?jk=b9b1fcb9124b234b",
-   "source": "indeed",
-   "posted_at": "2026-12-23",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-23T13:38:28+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": 3.0,
-   "exp_source": "text"
-  },
-  {
    "uid": "indeed:in-3548bd53b65d1784",
    "company": "Flextrade",
    "title": "Associate Software Engineer",
@@ -3995,6 +4029,23 @@
    "post_url": null,
    "exp_min": 1.0,
    "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-b9b1fcb9124b234b",
+   "company": "Ispier Tech Private Limited",
+   "title": "Software Developer",
+   "location": "HR, India",
+   "url": "https://in.indeed.com/viewjob?jk=b9b1fcb9124b234b",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-23T13:38:28+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
    "exp_source": "text"
   },
   {
