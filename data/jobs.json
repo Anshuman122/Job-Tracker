@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T23:13:48+00:00",
- "count": 231,
+ "updated_at": "2026-12-24T00:14:01+00:00",
+ "count": 232,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3335,9 +3335,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 112,
-   "matched": 14,
-   "too_senior": 23
+   "fetched": 95,
+   "matched": 10,
+   "too_senior": 19
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3349,7 +3349,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 91,
+   "fetched": 92,
    "matched": 1,
    "too_senior": 8
   },
@@ -3405,6 +3405,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-a335ac1c899e6200",
+   "company": "Nandalala Infotech",
+   "title": "Software Developer Trainee (Freshers)",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=a335ac1c899e6200",
+   "source": "indeed",
+   "posted_at": "2026-12-23",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T00:14:01+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
   {
    "uid": "workday:paypal:R0139641",
    "company": "PayPal",
