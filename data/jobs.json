@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T17:14:38+00:00",
- "count": 262,
+ "updated_at": "2026-12-24T22:48:44+00:00",
+ "count": 263,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3334,9 +3334,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 96,
+   "fetched": 100,
    "matched": 7,
-   "too_senior": 11
+   "too_senior": 9
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3348,9 +3348,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 91,
-   "matched": 0,
-   "too_senior": 5
+   "fetched": 92,
+   "matched": 1,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3405,28 +3405,28 @@
  },
  "jobs": [
   {
+   "uid": "naukri:nk-251226000270",
+   "company": "Anand Enterprises",
+   "title": "Software Developer",
+   "location": "Pune, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-anand-enterprises-pune-0-to-2-years-251226000270",
+   "source": "naukri",
+   "posted_at": "2026-12-24",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T22:48:44+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
+  {
    "uid": "indeed:in-8480ea2a423a40bc",
    "company": "Plux Infosystems Pvt. Ltd.",
    "title": "Software Developer",
    "location": "UP, India",
    "url": "https://in.indeed.com/viewjob?jk=8480ea2a423a40bc",
-   "source": "indeed",
-   "posted_at": "2026-12-24",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-24T17:14:38+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-e505847fd5b9ceef",
-   "company": "ClanX",
-   "title": "Software Engineer - Gurugram",
-   "location": "HR, India",
-   "url": "https://jobs.clanx.ai/o/software-engineer-gurugram?source=Indeed",
    "source": "indeed",
    "posted_at": "2026-12-24",
    "remote": false,
@@ -3454,6 +3454,23 @@
    "exp_min": 1.0,
    "exp_max": 3.0,
    "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-e505847fd5b9ceef",
+   "company": "ClanX",
+   "title": "Software Engineer - Gurugram",
+   "location": "HR, India",
+   "url": "https://jobs.clanx.ai/o/software-engineer-gurugram?source=Indeed",
+   "source": "indeed",
+   "posted_at": "2026-12-24",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T17:14:38+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "glassdoor:gd-1010362889257",
@@ -3796,6 +3813,23 @@
    "exp_source": "text"
   },
   {
+   "uid": "indeed:in-d26f09c2e7c8df6f",
+   "company": "Quest Global",
+   "title": "Java Backend Developer",
+   "location": "TN, India",
+   "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125809EXTERNALENGLOBAL/Java-Backend-Developer?utm_source=indeed&utm_medium=phenom-feeds",
+   "source": "indeed",
+   "posted_at": "2026-12-24",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-24T08:45:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "indeed:in-da335a5038b7ba87",
    "company": "metaupspace",
    "title": "Associate Software Engineer (Fullstack)",
@@ -3821,23 +3855,6 @@
    "source": "indeed",
    "posted_at": "2026-12-24",
    "remote": true,
-   "department": null,
-   "first_seen": "2026-12-24T08:45:46+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-d26f09c2e7c8df6f",
-   "company": "Quest Global",
-   "title": "Java Backend Developer",
-   "location": "TN, India",
-   "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125809EXTERNALENGLOBAL/Java-Backend-Developer?utm_source=indeed&utm_medium=phenom-feeds",
-   "source": "indeed",
-   "posted_at": "2026-12-24",
-   "remote": false,
    "department": null,
    "first_seen": "2026-12-24T08:45:46+00:00",
    "group": "portal:indeed",
