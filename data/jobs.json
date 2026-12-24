@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T09:56:29+00:00",
- "count": 247,
+ "updated_at": "2026-12-24T11:55:57+00:00",
+ "count": 248,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3353,7 +3353,7 @@
   "posts:hackernews": {
    "ats": "hackernews",
    "ok": true,
-   "fetched": 199,
+   "fetched": 198,
    "matched": 4,
    "too_senior": 1
   },
@@ -3361,19 +3361,19 @@
    "ats": "telegram",
    "ok": true,
    "fetched": 7,
-   "matched": 4
+   "matched": 5
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "matched": 5,
    "too_senior": 4
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 8,
+   "fetched": 9,
    "matched": 0
   },
   "posts:telegram:internfreak": {
@@ -3385,8 +3385,8 @@
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 17,
-   "matched": 3
+   "fetched": 13,
+   "matched": 2
   },
   "posts:telegram:offcampus_phodenge": {
    "ats": "telegram",
@@ -3402,6 +3402,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:techuprise_updates/11375",
+   "company": "Cornerstone",
+   "title": "Associate AI Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11998?c=cornerstone&sq=Associate%20AI%20Engineer&lq=India&pl=ChIJkbeSa_BfYzARphNChaFPjNc&country=in&city=hyderabad&referralToken=3Ca_dG0QUECoxnkOLFcN_A",
+   "source": "telegram",
+   "posted_at": "2026-12-24T09:46:53+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-24T11:55:57+00:00",
+   "group": "posts:telegram:TechUprise_Updates",
+   "post_url": "https://t.me/TechUprise_Updates/11375",
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
   {
    "uid": "glassdoor:gd-1010362781552",
    "company": "NAAPTOL Online Shopping Pvt Ltd",
