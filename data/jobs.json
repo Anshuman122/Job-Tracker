@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T06:48:34+00:00",
- "count": 269,
+ "updated_at": "2026-12-25T13:36:11+00:00",
+ "count": 272,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3333,9 +3333,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 100,
-   "matched": 7,
-   "too_senior": 9
+   "fetched": 97,
+   "matched": 2,
+   "too_senior": 4
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3345,9 +3345,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 92,
+   "fetched": 78,
    "matched": 1,
-   "too_senior": 6
+   "too_senior": 7
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3401,6 +3401,57 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-c8e3fa4805a35eab",
+   "company": "Segoma Imaging Technologies",
+   "title": "Junior Software Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=c8e3fa4805a35eab",
+   "source": "indeed",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-25T13:36:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-f40662a317b2074d",
+   "company": "BAS Consulting Service",
+   "title": "Software Engineer",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=f40662a317b2074d",
+   "source": "indeed",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-25T13:36:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-251226008895",
+   "company": "Movate Technologies",
+   "title": "Backend Developer",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-backend-developer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226008895",
+   "source": "naukri",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-25T13:36:11+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 5.0,
+   "exp_source": "range"
+  },
   {
    "uid": "workday:thomsonreuters:Pyrmont",
    "company": "Thomson Reuters",
