@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T13:36:11+00:00",
- "count": 272,
+ "updated_at": "2026-12-25T19:47:22+00:00",
+ "count": 274,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3333,9 +3333,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 97,
-   "matched": 2,
-   "too_senior": 4
+   "fetched": 83,
+   "matched": 3,
+   "too_senior": 2
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3345,9 +3345,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 78,
+   "fetched": 84,
    "matched": 1,
-   "too_senior": 7
+   "too_senior": 8
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3402,20 +3402,37 @@
  },
  "jobs": [
   {
-   "uid": "indeed:in-c8e3fa4805a35eab",
-   "company": "Segoma Imaging Technologies",
-   "title": "Junior Software Developer",
+   "uid": "indeed:in-56a6a9e59efe31d4",
+   "company": "Zenture IT Solutions",
+   "title": "Backend Developer",
    "location": "MH, India",
-   "url": "https://in.indeed.com/viewjob?jk=c8e3fa4805a35eab",
+   "url": "https://in.indeed.com/viewjob?jk=56a6a9e59efe31d4",
    "source": "indeed",
    "posted_at": "2026-12-25",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-25T13:36:11+00:00",
+   "first_seen": "2026-12-25T19:47:22+00:00",
    "group": "portal:indeed",
    "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-e809d8419cd19c9b",
+   "company": "Infor",
+   "title": "Software Engineer, Associate ( Python with AI )",
+   "location": "TS, India",
+   "url": "https://careers.infor.com/postings/2039dcdc-4ee3-48f3-be91-de19b821cdd1?utm_medium=job_board&utm_source=indeed",
+   "source": "indeed",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-25T19:47:22+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
    "exp_source": "text"
   },
   {
@@ -3451,6 +3468,23 @@
    "exp_min": 0.0,
    "exp_max": 5.0,
    "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-c8e3fa4805a35eab",
+   "company": "Segoma Imaging Technologies",
+   "title": "Junior Software Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=c8e3fa4805a35eab",
+   "source": "indeed",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-25T13:36:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "workday:thomsonreuters:Pyrmont",
