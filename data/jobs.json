@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T13:57:12+00:00",
- "count": 272,
+ "updated_at": "2026-12-26T15:52:42+00:00",
+ "count": 277,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3372,7 +3372,7 @@
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "matched": 0
   },
   "posts:telegram:internfreak": {
@@ -3401,6 +3401,91 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:internfreak/5512",
+   "company": "Bank of America",
+   "title": "Software Engineer",
+   "location": "",
+   "url": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations",
+   "source": "telegram",
+   "posted_at": "2026-12-26T02:28:22+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-26T15:52:42+00:00",
+   "group": "posts:telegram:internfreak",
+   "post_url": "https://t.me/internfreak/5512",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "hackernews:50798628",
+   "company": "LiveKit",
+   "title": ">> Software Engineer, Agents | North America (Remote):  https://jobs.ashbyhq.com/livekit/1757f49e-7e19-4c45-85f7-e4637df",
+   "location": "Remote",
+   "url": "http://livekit.io/",
+   "source": "hackernews",
+   "posted_at": "2026-12-07T18:30:15.000Z",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-26T15:52:42+00:00",
+   "group": "posts:hackernews",
+   "post_url": "https://news.ycombinator.com/item?id=50798628",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "hackernews:50769237",
+   "company": "DocsDocs Technologies",
+   "title": "Software Engineer (AI / Automation)",
+   "location": "REMOTE (US or India) | US: $20/hr + equity; India: USD 1,500/month",
+   "url": "https://docs-docs.com",
+   "source": "hackernews",
+   "posted_at": "2026-12-05T01:36:54.000Z",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-26T15:52:42+00:00",
+   "group": "posts:hackernews",
+   "post_url": "https://news.ycombinator.com/item?id=50769237",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "hackernews:50759755",
+   "company": "Enveritas (YC S18, non-profit)",
+   "title": "Backend Software Engineer",
+   "location": "Remote (Global)",
+   "url": "https://enveritas.org/jobs/",
+   "source": "hackernews",
+   "posted_at": "2026-12-04T12:14:57.000Z",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-26T15:52:42+00:00",
+   "group": "posts:hackernews",
+   "post_url": "https://news.ycombinator.com/item?id=50759755",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "hackernews:50721228",
+   "company": "outGoing",
+   "title": "Software Engineer",
+   "location": "",
+   "url": "https://idealjob.app/jobs/outgoing/1?utm_source=hackernews&utm_campaign=whoishiringdecember",
+   "source": "hackernews",
+   "posted_at": "2026-12-01T21:26:15.000Z",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-26T15:52:42+00:00",
+   "group": "posts:hackernews",
+   "post_url": "https://news.ycombinator.com/item?id=50721228",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "indeed:in-cbef660380231f7d",
    "company": "Emrell Technologies Private Limited",
