@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T09:00:33+00:00",
- "count": 287,
+ "updated_at": "2026-12-26T12:53:44+00:00",
+ "count": 293,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3332,8 +3332,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 83,
-   "matched": 3,
+   "fetched": 77,
+   "matched": 4,
    "too_senior": 2
   },
   "portal:linkedin": {
@@ -3346,8 +3346,8 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 84,
-   "matched": 1,
+   "fetched": 72,
+   "matched": 3,
    "too_senior": 8
   },
   "posts:hackernews": {
@@ -3402,6 +3402,108 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-cbef660380231f7d",
+   "company": "Emrell Technologies Private Limited",
+   "title": "Junior Software Developer",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=cbef660380231f7d",
+   "source": "indeed",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-1ba4e9c63916913d",
+   "company": "GUPTA TRADERS",
+   "title": "Software Developer/Programmer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=1ba4e9c63916913d",
+   "source": "indeed",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-e6a6e82137fdf5cc",
+   "company": "innovative soch",
+   "title": "Junior Software Developer",
+   "location": "HR, India",
+   "url": "https://in.indeed.com/viewjob?jk=e6a6e82137fdf5cc",
+   "source": "indeed",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-261226006596",
+   "company": "Movate Technologies",
+   "title": "Software Engineer",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596",
+   "source": "naukri",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-261226006237",
+   "company": "Anand Enterprises",
+   "title": "Software Developer",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-anand-enterprises-hyderabad-pune-bengaluru-0-to-2-years-261226006237",
+   "source": "naukri",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-261226004502",
+   "company": "VIPRA FINCORP",
+   "title": "Associate Software Engineer - Java Full Stack",
+   "location": "Hyderabad(New Bowenpally), India",
+   "url": "https://www.naukri.com/job-listings-associate-software-engineer-java-full-stack-vipra-fincorp-hyderabad-0-to-2-years-261226004502",
+   "source": "naukri",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
   {
    "uid": "telegram:techuprise_updates/11376",
    "company": "𝐃𝐞𝐥𝐨𝐢𝐭𝐭𝐞",
