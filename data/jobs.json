@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T20:24:14+00:00",
- "count": 276,
+ "updated_at": "2026-12-26T23:38:43+00:00",
+ "count": 277,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3331,8 +3331,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 79,
-   "matched": 5,
+   "fetched": 81,
+   "matched": 4,
    "too_senior": 1
   },
   "portal:linkedin": {
@@ -3345,9 +3345,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 53,
+   "fetched": 51,
    "matched": 3,
-   "too_senior": 6
+   "too_senior": 5
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3401,6 +3401,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-e5d41a5589bb10fe",
+   "company": "Raana Semiconductors Pvt Ltd",
+   "title": "Software Engineer-Industrial Software & Semiconductor Equipment",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=e5d41a5589bb10fe",
+   "source": "indeed",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T23:38:43+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
   {
    "uid": "telegram:techuprise_updates/11371",
    "company": "ISA",
