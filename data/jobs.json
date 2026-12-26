@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T19:47:22+00:00",
- "count": 274,
+ "updated_at": "2026-12-26T05:19:08+00:00",
+ "count": 280,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -36,7 +36,7 @@
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 115,
    "matched": 0
   },
   "Abbott": {
@@ -55,9 +55,9 @@
   "Accenture": {
    "ats": "workday",
    "ok": true,
-   "fetched": 457,
-   "matched": 11,
-   "too_senior": 245
+   "fetched": 456,
+   "matched": 12,
+   "too_senior": 262
   },
   "Addepar": {
    "ats": "greenhouse",
@@ -117,7 +117,7 @@
   "Airbus": {
    "ats": "workday",
    "ok": true,
-   "fetched": 208,
+   "fetched": 205,
    "matched": 2,
    "too_senior": 5
   },
@@ -296,7 +296,7 @@
   "AstraZeneca": {
    "ats": "workday",
    "ok": true,
-   "fetched": 104,
+   "fetched": 103,
    "matched": 0
   },
   "Astronomer": {
@@ -332,7 +332,7 @@
   "BMO": {
    "ats": "workday",
    "ok": true,
-   "fetched": 50,
+   "fetched": 48,
    "matched": 0
   },
   "Babbel": {
@@ -356,7 +356,7 @@
   "Barclays": {
    "ats": "workday",
    "ok": true,
-   "fetched": 121,
+   "fetched": 119,
    "matched": 5,
    "too_senior": 4
   },
@@ -369,7 +369,7 @@
   "Baxter": {
    "ats": "workday",
    "ok": true,
-   "fetched": 62,
+   "fetched": 61,
    "matched": 0
   },
   "Benchling": {
@@ -399,7 +399,7 @@
   "BlackRock": {
    "ats": "workday",
    "ok": true,
-   "fetched": 78,
+   "fetched": 76,
    "matched": 2
   },
   "Block (Square, Cash App)": {
@@ -417,9 +417,8 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 122,
-   "matched": 0,
-   "too_senior": 1
+   "fetched": 120,
+   "matched": 0
   },
   "Bolna": {
    "ats": "ashby",
@@ -503,7 +502,7 @@
   "CIBC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 43,
+   "fetched": 41,
    "matched": 0
   },
   "CME Group": {
@@ -521,13 +520,13 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 148,
+   "fetched": 144,
    "matched": 0
   },
   "Cadence": {
    "ats": "workday",
    "ok": true,
-   "fetched": 179,
+   "fetched": 178,
    "matched": 0,
    "too_senior": 4
   },
@@ -546,7 +545,7 @@
   "Capital One": {
    "ats": "workday",
    "ok": true,
-   "fetched": 208,
+   "fetched": 207,
    "matched": 0
   },
   "Captain Fresh": {
@@ -613,7 +612,7 @@
   "Chevron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 34,
+   "fetched": 32,
    "matched": 0
   },
   "Chewy": {
@@ -656,9 +655,9 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 302,
+   "fetched": 300,
    "matched": 9,
-   "too_senior": 38
+   "too_senior": 39
   },
   "Citi": {
    "ats": "workday",
@@ -712,7 +711,7 @@
   "Coca-Cola": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "matched": 0
   },
   "Cockroach Labs": {
@@ -814,7 +813,7 @@
   "DXC Technology": {
    "ats": "workday",
    "ok": true,
-   "fetched": 225,
+   "fetched": 226,
    "matched": 1
   },
   "Danaher": {
@@ -984,7 +983,7 @@
   "Elevance Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "matched": 0
   },
   "ElevenLabs": {
@@ -1100,7 +1099,7 @@
   "Fiserv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 112,
    "matched": 0
   },
   "Five9": {
@@ -1172,7 +1171,7 @@
   "GE HealthCare": {
    "ats": "workday",
    "ok": true,
-   "fetched": 158,
+   "fetched": 157,
    "matched": 3,
    "too_senior": 6
   },
@@ -1192,7 +1191,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 103,
+   "fetched": 96,
    "matched": 0
   },
   "Gainsight": {
@@ -1210,7 +1209,7 @@
   "Gartner": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 115,
    "matched": 0
   },
   "Gemini": {
@@ -1320,7 +1319,7 @@
   "HPE (Hewlett Packard Enterprise)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 262,
+   "fetched": 267,
    "matched": 2,
    "too_senior": 20
   },
@@ -1418,7 +1417,7 @@
   "Humana": {
    "ats": "workday",
    "ok": true,
-   "fetched": 102,
+   "fetched": 100,
    "matched": 0
   },
   "Huntress": {
@@ -1516,13 +1515,13 @@
   "Johnson & Johnson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 150,
    "matched": 0
   },
   "Johnson Controls": {
    "ats": "workday",
    "ok": true,
-   "fetched": 136,
+   "fetched": 135,
    "matched": 0
   },
   "Jump Trading": {
@@ -1564,7 +1563,7 @@
   "Kimberly-Clark": {
    "ats": "workday",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "matched": 0
   },
   "Kiwi": {
@@ -1715,7 +1714,7 @@
   "Lloyds Banking Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "matched": 0
   },
   "Logitech": {
@@ -1739,7 +1738,7 @@
   "Lowe's": {
    "ats": "workday",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "matched": 0,
    "too_senior": 1
   },
@@ -1776,7 +1775,7 @@
   "MSD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 101,
+   "fetched": 96,
    "matched": 0
   },
   "MUFG": {
@@ -1846,7 +1845,7 @@
   "Medtronic": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 112,
    "matched": 0
   },
   "Meesho": {
@@ -1977,7 +1976,7 @@
   "NVIDIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 380,
+   "fetched": 381,
    "matched": 0,
    "too_senior": 4
   },
@@ -2038,7 +2037,7 @@
   "Nike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 81,
+   "fetched": 80,
    "matched": 0,
    "too_senior": 10
   },
@@ -2057,7 +2056,7 @@
   "Northern Trust": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 134,
    "matched": 0,
    "too_senior": 1
   },
@@ -2070,7 +2069,7 @@
   "Novartis": {
    "ats": "workday",
    "ok": true,
-   "fetched": 97,
+   "fetched": 93,
    "matched": 0
   },
   "Nubank": {
@@ -2172,7 +2171,7 @@
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 138,
+   "fetched": 137,
    "matched": 0
   },
   "PagerDuty": {
@@ -2226,7 +2225,7 @@
   "Pfizer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 72,
+   "fetched": 71,
    "matched": 0
   },
   "Phantom": {
@@ -2239,7 +2238,7 @@
   "Philips": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 122,
    "matched": 0
   },
   "Pinecone": {
@@ -2403,7 +2402,7 @@
   "Red Hat": {
    "ats": "workday",
    "ok": true,
-   "fetched": 92,
+   "fetched": 91,
    "matched": 1
   },
   "Reddit": {
@@ -2475,13 +2474,13 @@
   "Rockwell Automation": {
    "ats": "workday",
    "ok": true,
-   "fetched": 138,
+   "fetched": 137,
    "matched": 0
   },
   "Rolls-Royce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 101,
+   "fetched": 95,
    "matched": 0
   },
   "Rubrik": {
@@ -2525,7 +2524,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 241,
+   "fetched": 242,
    "matched": 0
   },
   "Salesloft": {
@@ -2561,7 +2560,7 @@
   "Sanofi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 55,
+   "fetched": 51,
    "matched": 0
   },
   "Sarvam AI": {
@@ -2665,7 +2664,7 @@
   "Snap": {
    "ats": "workday",
    "ok": true,
-   "fetched": 88,
+   "fetched": 87,
    "matched": 0
   },
   "Snorkel AI": {
@@ -2749,7 +2748,7 @@
   "State Street": {
    "ats": "workday",
    "ok": true,
-   "fetched": 167,
+   "fetched": 166,
    "matched": 0
   },
   "StockX": {
@@ -2835,7 +2834,7 @@
   "TD Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 122,
+   "fetched": 120,
    "matched": 0
   },
   "Taboola": {
@@ -2859,7 +2858,7 @@
   "Target": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 112,
    "matched": 0
   },
   "TaskRabbit": {
@@ -3101,7 +3100,7 @@
   "Verizon": {
    "ats": "workday",
    "ok": true,
-   "fetched": 37,
+   "fetched": 35,
    "matched": 0
   },
   "Visa": {
@@ -3155,7 +3154,7 @@
   "Wells Fargo": {
    "ats": "workday",
    "ok": true,
-   "fetched": 90,
+   "fetched": 85,
    "matched": 0
   },
   "Whoop": {
@@ -3204,7 +3203,7 @@
   "Workday": {
    "ats": "workday",
    "ok": true,
-   "fetched": 129,
+   "fetched": 127,
    "matched": 0
   },
   "WorldQuant": {
@@ -3326,9 +3325,9 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 94,
-   "matched": 14,
-   "too_senior": 2
+   "fetched": 62,
+   "matched": 3,
+   "too_senior": 3
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3339,8 +3338,10 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": false,
-   "error": "blocked: response status code 429 (blocked: use a proxy)"
+   "ok": true,
+   "fetched": 30,
+   "matched": 4,
+   "too_senior": 6
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3401,6 +3402,125 @@
   }
  },
  "jobs": [
+  {
+   "uid": "workday:accenture:14726751",
+   "company": "Accenture",
+   "title": "Custom Software Engineer",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_14726751",
+   "source": "workday",
+   "posted_at": "2026-11-26",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-26T05:19:08+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:accenture:14338212",
+   "company": "Accenture",
+   "title": "Custom Software Engineer Copy 01",
+   "location": "",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer-Copy-01_14338212",
+   "source": "workday",
+   "posted_at": "2026-11-26",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-26T05:19:08+00:00",
+   "group": "Accenture",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010363818297",
+   "company": "BAS Consulting Service",
+   "title": "software developer",
+   "location": "Coimbatore, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010363818297",
+   "source": "glassdoor",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T05:06:32+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4488276975",
+   "company": "Zelis",
+   "title": "Software Engineer",
+   "location": "Greater Hyderabad Area",
+   "url": "https://www.linkedin.com/jobs/view/4488276975",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T05:06:32+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4498206126",
+   "company": "Cloudbees",
+   "title": "Software Engineer",
+   "location": "Greater Chennai Area",
+   "url": "https://www.linkedin.com/jobs/view/4498206126",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T05:06:32+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4489096944",
+   "company": "Qualys",
+   "title": "Software Engineer",
+   "location": "Pune Division, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4489096944",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T05:06:32+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4498283922",
+   "company": "Rubrik",
+   "title": "Software Engineer - Enterprise Apps",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4498283922",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T05:06:32+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "indeed:in-56a6a9e59efe31d4",
    "company": "Zenture IT Solutions",
@@ -6530,6 +6650,23 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "workday:gehc:R4049729",
+   "company": "GE HealthCare",
+   "title": "Software Engineer",
+   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4049729-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "GE HealthCare",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
    "uid": "workday:accenture:R00240664",
    "company": "Accenture",
    "title": "Software Engineer",
@@ -6569,23 +6706,6 @@
    "title": "Embedded MCU Software Developer to Accenture Industry X",
    "location": "",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Gothenburg/Embedded-MCU-Software-Developer-to-Accenture-Industry-X_R00331038",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Accenture",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:accenture:R00329622",
-   "company": "Accenture",
-   "title": "Embedded Software Engineer - Networking",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/XMLNAME--Embedded-Software-Engineer---Networking_R00329622",
    "source": "workday",
    "posted_at": "2026-11-21",
    "remote": null,
@@ -6647,23 +6767,6 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
-  },
-  {
-   "uid": "workday:gehc:R4049729",
-   "company": "GE HealthCare",
-   "title": "Software Engineer",
-   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4049729-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GE HealthCare",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
   },
   {
    "uid": "workday:kla:2643047",
