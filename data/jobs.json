@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T18:49:01+00:00",
- "count": 275,
+ "updated_at": "2026-12-26T20:24:14+00:00",
+ "count": 276,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3365,8 +3365,8 @@
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 10,
-   "matched": 3,
+   "fetched": 2,
+   "matched": 0,
    "too_senior": 1
   },
   "posts:telegram:gocareers": {
@@ -3378,8 +3378,8 @@
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 13,
-   "matched": 3
+   "fetched": 12,
+   "matched": 2
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
@@ -3401,6 +3401,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:techuprise_updates/11371",
+   "company": "ISA",
+   "title": "Software Engineer - Sitecore",
+   "location": "",
+   "url": "https://www.airarabiagroupcareers.com/gb/en/job/18122/Software-Engineer-Sitecore",
+   "source": "telegram",
+   "posted_at": "2026-12-20T07:25:23+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-26T20:24:14+00:00",
+   "group": "posts:telegram:TechUprise_Updates",
+   "post_url": "https://t.me/TechUprise_Updates/11371",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-f12c31436f93326f",
    "company": "Glyco Mindsynth Pvt Ltd",
