@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T18:37:02+00:00",
- "count": 273,
+ "updated_at": "2026-12-26T18:49:01+00:00",
+ "count": 275,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3331,9 +3331,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 77,
-   "matched": 4,
-   "too_senior": 2
+   "fetched": 79,
+   "matched": 5,
+   "too_senior": 1
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3345,9 +3345,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 72,
+   "fetched": 53,
    "matched": 3,
-   "too_senior": 8
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3401,6 +3401,40 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-f12c31436f93326f",
+   "company": "Glyco Mindsynth Pvt Ltd",
+   "title": "Frontend and Backend Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=f12c31436f93326f",
+   "source": "indeed",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T18:49:01+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-58ed2c851a57f85c",
+   "company": "Multitech Control Systems",
+   "title": "Embedded Software Engineer",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=58ed2c851a57f85c",
+   "source": "indeed",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T18:49:01+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "telegram:internfreak/5512",
    "company": "Bank of America",
