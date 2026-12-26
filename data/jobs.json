@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T05:19:08+00:00",
- "count": 280,
+ "updated_at": "2026-12-26T06:37:17+00:00",
+ "count": 286,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3325,7 +3325,7 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 62,
+   "fetched": 64,
    "matched": 3,
    "too_senior": 3
   },
@@ -3339,9 +3339,9 @@
   "portal:linkedin": {
    "ats": "portal",
    "ok": true,
-   "fetched": 30,
-   "matched": 4,
-   "too_senior": 6
+   "fetched": 58,
+   "matched": 9,
+   "too_senior": 7
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3402,6 +3402,108 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010364101015",
+   "company": "Driver",
+   "title": "Full-Stack Software Developer (Go & AI)",
+   "location": "Keonjhargarh, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364101015",
+   "source": "glassdoor",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T06:37:17+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4504282718",
+   "company": "TalentRabbit",
+   "title": "Associate Software Engineer",
+   "location": "Patna, Bihar, India",
+   "url": "https://www.linkedin.com/jobs/view/4504282718",
+   "source": "linkedin",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T06:37:17+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "linkedin:li-4504294240",
+   "company": "TalentRabbit",
+   "title": "Associate Software Engineer",
+   "location": "Ahmedabad, Gujarat, India",
+   "url": "https://www.linkedin.com/jobs/view/4504294240",
+   "source": "linkedin",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T06:37:17+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "linkedin:li-4463544586",
+   "company": "Synechron",
+   "title": "Java Backend Developer",
+   "location": "Khairatabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4463544586",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T06:37:17+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4490364317",
+   "company": "PUMA Group",
+   "title": "Software Engineer I (Backend)",
+   "location": "Pune Division, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4490364317",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T06:37:17+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "title"
+  },
+  {
+   "uid": "linkedin:li-4498188812",
+   "company": "Cloudbees",
+   "title": "Software Engineer - Java",
+   "location": "Greater Chennai Area",
+   "url": "https://www.linkedin.com/jobs/view/4498188812",
+   "source": "linkedin",
+   "posted_at": "2026-12-25",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T06:37:17+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "workday:accenture:14726751",
    "company": "Accenture",
