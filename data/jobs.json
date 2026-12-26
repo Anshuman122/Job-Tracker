@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T06:37:17+00:00",
- "count": 286,
+ "updated_at": "2026-12-26T09:00:33+00:00",
+ "count": 287,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3360,15 +3360,15 @@
   "posts:telegram:TechUprise_Updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 7,
+   "fetched": 6,
    "matched": 5
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 32,
-   "matched": 5,
-   "too_senior": 4
+   "fetched": 10,
+   "matched": 3,
+   "too_senior": 1
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
@@ -3379,8 +3379,8 @@
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 10,
-   "matched": 2
+   "fetched": 13,
+   "matched": 3
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
@@ -3402,6 +3402,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:techuprise_updates/11376",
+   "company": "𝐃𝐞𝐥𝐨𝐢𝐭𝐭𝐞",
+   "title": "Consultant - Business Analyst",
+   "location": "India",
+   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Business-Analyst-Mumbai-Operations%2C-Industry-&-Domain-Solutions/58888644/",
+   "source": "telegram",
+   "posted_at": "2026-12-26T05:15:40+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-26T09:00:33+00:00",
+   "group": "posts:telegram:TechUprise_Updates",
+   "post_url": "https://t.me/TechUprise_Updates/11376",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
   {
    "uid": "glassdoor:gd-1010364101015",
    "company": "Driver",
