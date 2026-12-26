@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T12:53:44+00:00",
- "count": 293,
+ "updated_at": "2026-12-26T13:57:12+00:00",
+ "count": 272,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -81,7 +81,7 @@
   "Affirm": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 203,
+   "fetched": 202,
    "matched": 0
   },
   "Agilent": {
@@ -99,7 +99,7 @@
   "Agoda": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 298,
+   "fetched": 295,
    "matched": 0
   },
   "Air Liquide": {
@@ -173,7 +173,7 @@
   "Amplitude": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 50,
+   "fetched": 47,
    "matched": 0
   },
   "Analog Devices": {
@@ -197,7 +197,7 @@
   "Anduril": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 2650,
+   "fetched": 2649,
    "matched": 0
   },
   "Animoca Brands": {
@@ -239,7 +239,7 @@
   "Appian": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 158,
+   "fetched": 157,
    "matched": 0
   },
   "Applied Materials": {
@@ -252,7 +252,7 @@
   "AppsFlyer": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 43,
+   "fetched": 41,
    "matched": 0
   },
   "Aptiv": {
@@ -271,7 +271,7 @@
   "Arista Networks": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 186,
+   "fetched": 185,
    "matched": 0,
    "too_senior": 3
   },
@@ -290,7 +290,7 @@
   "Asana": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 118,
+   "fetched": 117,
    "matched": 0
   },
   "AstraZeneca": {
@@ -344,7 +344,7 @@
   "Backblaze": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 31,
+   "fetched": 30,
    "matched": 0
   },
   "Baker Hughes": {
@@ -435,7 +435,7 @@
   "Bosch": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 448,
+   "fetched": 461,
    "matched": 3
   },
   "Bounce": {
@@ -459,7 +459,7 @@
   "Braze": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 387,
+   "fetched": 386,
    "matched": 0
   },
   "Bristol Myers Squibb": {
@@ -496,7 +496,7 @@
   "Bybit": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 174,
+   "fetched": 171,
    "matched": 0
   },
   "CIBC": {
@@ -575,13 +575,13 @@
   "Carta": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 61,
+   "fetched": 60,
    "matched": 0
   },
   "Carvana": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 1479,
+   "fetched": 1495,
    "matched": 0
   },
   "Caterpillar": {
@@ -705,7 +705,7 @@
   "Cloudflare": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 544,
+   "fetched": 542,
    "matched": 0
   },
   "Coca-Cola": {
@@ -735,13 +735,13 @@
   "Cohere": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 139,
+   "fetched": 141,
    "matched": 0
   },
   "Coinbase": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 215,
+   "fetched": 214,
    "matched": 0
   },
   "Commonwealth Bank": {
@@ -753,7 +753,7 @@
   "Composio": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "matched": 0
   },
   "ConsenSys (MetaMask)": {
@@ -771,7 +771,7 @@
   "CoreWeave": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 334,
+   "fetched": 332,
    "matched": 0
   },
   "Corteva": {
@@ -789,7 +789,7 @@
   "Coupang": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 668,
+   "fetched": 667,
    "matched": 0
   },
   "CrowdStrike": {
@@ -825,31 +825,31 @@
   "Databricks": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 723,
+   "fetched": 719,
    "matched": 0
   },
   "Datadog": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 379,
+   "fetched": 375,
    "matched": 0
   },
   "Decagon": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 86,
+   "fetched": 87,
    "matched": 0
   },
   "Deepgram": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "matched": 0
   },
   "Deliveroo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 185,
+   "fetched": 182,
    "matched": 1
   },
   "Descript": {
@@ -904,7 +904,7 @@
   "DoorDash": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 393,
+   "fetched": 395,
    "matched": 0
   },
   "Dovetail": {
@@ -977,7 +977,7 @@
   "Elastic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 315,
+   "fetched": 316,
    "matched": 0
   },
   "Elevance Health": {
@@ -989,13 +989,13 @@
   "ElevenLabs": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 70,
+   "fetched": 66,
    "matched": 0
   },
   "Ema": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "matched": 0
   },
   "Equifax": {
@@ -1032,7 +1032,7 @@
   "Experian": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 228,
+   "fetched": 225,
    "matched": 0
   },
   "F5": {
@@ -1093,7 +1093,7 @@
   "Fireworks AI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 100,
+   "fetched": 101,
    "matched": 0
   },
   "Fiserv": {
@@ -1111,7 +1111,7 @@
   "Fivetran": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 172,
+   "fetched": 170,
    "matched": 0
   },
   "Flatiron Health": {
@@ -1129,7 +1129,7 @@
   "Flexport": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 229,
+   "fetched": 232,
    "matched": 0
   },
   "Fly.io": {
@@ -1233,7 +1233,7 @@
   "GitLab": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 243,
+   "fetched": 246,
    "matched": 1
   },
   "Glance": {
@@ -1265,7 +1265,7 @@
   "Gong": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "matched": 0
   },
   "Goodyear": {
@@ -1283,7 +1283,7 @@
   "Gorgias": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 21,
+   "fetched": 22,
    "matched": 0
   },
   "Grafana Labs": {
@@ -1332,7 +1332,7 @@
   "Harness": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 59,
+   "fetched": 60,
    "matched": 0
   },
   "Harvey": {
@@ -1350,7 +1350,7 @@
   "Hevo Data": {
    "ats": "lever",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "matched": 1
   },
   "HighRadius": {
@@ -1374,7 +1374,7 @@
   "Hinge Health": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 75,
+   "fetched": 73,
    "matched": 0
   },
   "Hitachi": {
@@ -1429,7 +1429,7 @@
   "IMC Trading": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 140,
+   "fetched": 141,
    "matched": 0,
    "too_senior": 1
   },
@@ -1454,7 +1454,7 @@
   "InMobi": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 54,
+   "fetched": 55,
    "matched": 0
   },
   "Instacart": {
@@ -1472,7 +1472,7 @@
   "Intercom": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 166,
+   "fetched": 168,
    "matched": 0
   },
   "Invesco": {
@@ -1490,9 +1490,8 @@
   "Ixigo": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 8,
-   "matched": 0,
-   "too_senior": 1
+   "fetched": 7,
+   "matched": 0
   },
   "JFrog": {
    "ats": "greenhouse",
@@ -1575,7 +1574,7 @@
   "Komodo Health": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "matched": 0
   },
   "Kong": {
@@ -1624,7 +1623,7 @@
   "Lambda": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 117,
+   "fetched": 116,
    "matched": 0
   },
   "LangChain": {
@@ -1636,7 +1635,7 @@
   "Later": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "matched": 0
   },
   "Lattice": {
@@ -1763,13 +1762,13 @@
   "Lyra Health": {
    "ats": "lever",
    "ok": true,
-   "fetched": 422,
+   "fetched": 423,
    "matched": 0
   },
   "M-KOPA": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 49,
+   "fetched": 45,
    "matched": 0
   },
   "MSD": {
@@ -1851,7 +1850,7 @@
   "Meesho": {
    "ats": "lever",
    "ok": true,
-   "fetched": 64,
+   "fetched": 63,
    "matched": 0
   },
   "Mendix": {
@@ -1913,7 +1912,7 @@
   "Mollie": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 40,
+   "fetched": 38,
    "matched": 0
   },
   "Mondelez": {
@@ -1925,20 +1924,20 @@
   "MongoDB": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 444,
+   "fetched": 441,
    "matched": 0,
    "too_senior": 1
   },
   "Moniepoint": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 53,
+   "fetched": 48,
    "matched": 0
   },
   "Monzo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 62,
+   "fetched": 63,
    "matched": 0
   },
   "Morgan Stanley": {
@@ -1969,7 +1968,7 @@
   "NICE": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 159,
+   "fetched": 160,
    "matched": 1,
    "too_senior": 6
   },
@@ -2013,7 +2012,7 @@
   "New Relic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 36,
+   "fetched": 34,
    "matched": 0
   },
   "Newton School": {
@@ -2031,7 +2030,7 @@
   "Nextiva": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 21,
+   "fetched": 19,
    "matched": 0
   },
   "Nike": {
@@ -2044,7 +2043,7 @@
   "Nium": {
    "ats": "lever",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "matched": 0
   },
   "NoBroker": {
@@ -2075,13 +2074,13 @@
   "Nubank": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 92,
+   "fetched": 91,
    "matched": 0
   },
   "OKX": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 422,
+   "fetched": 423,
    "matched": 0
   },
   "OLX India": {
@@ -2105,19 +2104,19 @@
   "Okta": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 326,
+   "fetched": 314,
    "matched": 0
   },
   "Omada Health": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "matched": 0
   },
   "OpenAI": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 885,
+   "fetched": 878,
    "matched": 0
   },
   "Optimism": {
@@ -2135,7 +2134,7 @@
   "Oscar Health": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 161,
+   "fetched": 160,
    "matched": 0
   },
   "Oura": {
@@ -2183,7 +2182,7 @@
   "Paxos": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 25,
+   "fetched": 23,
    "matched": 0
   },
   "PayPal": {
@@ -2195,7 +2194,7 @@
   "Payoneer": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 103,
+   "fetched": 107,
    "matched": 0
   },
   "Paytm": {
@@ -2250,7 +2249,7 @@
   "Pinterest": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 130,
+   "fetched": 135,
    "matched": 0
   },
   "Plaid": {
@@ -2310,7 +2309,7 @@
   "Preply": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 94,
+   "fetched": 96,
    "matched": 0
   },
   "Procter & Gamble": {
@@ -2323,7 +2322,7 @@
   "Proton": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "matched": 0
   },
   "Prudential": {
@@ -2347,7 +2346,7 @@
   "Qualtrics": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 208,
+   "fetched": 207,
    "matched": 0
   },
   "Quicknode": {
@@ -2396,7 +2395,7 @@
   "Razorpay": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "matched": 0
   },
   "Red Hat": {
@@ -2450,13 +2449,13 @@
   "Ro": {
    "ats": "lever",
    "ok": true,
-   "fetched": 52,
+   "fetched": 51,
    "matched": 0
   },
   "Roblox": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 256,
+   "fetched": 254,
    "matched": 0
   },
   "Roboflow": {
@@ -2486,7 +2485,7 @@
   "Rubrik": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 236,
+   "fetched": 234,
    "matched": 1,
    "too_senior": 2
   },
@@ -2542,7 +2541,7 @@
   "Samsara": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 309,
+   "fetched": 311,
    "matched": 0
   },
   "Samsung": {
@@ -2578,7 +2577,7 @@
   "Scale AI": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 146,
+   "fetched": 145,
    "matched": 0
   },
   "Scaler": {
@@ -2614,13 +2613,13 @@
   "Sigmoid": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "matched": 0
   },
   "Signoz": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 17,
+   "fetched": 10,
    "matched": 0
   },
   "Simpplr": {
@@ -2638,7 +2637,7 @@
   "Sixt": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 180,
+   "fetched": 181,
    "matched": 0
   },
   "Slice": {
@@ -2657,7 +2656,7 @@
   "Smartsheet": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 75,
+   "fetched": 76,
    "matched": 0,
    "too_senior": 2
   },
@@ -2676,7 +2675,7 @@
   "Snowflake": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 397,
+   "fetched": 398,
    "matched": 0
   },
   "Snyk": {
@@ -2700,7 +2699,7 @@
   "SpaceX": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 3638,
+   "fetched": 3636,
    "matched": 0
   },
   "Speechmatics": {
@@ -2772,7 +2771,7 @@
   "Stripe": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 725,
+   "fetched": 721,
    "matched": 0
   },
   "Stryker": {
@@ -2784,13 +2783,13 @@
   "SumUp": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 312,
+   "fetched": 311,
    "matched": 0
   },
   "Sumo Logic": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 27,
+   "fetched": 26,
    "matched": 0
   },
   "Sun Life": {
@@ -2802,9 +2801,9 @@
   "Supabase": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 78,
+   "fetched": 77,
    "matched": 1,
-   "too_senior": 2
+   "too_senior": 1
   },
   "SurveyMonkey": {
    "ats": "ashby",
@@ -2816,7 +2815,7 @@
   "Swiggy": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "matched": 0
   },
   "Synthesia": {
@@ -2907,7 +2906,7 @@
   "Toast": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 308,
+   "fetched": 306,
    "matched": 0
   },
   "Together AI": {
@@ -2925,7 +2924,7 @@
   "Toptal": {
    "ats": "lever",
    "ok": true,
-   "fetched": 10,
+   "fetched": 11,
    "matched": 0
   },
   "Tower Research": {
@@ -2986,7 +2985,7 @@
   "Twilio": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 110,
+   "fetched": 111,
    "matched": 0
   },
   "Typeface": {
@@ -3010,19 +3009,19 @@
   "Ubisoft": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 136,
+   "fetched": 134,
    "matched": 0
   },
   "Udacity": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "matched": 0
   },
   "UiPath": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 104,
+   "fetched": 105,
    "matched": 0
   },
   "Unacademy": {
@@ -3076,7 +3075,7 @@
   "Vanta": {
    "ats": "ashby",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "matched": 0
   },
   "Veeva": {
@@ -3130,7 +3129,7 @@
   "Waymo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 304,
+   "fetched": 303,
    "matched": 0
   },
   "Weaviate": {
@@ -3148,7 +3147,7 @@
   "Wellhub (Gympass)": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "matched": 0
   },
   "Wells Fargo": {
@@ -3172,7 +3171,7 @@
   "Wise": {
    "ats": "smartrecruiters",
    "ok": true,
-   "fetched": 220,
+   "fetched": 215,
    "matched": 0
   },
   "Wiz": {
@@ -3184,7 +3183,7 @@
   "Wolt": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 189,
+   "fetched": 190,
    "matched": 0
   },
   "Wolters Kluwer": {
@@ -3215,7 +3214,7 @@
   "Wrike": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 60,
+   "fetched": 59,
    "matched": 0
   },
   "Writer": {
@@ -3264,7 +3263,7 @@
   "Zeta": {
    "ats": "lever",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "matched": 0
   },
   "Zillow": {
@@ -3288,7 +3287,7 @@
   "Zocdoc": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 62,
+   "fetched": 63,
    "matched": 0
   },
   "Zoom": {
@@ -3300,13 +3299,13 @@
   "ZoomInfo": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 77,
+   "fetched": 76,
    "matched": 0
   },
   "Zscaler": {
    "ats": "greenhouse",
    "ok": true,
-   "fetched": 321,
+   "fetched": 320,
    "matched": 0
   },
   "Zuora": {
@@ -7396,363 +7395,6 @@
    "exp_min": 0,
    "exp_max": 2,
    "exp_source": "title"
-  },
-  {
-   "uid": "telegram:dot_aware/15448",
-   "company": "Q2",
-   "title": "Associate Software Developer in Test",
-   "location": "",
-   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Bangalore-India/Associate-Software-Developer-in-Test_REQ-13159",
-   "source": "telegram",
-   "posted_at": "2026-12-17T17:52:20+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15448",
-   "exp_min": 1.0,
-   "exp_max": 2.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:dot_aware/15447",
-   "company": "Google",
-   "title": "Software Engineer",
-   "location": "",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer/",
-   "source": "telegram",
-   "posted_at": "2026-12-17T17:52:19+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15447",
-   "exp_min": 1.0,
-   "exp_max": 3.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:dot_aware/15444",
-   "company": "Coupa",
-   "title": "Software Engineer",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4501640820/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=Y7bdbGjUF18FAnW6GJs%2FYA%3D%3D&trackingId=DZZW7jm7eWE9G6HBmJQ8aw%3D%3D",
-   "source": "telegram",
-   "posted_at": "2026-12-17T17:52:05+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15444",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:dot_aware/15442",
-   "company": "Sprih",
-   "title": "Frontend Software Engineer",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4501632805/",
-   "source": "telegram",
-   "posted_at": "2026-12-17T17:51:56+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15442",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:internfreak/5498",
-   "company": "Micro1 AI",
-   "title": "Software Engineer - Backend",
-   "location": "",
-   "url": "https://tinyurl.com/3drumv2b",
-   "source": "telegram",
-   "posted_at": "2026-12-17T16:24:41+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5498",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:jobs_and_internships_updates/7626",
-   "company": "micro1",
-   "title": "2 more of my referrals got hired yesterday at micro1",
-   "location": "",
-   "url": "https://bit.ly/4AUtsge",
-   "source": "telegram",
-   "posted_at": "2026-12-17T06:01:20+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:jobs_and_internships_updates",
-   "post_url": "https://t.me/jobs_and_internships_updates/7626",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:internfreak/5492",
-   "company": "Microsoft",
-   "title": "Software Engineer Apprenticeship",
-   "location": "",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557022190",
-   "source": "telegram",
-   "posted_at": "2026-12-15T16:24:44+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5492",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:dot_aware/15413",
-   "company": "Inspira Education",
-   "title": "Full Stack Software Engineer - Cloud & SaaS",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4502288839",
-   "source": "telegram",
-   "posted_at": "2026-12-15T09:18:11+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15413",
-   "exp_min": 1.0,
-   "exp_max": 3.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:techuprise_updates/11366",
-   "company": "American Express",
-   "title": "Analyst - Data Science",
-   "location": "Gurgaon; Bengaluru",
-   "url": "https://careers.americanexpress.com/en/sites/CX_1/jobs/preview/26017301/?keyword=analyst&location=India&locationId=300000000228786&locationLevel=country&mode=location",
-   "source": "telegram",
-   "posted_at": "2026-12-15T05:18:39+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11366",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:gocareers/11842",
-   "company": "Micro1",
-   "title": "Software Engineer (Pay:$240 - $280/hour)",
-   "location": "",
-   "url": "https://jobs.micro1.ai/post/900aaacc-103e-4774-98c8-a359124611d8?referralCode=7e6103b0-b893-4649-a7cf-ae3c13ca668c&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
-   "source": "telegram",
-   "posted_at": "2026-12-15T02:59:56+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:gocareers",
-   "post_url": "https://t.me/gocareers/11842",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:techuprise_updates/11365",
-   "company": "Siemens",
-   "title": "Software Engineer Associate",
-   "location": "Noida, India",
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532382?ste_sid=25f074069fb9c26f75a42cdbcb275919",
-   "source": "telegram",
-   "posted_at": "2026-12-14T05:16:11+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11365",
-   "exp_min": 0.0,
-   "exp_max": 2.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:dot_aware/15407",
-   "company": "Go Trust",
-   "title": "through AccioJob's Noida Campus Drive!",
-   "location": "Noida, Sector 132 | WFO",
-   "url": "https://go.acciojob.com/dR7gB3",
-   "source": "telegram",
-   "posted_at": "2026-12-14T04:59:13+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:dot_aware",
-   "post_url": "https://t.me/dot_aware/15407",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:gocareers/11838",
-   "company": "Micro1",
-   "title": "Software Engineer (Remote) - $65 - $120/hour",
-   "location": "",
-   "url": "https://tinyurl.com/mr38x3jd",
-   "source": "telegram",
-   "posted_at": "2026-12-13T13:58:54+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:gocareers",
-   "post_url": "https://t.me/gocareers/11838",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:internfreak/5489",
-   "company": "@internfreak",
-   "title": "Micro1 AI Hiring Software Developers | $65–$120/Hour",
-   "location": "",
-   "url": "https://tinyurl.com/46tshxsb",
-   "source": "telegram",
-   "posted_at": "2026-12-13T12:47:06+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:internfreak",
-   "post_url": "https://t.me/internfreak/5489",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:jobs_and_internships_updates/7616",
-   "company": "micro1",
-   "title": "7 of my referrals got hired this week at micro1",
-   "location": "",
-   "url": "https://bit.ly/4laPC8S",
-   "source": "telegram",
-   "posted_at": "2026-12-13T11:20:56+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:jobs_and_internships_updates",
-   "post_url": "https://t.me/jobs_and_internships_updates/7616",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:jobs_and_internships_updates/7614",
-   "company": "Bank of America",
-   "title": "Software Engineer",
-   "location": "",
-   "url": "https://careers.bankofamerica.com/en-us/job-detail/26045561/software-engineer-multiple-locations",
-   "source": "telegram",
-   "posted_at": "2026-12-13T07:16:39+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:telegram:jobs_and_internships_updates",
-   "post_url": "https://t.me/jobs_and_internships_updates/7614",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "hackernews:50798628",
-   "company": "LiveKit",
-   "title": ">> Software Engineer, Agents | North America (Remote):  https://jobs.ashbyhq.com/livekit/1757f49e-7e19-4c45-85f7-e4637df",
-   "location": "Remote",
-   "url": "http://livekit.io/",
-   "source": "hackernews",
-   "posted_at": "2026-12-07T18:30:15.000Z",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50798628",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "hackernews:50769237",
-   "company": "DocsDocs Technologies",
-   "title": "Software Engineer (AI / Automation)",
-   "location": "REMOTE (US or India) | US: $20/hr + equity; India: USD 1,500/month",
-   "url": "https://docs-docs.com",
-   "source": "hackernews",
-   "posted_at": "2026-12-05T01:36:54.000Z",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50769237",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "hackernews:50759755",
-   "company": "Enveritas (YC S18, non-profit)",
-   "title": "Backend Software Engineer",
-   "location": "Remote (Global)",
-   "url": "https://enveritas.org/jobs/",
-   "source": "hackernews",
-   "posted_at": "2026-12-04T12:14:57.000Z",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50759755",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "hackernews:50739101",
-   "company": "Scripbox",
-   "title": "Software Engineer (Backend)",
-   "location": "Bangalore, India | ONSITE",
-   "url": "https://scripbox.com",
-   "source": "hackernews",
-   "posted_at": "2026-12-03T00:57:12.000Z",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50739101",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "hackernews:50721228",
-   "company": "outGoing",
-   "title": "Software Engineer",
-   "location": "",
-   "url": "https://idealjob.app/jobs/outgoing/1?utm_source=hackernews&utm_campaign=whoishiringdecember",
-   "source": "hackernews",
-   "posted_at": "2026-12-01T21:26:15.000Z",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-19T13:02:10+00:00",
-   "group": "posts:hackernews",
-   "post_url": "https://news.ycombinator.com/item?id=50721228",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "greenhouse:deliveroo:8456045",
