@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T23:38:43+00:00",
- "count": 277,
+ "updated_at": "2026-12-27T05:33:59+00:00",
+ "count": 276,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3331,8 +3331,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 81,
-   "matched": 4,
+   "fetched": 74,
+   "matched": 3,
    "too_senior": 1
   },
   "portal:linkedin": {
@@ -3345,9 +3345,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 51,
-   "matched": 3,
-   "too_senior": 5
+   "fetched": 67,
+   "matched": 1,
+   "too_senior": 3
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3555,11 +3555,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "indeed:in-cbef660380231f7d",
-   "company": "Emrell Technologies Private Limited",
+   "uid": "indeed:in-e6a6e82137fdf5cc",
+   "company": "innovative soch",
    "title": "Junior Software Developer",
-   "location": "GJ, India",
-   "url": "https://in.indeed.com/viewjob?jk=cbef660380231f7d",
+   "location": "HR, India",
+   "url": "https://in.indeed.com/viewjob?jk=e6a6e82137fdf5cc",
    "source": "indeed",
    "posted_at": "2026-12-26",
    "remote": false,
@@ -3589,11 +3589,28 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-e6a6e82137fdf5cc",
-   "company": "innovative soch",
+   "uid": "naukri:nk-261226006237",
+   "company": "Anand Enterprises",
+   "title": "Software Developer",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-software-developer-anand-enterprises-hyderabad-pune-bengaluru-0-to-2-years-261226006237",
+   "source": "naukri",
+   "posted_at": "2026-12-26",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-26T12:53:44+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-cbef660380231f7d",
+   "company": "Emrell Technologies Private Limited",
    "title": "Junior Software Developer",
-   "location": "HR, India",
-   "url": "https://in.indeed.com/viewjob?jk=e6a6e82137fdf5cc",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=cbef660380231f7d",
    "source": "indeed",
    "posted_at": "2026-12-26",
    "remote": false,
@@ -3620,23 +3637,6 @@
    "post_url": null,
    "exp_min": 0.0,
    "exp_max": null,
-   "exp_source": "range"
-  },
-  {
-   "uid": "naukri:nk-261226006237",
-   "company": "Anand Enterprises",
-   "title": "Software Developer",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-developer-anand-enterprises-hyderabad-pune-bengaluru-0-to-2-years-261226006237",
-   "source": "naukri",
-   "posted_at": "2026-12-26",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-26T12:53:44+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 2.0,
    "exp_source": "range"
   },
   {
@@ -7343,23 +7343,6 @@
    "post_url": null,
    "exp_min": 0.0,
    "exp_max": 7.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "telegram:techuprise_updates/11369",
-   "company": "Rapid7",
-   "title": "Software Engineer II",
-   "location": "",
-   "url": "https://careers.rapid7.com/jobs/software-engineer-ii-pune-india-ceb8142c-d031-4e8b-be59-93970d8fb3c9",
-   "source": "telegram",
-   "posted_at": "2026-12-18T10:15:14+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-20T05:27:53+00:00",
-   "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11369",
-   "exp_min": 1.0,
-   "exp_max": 3.0,
    "exp_source": "text"
   },
   {
