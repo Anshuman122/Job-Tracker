@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T13:04:00+00:00",
- "count": 278,
+ "updated_at": "2026-12-27T13:55:41+00:00",
+ "count": 279,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3358,20 +3358,20 @@
   "posts:telegram:TechUprise_Updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 6,
-   "matched": 5
+   "fetched": 5,
+   "matched": 4
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 2,
-   "matched": 0,
+   "fetched": 3,
+   "matched": 1,
    "too_senior": 1
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 8,
+   "fetched": 7,
    "matched": 0
   },
   "posts:telegram:internfreak": {
@@ -3383,7 +3383,7 @@
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 13,
+   "fetched": 15,
    "matched": 2
   },
   "posts:telegram:offcampus_phodenge": {
@@ -3400,6 +3400,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:dot_aware/15472",
+   "company": "@dot_aware",
+   "title": "𝐌𝐢𝐜𝐫𝐨𝐬𝐨𝐟𝐭 𝐇𝐢𝐫𝐢𝐧𝐠 𝟐𝟎𝟐7 – 𝐒𝐨𝐟𝐭𝐰𝐚𝐫𝐞 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 💻🚀",
+   "location": "",
+   "url": "https://go.acciojob.com/tLKbw4",
+   "source": "telegram",
+   "posted_at": "2026-12-27T09:06:09+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-27T13:55:41+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15472",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-04796c4f04a0a140",
    "company": "Scholarship Wallah",
