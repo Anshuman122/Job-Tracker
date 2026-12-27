@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T05:33:59+00:00",
- "count": 276,
+ "updated_at": "2026-12-27T13:04:00+00:00",
+ "count": 278,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3331,9 +3331,8 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 74,
-   "matched": 3,
-   "too_senior": 1
+   "fetched": 47,
+   "matched": 4
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3345,9 +3344,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 67,
-   "matched": 1,
-   "too_senior": 3
+   "fetched": 69,
+   "matched": 0,
+   "too_senior": 1
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3402,6 +3401,40 @@
  },
  "jobs": [
   {
+   "uid": "indeed:in-04796c4f04a0a140",
+   "company": "Scholarship Wallah",
+   "title": "Software Engineer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=04796c4f04a0a140",
+   "source": "indeed",
+   "posted_at": "2026-12-27",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-27T13:04:00+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-9718a7432faa3fcc",
+   "company": "Astranova Biotech Pvt Ltd",
+   "title": "Java Backend Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=9718a7432faa3fcc",
+   "source": "indeed",
+   "posted_at": "2026-12-27",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-27T13:04:00+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "indeed:in-e5d41a5589bb10fe",
    "company": "Raana Semiconductors Pvt Ltd",
    "title": "Software Engineer-Industrial Software & Semiconductor Equipment",
@@ -3436,11 +3469,11 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-f12c31436f93326f",
-   "company": "Glyco Mindsynth Pvt Ltd",
-   "title": "Frontend and Backend Developer",
-   "location": "MH, India",
-   "url": "https://in.indeed.com/viewjob?jk=f12c31436f93326f",
+   "uid": "indeed:in-58ed2c851a57f85c",
+   "company": "Multitech Control Systems",
+   "title": "Embedded Software Engineer",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=58ed2c851a57f85c",
    "source": "indeed",
    "posted_at": "2026-12-26",
    "remote": false,
@@ -3453,11 +3486,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "indeed:in-58ed2c851a57f85c",
-   "company": "Multitech Control Systems",
-   "title": "Embedded Software Engineer",
-   "location": "GJ, India",
-   "url": "https://in.indeed.com/viewjob?jk=58ed2c851a57f85c",
+   "uid": "indeed:in-f12c31436f93326f",
+   "company": "Glyco Mindsynth Pvt Ltd",
+   "title": "Frontend and Backend Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=f12c31436f93326f",
    "source": "indeed",
    "posted_at": "2026-12-26",
    "remote": false,
