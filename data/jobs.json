@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T13:55:41+00:00",
- "count": 279,
+ "updated_at": "2026-12-28T02:27:50+00:00",
+ "count": 278,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -36,13 +36,13 @@
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 114,
    "matched": 0
   },
   "Abbott": {
    "ats": "workday",
    "ok": true,
-   "fetched": 147,
+   "fetched": 145,
    "matched": 0,
    "too_senior": 1
   },
@@ -69,7 +69,7 @@
   "Adobe": {
    "ats": "workday",
    "ok": true,
-   "fetched": 125,
+   "fetched": 126,
    "matched": 0
   },
   "Adyen": {
@@ -117,7 +117,7 @@
   "Airbus": {
    "ats": "workday",
    "ok": true,
-   "fetched": 205,
+   "fetched": 202,
    "matched": 2,
    "too_senior": 5
   },
@@ -258,7 +258,7 @@
   "Aptiv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 169,
+   "fetched": 170,
    "matched": 1,
    "too_senior": 6
   },
@@ -296,7 +296,7 @@
   "AstraZeneca": {
    "ats": "workday",
    "ok": true,
-   "fetched": 103,
+   "fetched": 101,
    "matched": 0
   },
   "Astronomer": {
@@ -332,7 +332,7 @@
   "BMO": {
    "ats": "workday",
    "ok": true,
-   "fetched": 48,
+   "fetched": 50,
    "matched": 0
   },
   "Babbel": {
@@ -350,14 +350,14 @@
   "Baker Hughes": {
    "ats": "workday",
    "ok": true,
-   "fetched": 151,
+   "fetched": 145,
    "matched": 0
   },
   "Barclays": {
    "ats": "workday",
    "ok": true,
-   "fetched": 119,
-   "matched": 5,
+   "fetched": 112,
+   "matched": 4,
    "too_senior": 4
   },
   "Baseten": {
@@ -417,7 +417,7 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 120,
+   "fetched": 118,
    "matched": 0
   },
   "Bolna": {
@@ -429,7 +429,7 @@
   "BorgWarner": {
    "ats": "workday",
    "ok": true,
-   "fetched": 100,
+   "fetched": 99,
    "matched": 0
   },
   "Bosch": {
@@ -465,7 +465,7 @@
   "Bristol Myers Squibb": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 110,
    "matched": 0,
    "too_senior": 4
   },
@@ -502,7 +502,7 @@
   "CIBC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 41,
+   "fetched": 39,
    "matched": 0
   },
   "CME Group": {
@@ -520,7 +520,7 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 144,
+   "fetched": 138,
    "matched": 0
   },
   "Cadence": {
@@ -545,7 +545,7 @@
   "Capital One": {
    "ats": "workday",
    "ok": true,
-   "fetched": 207,
+   "fetched": 208,
    "matched": 0
   },
   "Captain Fresh": {
@@ -587,7 +587,7 @@
   "Caterpillar": {
    "ats": "workday",
    "ok": true,
-   "fetched": 149,
+   "fetched": 148,
    "matched": 0,
    "too_senior": 1
   },
@@ -612,7 +612,7 @@
   "Chevron": {
    "ats": "workday",
    "ok": true,
-   "fetched": 32,
+   "fetched": 29,
    "matched": 0
   },
   "Chewy": {
@@ -655,21 +655,21 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 300,
+   "fetched": 298,
    "matched": 9,
    "too_senior": 39
   },
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 295,
+   "fetched": 292,
    "matched": 0,
    "too_senior": 8
   },
   "Clarivate": {
    "ats": "workday",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "matched": 0
   },
   "Clearwater Analytics": {
@@ -795,7 +795,7 @@
   "CrowdStrike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 174,
+   "fetched": 173,
    "matched": 0
   },
   "Crusoe": {
@@ -813,7 +813,7 @@
   "DXC Technology": {
    "ats": "workday",
    "ok": true,
-   "fetched": 226,
+   "fetched": 225,
    "matched": 1
   },
   "Danaher": {
@@ -861,7 +861,7 @@
   "Deutsche Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 121,
+   "fetched": 122,
    "matched": 0,
    "too_senior": 1
   },
@@ -916,7 +916,7 @@
   "Dow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "matched": 0,
    "too_senior": 3
   },
@@ -1001,9 +1001,9 @@
   "Equifax": {
    "ats": "workday",
    "ok": true,
-   "fetched": 69,
+   "fetched": 66,
    "matched": 0,
-   "too_senior": 5
+   "too_senior": 4
   },
   "Equinix": {
    "ats": "workday",
@@ -1026,7 +1026,7 @@
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 41,
+   "fetched": 39,
    "matched": 0
   },
   "Experian": {
@@ -1044,7 +1044,7 @@
   "FIS": {
    "ats": "workday",
    "ok": true,
-   "fetched": 125,
+   "fetched": 124,
    "matched": 0,
    "too_senior": 1
   },
@@ -1081,7 +1081,7 @@
   "Finastra": {
    "ats": "workday",
    "ok": true,
-   "fetched": 101,
+   "fetched": 102,
    "matched": 0
   },
   "Firecrawl": {
@@ -1099,7 +1099,7 @@
   "Fiserv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 103,
    "matched": 0
   },
   "Five9": {
@@ -1123,7 +1123,7 @@
   "Flex": {
    "ats": "workday",
    "ok": true,
-   "fetched": 119,
+   "fetched": 118,
    "matched": 0
   },
   "Flexport": {
@@ -1166,19 +1166,19 @@
    "ats": "workday",
    "ok": true,
    "fetched": 105,
-   "matched": 1
+   "matched": 0
   },
   "GE HealthCare": {
    "ats": "workday",
    "ok": true,
-   "fetched": 157,
+   "fetched": 158,
    "matched": 3,
    "too_senior": 6
   },
   "GE Vernova": {
    "ats": "workday",
    "ok": true,
-   "fetched": 191,
+   "fetched": 189,
    "matched": 0,
    "too_senior": 2
   },
@@ -1191,7 +1191,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 96,
+   "fetched": 93,
    "matched": 0
   },
   "Gainsight": {
@@ -1227,7 +1227,7 @@
   "Gilead": {
    "ats": "workday",
    "ok": true,
-   "fetched": 47,
+   "fetched": 41,
    "matched": 0
   },
   "GitLab": {
@@ -1319,7 +1319,7 @@
   "HPE (Hewlett Packard Enterprise)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 267,
+   "fetched": 264,
    "matched": 2,
    "too_senior": 20
   },
@@ -1436,7 +1436,7 @@
   "IQVIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 159,
+   "fetched": 160,
    "matched": 0
   },
   "Illumina": {
@@ -1466,7 +1466,7 @@
   "Intel": {
    "ats": "workday",
    "ok": true,
-   "fetched": 161,
+   "fetched": 159,
    "matched": 0
   },
   "Intercom": {
@@ -1508,19 +1508,19 @@
   "Jabil": {
    "ats": "workday",
    "ok": true,
-   "fetched": 181,
+   "fetched": 178,
    "matched": 0
   },
   "Johnson & Johnson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 150,
+   "fetched": 145,
    "matched": 0
   },
   "Johnson Controls": {
    "ats": "workday",
    "ok": true,
-   "fetched": 135,
+   "fetched": 136,
    "matched": 0
   },
   "Jump Trading": {
@@ -1532,7 +1532,7 @@
   "KLA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 151,
    "matched": 7
   },
   "Kantar": {
@@ -1677,7 +1677,7 @@
   "Levi Strauss": {
    "ats": "workday",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "matched": 0
   },
   "Liftoff": {
@@ -1737,7 +1737,7 @@
   "Lowe's": {
    "ats": "workday",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "matched": 0,
    "too_senior": 1
   },
@@ -1774,7 +1774,7 @@
   "MSD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 96,
+   "fetched": 94,
    "matched": 0
   },
   "MUFG": {
@@ -1801,7 +1801,7 @@
   "Manulife": {
    "ats": "workday",
    "ok": true,
-   "fetched": 123,
+   "fetched": 122,
    "matched": 0
   },
   "Mars": {
@@ -1813,7 +1813,7 @@
   "Marsh McLennan (Oliver Wyman, Mercer)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 151,
    "matched": 0
   },
   "Marvell": {
@@ -1825,7 +1825,7 @@
   "Mastercard": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 113,
    "matched": 0,
    "too_senior": 2
   },
@@ -1844,7 +1844,7 @@
   "Medtronic": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 113,
    "matched": 0
   },
   "Meesho": {
@@ -1918,7 +1918,7 @@
   "Mondelez": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 61,
    "matched": 0
   },
   "MongoDB": {
@@ -1975,7 +1975,7 @@
   "NVIDIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 381,
+   "fetched": 382,
    "matched": 0,
    "too_senior": 4
   },
@@ -2036,7 +2036,7 @@
   "Nike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 80,
+   "fetched": 77,
    "matched": 0,
    "too_senior": 10
   },
@@ -2068,7 +2068,7 @@
   "Novartis": {
    "ats": "workday",
    "ok": true,
-   "fetched": 93,
+   "fetched": 92,
    "matched": 0
   },
   "Nubank": {
@@ -2170,7 +2170,7 @@
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 135,
    "matched": 0
   },
   "PagerDuty": {
@@ -2224,7 +2224,7 @@
   "Pfizer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 71,
+   "fetched": 69,
    "matched": 0
   },
   "Phantom": {
@@ -2237,7 +2237,7 @@
   "Philips": {
    "ats": "workday",
    "ok": true,
-   "fetched": 122,
+   "fetched": 121,
    "matched": 0
   },
   "Pinecone": {
@@ -2371,7 +2371,7 @@
   "RTX": {
    "ats": "workday",
    "ok": true,
-   "fetched": 219,
+   "fetched": 217,
    "matched": 0
   },
   "Railway": {
@@ -2473,7 +2473,7 @@
   "Rockwell Automation": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 135,
    "matched": 0
   },
   "Rolls-Royce": {
@@ -2523,7 +2523,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 242,
+   "fetched": 243,
    "matched": 0
   },
   "Salesloft": {
@@ -2547,7 +2547,7 @@
   "Samsung": {
    "ats": "workday",
    "ok": true,
-   "fetched": 133,
+   "fetched": 132,
    "matched": 0
   },
   "Sanity": {
@@ -2559,7 +2559,7 @@
   "Sanofi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "matched": 0
   },
   "Sarvam AI": {
@@ -2601,7 +2601,7 @@
   "Shell": {
    "ats": "workday",
    "ok": true,
-   "fetched": 12,
+   "fetched": 11,
    "matched": 0
   },
   "Sierra": {
@@ -2827,7 +2827,7 @@
   "T-Mobile": {
    "ats": "workday",
    "ok": true,
-   "fetched": 131,
+   "fetched": 129,
    "matched": 0
   },
   "TD Bank": {
@@ -2955,7 +2955,7 @@
   "Trimble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 114,
    "matched": 0
   },
   "Truecaller": {
@@ -2967,7 +2967,7 @@
   "Truist": {
    "ats": "workday",
    "ok": true,
-   "fetched": 127,
+   "fetched": 125,
    "matched": 0
   },
   "Turing": {
@@ -3003,7 +3003,7 @@
   "US Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 107,
+   "fetched": 106,
    "matched": 1
   },
   "Ubisoft": {
@@ -3033,7 +3033,7 @@
   "Unilever": {
    "ats": "workday",
    "ok": true,
-   "fetched": 14,
+   "fetched": 12,
    "matched": 0
   },
   "Uniswap Labs": {
@@ -3099,7 +3099,7 @@
   "Verizon": {
    "ats": "workday",
    "ok": true,
-   "fetched": 35,
+   "fetched": 31,
    "matched": 0
   },
   "Visa": {
@@ -3153,7 +3153,7 @@
   "Wells Fargo": {
    "ats": "workday",
    "ok": true,
-   "fetched": 85,
+   "fetched": 81,
    "matched": 0
   },
   "Whoop": {
@@ -3189,7 +3189,7 @@
   "Wolters Kluwer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 136,
    "matched": 0,
    "too_senior": 6
   },
@@ -3324,9 +3324,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 64,
-   "matched": 3,
-   "too_senior": 3
+   "fetched": 36,
+   "matched": 1
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3336,10 +3335,8 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": true,
-   "fetched": 58,
-   "matched": 9,
-   "too_senior": 7
+   "ok": false,
+   "error": "blocked: response status code 429 (blocked: use a proxy)"
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3400,6 +3397,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010364508726",
+   "company": "Zenelec power systems pvt ltd",
+   "title": "Software Developer",
+   "location": "Chennai, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364508726",
+   "source": "glassdoor",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T02:15:38+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "telegram:dot_aware/15472",
    "company": "@dot_aware",
@@ -5407,23 +5421,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:barclays:JR-0000130923",
-   "company": "Barclays",
-   "title": "Software Engineer - AI",
-   "location": "Pune, Gera Commerzone SEZ",
-   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---AI_JR-0000130923",
-   "source": "workday",
-   "posted_at": "2026-12-23",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-23T05:33:23+00:00",
-   "group": "Barclays",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:accenture:ATCI-5991630-S2080077",
    "company": "Accenture",
    "title": "Custom Software Engineer",
@@ -6614,23 +6611,6 @@
    "exp_source": "range"
   },
   {
-   "uid": "workday:geaerospace:R5044838",
-   "company": "GE Aerospace",
-   "title": "Software Engineer",
-   "location": "Bengaluru",
-   "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Bengaluru/Software-Engineer_R5044838",
-   "source": "workday",
-   "posted_at": "2026-12-20",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GE Aerospace",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:pg:R000162563",
    "company": "Procter & Gamble",
    "title": "IT Software Engineer– WMS PrIME E2E Configuration Solution Expert",
@@ -7073,23 +7053,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "workday:gehc:R4049729",
-   "company": "GE HealthCare",
-   "title": "Software Engineer",
-   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4049729-1",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "GE HealthCare",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_source": "text"
-  },
-  {
    "uid": "workday:accenture:R00240664",
    "company": "Accenture",
    "title": "Software Engineer",
@@ -7190,6 +7153,23 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
+  },
+  {
+   "uid": "workday:gehc:R4049729",
+   "company": "GE HealthCare",
+   "title": "Software Engineer",
+   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Engineer_R4049729-1",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "GE HealthCare",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
   },
   {
    "uid": "workday:kla:2643047",
