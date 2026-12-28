@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T11:21:07+00:00",
- "count": 290,
+ "updated_at": "2026-12-28T12:22:10+00:00",
+ "count": 291,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3359,14 +3359,14 @@
    "ats": "telegram",
    "ok": true,
    "fetched": 5,
-   "matched": 4
+   "matched": 3
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 3,
-   "matched": 1,
-   "too_senior": 1
+   "fetched": 18,
+   "matched": 4,
+   "too_senior": 3
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
@@ -3377,7 +3377,7 @@
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 12,
+   "fetched": 10,
    "matched": 2
   },
   "posts:telegram:jobs_and_internships_updates": {
@@ -3400,6 +3400,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:dot_aware/15484",
+   "company": "TeamViewer",
+   "title": "Software Engineer",
+   "location": "",
+   "url": "https://careers.teamviewer.com/jobs/8497054-software-engineer",
+   "source": "telegram",
+   "posted_at": "2026-12-28T09:15:20+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-28T12:22:10+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15484",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
   {
    "uid": "greenhouse:jfrog:8512731",
    "company": "JFrog",
