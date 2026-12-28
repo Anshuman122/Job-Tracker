@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T15:48:34+00:00",
- "count": 300,
+ "updated_at": "2026-12-28T16:35:12+00:00",
+ "count": 303,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3332,9 +3332,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 52,
-   "matched": 1,
-   "too_senior": 2
+   "fetched": 94,
+   "matched": 5,
+   "too_senior": 8
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3344,9 +3344,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 62,
-   "matched": 2,
-   "too_senior": 6
+   "fetched": 86,
+   "matched": 1,
+   "too_senior": 8
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3400,6 +3400,108 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-ed80b344e5bef4e7",
+   "company": "Userflow",
+   "title": "Software Engineer",
+   "location": "TN, India",
+   "url": "https://join.com/companies/userflowcom/17078336-software-engineer?pid=a13795120131dbe48464",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-7b04f3a99efcefdd",
+   "company": "TechAurus",
+   "title": "Software Developer",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=7b04f3a99efcefdd",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-50932fc34cd25149",
+   "company": "Vrik Pharma",
+   "title": "Junior Software Developer",
+   "location": "GJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=50932fc34cd25149",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-214ae78add1de9dc",
+   "company": "Micro integrated semiconductor service pvt ltd",
+   "title": "Backend Developer",
+   "location": "MH, India",
+   "url": "https://in.indeed.com/viewjob?jk=214ae78add1de9dc",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-3790588d6e9ec6c9",
+   "company": "Stylish Ladies Tailoring",
+   "title": "AI SOFTWARE ENGINEER & WEBSITE DEVELOPER",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=3790588d6e9ec6c9",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-281226020554",
+   "company": "Ravirajsinh Dhirajsinh Parmar",
+   "title": "AI Software Developer",
+   "location": "Rajkot, India",
+   "url": "https://www.naukri.com/job-listings-ai-software-developer-ravirajsinh-dhirajsinh-parmar-rajkot-0-to-3-years-281226020554",
+   "source": "naukri",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 3.0,
+   "exp_source": "range"
+  },
   {
    "uid": "workday:rockwellautomation:R26-7483",
    "company": "Rockwell Automation",
@@ -3457,23 +3559,6 @@
    "title": "Software Engineer",
    "location": "Bengaluru, India",
    "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364781857",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T15:36:14+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010364857213",
-   "company": "Userflow",
-   "title": "Software Engineer",
-   "location": "Coimbatore, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364857213",
    "source": "glassdoor",
    "posted_at": "2026-12-28",
    "remote": false,
@@ -3554,23 +3639,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010364774494",
-   "company": "TechAurus",
-   "title": "Software Developer",
-   "location": "Calicut, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364774494",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T15:36:14+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "glassdoor:gd-1010364840267",
    "company": "Global Dynamic Talent Solution",
    "title": "Jr. Software Developer",
@@ -3586,23 +3654,6 @@
    "exp_min": 0,
    "exp_max": 2,
    "exp_source": "title"
-  },
-  {
-   "uid": "glassdoor:gd-1010364767829",
-   "company": "Micro integrated semiconductor service pvt ltd",
-   "title": "Backend Developer",
-   "location": "India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364767829",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T15:36:14+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "telegram:dot_aware/15484",
