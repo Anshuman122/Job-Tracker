@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T02:27:50+00:00",
- "count": 278,
+ "updated_at": "2026-12-28T05:02:18+00:00",
+ "count": 285,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3324,8 +3324,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 36,
-   "matched": 1
+   "fetched": 43,
+   "matched": 3
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3335,8 +3335,10 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": false,
-   "error": "blocked: response status code 429 (blocked: use a proxy)"
+   "ok": true,
+   "fetched": 30,
+   "matched": 5,
+   "too_senior": 1
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3397,6 +3399,125 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010364543507",
+   "company": "DataCabinet (San Francisco, United States)",
+   "title": "Backend Developer",
+   "location": "",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364543507",
+   "source": "glassdoor",
+   "posted_at": "2026-12-28",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010364587570",
+   "company": "JFrog",
+   "title": "Software Engineer (Java/Go)",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364587570",
+   "source": "glassdoor",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4504758199",
+   "company": "CXO Inc",
+   "title": "Software Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4504758199",
+   "source": "linkedin",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4504761159",
+   "company": "RiVirtual India",
+   "title": "Software Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4504761159",
+   "source": "linkedin",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4465309211",
+   "company": "QAD",
+   "title": "Software Engineer, Full Stack (Python & Golang backend + Frontend) - PUNE",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "url": "https://www.linkedin.com/jobs/view/4465309211",
+   "source": "linkedin",
+   "posted_at": "2026-12-27",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4489814055",
+   "company": "GE Vernova",
+   "title": "Software Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://www.linkedin.com/jobs/view/4489814055",
+   "source": "linkedin",
+   "posted_at": "2026-12-27",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4453452571",
+   "company": "SEEBURGER",
+   "title": "Software Developer - AI Orchestration (all genders) - Chennai",
+   "location": "Greater Chennai Area",
+   "url": "https://www.linkedin.com/jobs/view/4453452571",
+   "source": "linkedin",
+   "posted_at": "2026-12-27",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T05:02:18+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "glassdoor:gd-1010364508726",
    "company": "Zenelec power systems pvt ltd",
