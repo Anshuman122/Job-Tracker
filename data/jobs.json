@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T05:02:18+00:00",
- "count": 285,
+ "updated_at": "2026-12-28T06:08:26+00:00",
+ "count": 287,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3330,8 +3330,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 47,
-   "matched": 4
+   "fetched": 52,
+   "matched": 1,
+   "too_senior": 2
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3343,9 +3344,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 69,
-   "matched": 0,
-   "too_senior": 1
+   "fetched": 62,
+   "matched": 2,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3400,6 +3401,57 @@
  },
  "jobs": [
   {
+   "uid": "indeed:in-6079e1099d328a7d",
+   "company": "JFrog",
+   "title": "Software Engineer (Java/Go)",
+   "location": "KA, India",
+   "url": "https://grnh.se/m3pgeggx1us",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T06:08:26+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "naukri:nk-241126016236",
+   "company": "Tvm Infotech",
+   "title": "Software Engineer ( Fresher)",
+   "location": "Chennai, India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-fresher-tvm-infotech-chennai-0-to-1-years-241126016236",
+   "source": "naukri",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T06:08:26+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-281226005629",
+   "company": "Nxtwave Disruptive Technologies",
+   "title": "Junior Software Engineer",
+   "location": "Ahmedabad, India",
+   "url": "https://www.naukri.com/job-listings-junior-software-engineer-nxtwave-disruptive-technologies-ahmedabad-0-to-1-years-281226005629",
+   "source": "naukri",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T06:08:26+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "range"
+  },
+  {
    "uid": "glassdoor:gd-1010364543507",
    "company": "DataCabinet (San Francisco, United States)",
    "title": "Backend Developer",
@@ -3408,23 +3460,6 @@
    "source": "glassdoor",
    "posted_at": "2026-12-28",
    "remote": true,
-   "department": null,
-   "first_seen": "2026-12-28T05:02:18+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010364587570",
-   "company": "JFrog",
-   "title": "Software Engineer (Java/Go)",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364587570",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
    "department": null,
    "first_seen": "2026-12-28T05:02:18+00:00",
    "group": "portal:glassdoor",
