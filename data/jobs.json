@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T01:47:56+00:00",
+ "updated_at": "2026-12-29T03:36:12+00:00",
  "count": 312,
  "companies": {
   "100ms": {
@@ -3324,8 +3324,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 100,
-   "matched": 14,
+   "fetched": 98,
+   "matched": 13,
    "too_senior": 2
   },
   "portal:indeed": {
@@ -3337,10 +3337,8 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": true,
-   "fetched": 30,
-   "matched": 3,
-   "too_senior": 5
+   "ok": false,
+   "error": "blocked: response status code 429 (blocked: use a proxy)"
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3521,23 +3519,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010365073465",
-   "company": "Kyndryl",
-   "title": "Embedded Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365073465",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T23:32:29+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "glassdoor:gd-1010364906795",
    "company": "Thomson Reuters",
    "title": "Software Engineer, BI Platform",
@@ -3560,6 +3541,23 @@
    "title": "Backend Engineer (Java)",
    "location": "Bengaluru, India",
    "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364785313",
+   "source": "glassdoor",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T23:32:29+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010365073465",
+   "company": "Kyndryl",
+   "title": "Embedded Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365073465",
    "source": "glassdoor",
    "posted_at": "2026-12-28",
    "remote": false,
