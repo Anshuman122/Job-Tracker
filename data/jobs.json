@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T12:14:00+00:00",
- "count": 316,
+ "updated_at": "2026-12-29T13:55:31+00:00",
+ "count": 317,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3349,7 +3349,7 @@
   "posts:hackernews": {
    "ats": "hackernews",
    "ok": true,
-   "fetched": 198,
+   "fetched": 197,
    "matched": 4,
    "too_senior": 1
   },
@@ -3357,14 +3357,14 @@
    "ats": "telegram",
    "ok": true,
    "fetched": 5,
-   "matched": 3
+   "matched": 4
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "matched": 4,
-   "too_senior": 3
+   "too_senior": 2
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
@@ -3375,13 +3375,13 @@
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 10,
-   "matched": 2
+   "fetched": 8,
+   "matched": 1
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 15,
+   "fetched": 14,
    "matched": 2
   },
   "posts:telegram:offcampus_phodenge": {
@@ -3398,6 +3398,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:dot_aware/15474",
+   "company": "JFrog",
+   "title": "Software Engineer (Java/Go)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4505550136",
+   "source": "telegram",
+   "posted_at": "2026-12-28T09:14:23+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-29T13:55:31+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15474",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-7d288e17c5d3126d",
    "company": "Twopir Consulting Pvt. Ltd",
