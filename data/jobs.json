@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:36:34+00:00",
+ "updated_at": "2026-12-29T01:47:56+00:00",
  "count": 312,
  "companies": {
   "100ms": {
@@ -3332,8 +3332,8 @@
    "ats": "portal",
    "ok": true,
    "fetched": 94,
-   "matched": 5,
-   "too_senior": 8
+   "matched": 4,
+   "too_senior": 7
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3345,9 +3345,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 86,
+   "fetched": 92,
    "matched": 1,
-   "too_senior": 8
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3401,6 +3401,40 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-c6ddeb8bd0834890",
+   "company": "WalkingTree Technologies",
+   "title": "Software Developer",
+   "location": "TS, India",
+   "url": "https://in.indeed.com/viewjob?jk=c6ddeb8bd0834890",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T01:47:56+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-1b54a8744281bed9",
+   "company": "Kyndryl",
+   "title": "FS Backend Java Software Engineer",
+   "location": "KA, India",
+   "url": "https://kyndryl.avature.net/careersmarketplace/JobDetail/FS-Backend-Java-Software-Engineer/16572?qtvc=0f91c8e2843d804f7636dab607d2d5d8b13c4a1175ff57dee40fb1ca8d26972e",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T01:47:56+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "linkedin:li-4496454637",
    "company": "HARMAN India",
@@ -3521,23 +3555,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010364787578",
-   "company": "WalkingTree Technologies",
-   "title": "Software Developer",
-   "location": "Hyderābād, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364787578",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T23:32:29+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "glassdoor:gd-1010364785313",
    "company": "JFrog",
    "title": "Backend Engineer (Java)",
@@ -3553,57 +3570,6 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010365095759",
-   "company": "Kyndryl",
-   "title": "FS Backend Java Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365095759",
-   "source": "glassdoor",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T23:32:29+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-ed80b344e5bef4e7",
-   "company": "Userflow",
-   "title": "Software Engineer",
-   "location": "TN, India",
-   "url": "https://join.com/companies/userflowcom/17078336-software-engineer?pid=a13795120131dbe48464",
-   "source": "indeed",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T16:35:11+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-7b04f3a99efcefdd",
-   "company": "TechAurus",
-   "title": "Software Developer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=7b04f3a99efcefdd",
-   "source": "indeed",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T16:35:11+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 1.0,
-   "exp_source": "text"
   },
   {
    "uid": "indeed:in-50932fc34cd25149",
@@ -3640,23 +3606,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-3790588d6e9ec6c9",
-   "company": "Stylish Ladies Tailoring",
-   "title": "AI SOFTWARE ENGINEER & WEBSITE DEVELOPER",
-   "location": "TN, India",
-   "url": "https://in.indeed.com/viewjob?jk=3790588d6e9ec6c9",
-   "source": "indeed",
-   "posted_at": "2026-12-28",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-28T16:35:11+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
    "uid": "naukri:nk-281226020554",
    "company": "Ravirajsinh Dhirajsinh Parmar",
    "title": "AI Software Developer",
@@ -3672,6 +3621,57 @@
    "exp_min": 0.0,
    "exp_max": 3.0,
    "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-ed80b344e5bef4e7",
+   "company": "Userflow",
+   "title": "Software Engineer",
+   "location": "TN, India",
+   "url": "https://join.com/companies/userflowcom/17078336-software-engineer?pid=a13795120131dbe48464",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-7b04f3a99efcefdd",
+   "company": "TechAurus",
+   "title": "Software Developer",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=7b04f3a99efcefdd",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-3790588d6e9ec6c9",
+   "company": "Stylish Ladies Tailoring",
+   "title": "AI SOFTWARE ENGINEER & WEBSITE DEVELOPER",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=3790588d6e9ec6c9",
+   "source": "indeed",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-28T16:35:11+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
   },
   {
    "uid": "workday:rockwellautomation:R26-7483",
