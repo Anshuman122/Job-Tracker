@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T19:58:41+00:00",
- "count": 324,
+ "updated_at": "2026-12-29T23:29:39+00:00",
+ "count": 325,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3330,9 +3330,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 107,
-   "matched": 10,
-   "too_senior": 12
+   "fetched": 97,
+   "matched": 7,
+   "too_senior": 11
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3342,7 +3342,7 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 79,
+   "fetched": 80,
    "matched": 1,
    "too_senior": 1
   },
@@ -3399,37 +3399,20 @@
  },
  "jobs": [
   {
-   "uid": "indeed:in-efa7ba361becdac5",
-   "company": "Grace Renewable Energy",
+   "uid": "indeed:in-837809a1c11b0a66",
+   "company": "Freshers",
    "title": "Software Engineer",
-   "location": "Remote, India",
-   "url": "https://in.indeed.com/viewjob?jk=efa7ba361becdac5",
-   "source": "indeed",
-   "posted_at": "2026-12-29",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-29T17:55:46+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-f9a0763ea4a6c02d",
-   "company": "Consulting Serivces",
-   "title": "Associate Software Engineer",
-   "location": "TS, India",
-   "url": "https://in.indeed.com/viewjob?jk=f9a0763ea4a6c02d",
+   "location": "RJ, India",
+   "url": "https://in.indeed.com/viewjob?jk=837809a1c11b0a66",
    "source": "indeed",
    "posted_at": "2026-12-29",
    "remote": false,
    "department": null,
-   "first_seen": "2026-12-29T17:55:46+00:00",
+   "first_seen": "2026-12-29T23:29:39+00:00",
    "group": "portal:indeed",
    "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 5.0,
+   "exp_min": 0,
+   "exp_max": 1,
    "exp_source": "text"
   },
   {
@@ -3450,21 +3433,21 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-f8566a83d59a3557",
-   "company": "Global Savian Consulting Private Limited",
-   "title": "Software Engineer Trainee",
-   "location": "UP, India",
-   "url": "https://in.indeed.com/viewjob?jk=f8566a83d59a3557",
+   "uid": "indeed:in-efa7ba361becdac5",
+   "company": "Grace Renewable Energy",
+   "title": "Software Engineer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=efa7ba361becdac5",
    "source": "indeed",
    "posted_at": "2026-12-29",
-   "remote": false,
+   "remote": true,
    "department": null,
    "first_seen": "2026-12-29T17:55:46+00:00",
    "group": "portal:indeed",
    "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 1.0,
-   "exp_source": "text"
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-7a1ea6af52bcc8aa",
@@ -3518,23 +3501,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "indeed:in-2fd040c2e2e2f5d7",
-   "company": "Quest Innovative solutions Pvt ltd Kochi",
-   "title": "Junior Software Engineer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=2fd040c2e2e2f5d7",
-   "source": "indeed",
-   "posted_at": "2026-12-29",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-29T17:55:46+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 3.0,
-   "exp_source": "text"
-  },
-  {
    "uid": "naukri:nk-291226503561",
    "company": "Taphubs",
    "title": "Backend Developer",
@@ -3550,6 +3516,57 @@
    "exp_min": 1.0,
    "exp_max": 2.0,
    "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-f9a0763ea4a6c02d",
+   "company": "Consulting Serivces",
+   "title": "Associate Software Engineer",
+   "location": "TS, India",
+   "url": "https://in.indeed.com/viewjob?jk=f9a0763ea4a6c02d",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T17:55:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 5.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-f8566a83d59a3557",
+   "company": "Global Savian Consulting Private Limited",
+   "title": "Software Engineer Trainee",
+   "location": "UP, India",
+   "url": "https://in.indeed.com/viewjob?jk=f8566a83d59a3557",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T17:55:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 1.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-2fd040c2e2e2f5d7",
+   "company": "Quest Innovative solutions Pvt ltd Kochi",
+   "title": "Junior Software Engineer",
+   "location": "KL, India",
+   "url": "https://in.indeed.com/viewjob?jk=2fd040c2e2e2f5d7",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T17:55:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
   },
   {
    "uid": "telegram:dot_aware/15474",
