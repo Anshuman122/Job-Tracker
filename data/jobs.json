@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T23:44:50+00:00",
- "count": 309,
+ "updated_at": "2026-12-29T00:36:34+00:00",
+ "count": 312,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3324,7 +3324,7 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 101,
+   "fetched": 100,
    "matched": 14,
    "too_senior": 2
   },
@@ -3337,8 +3337,10 @@
   },
   "portal:linkedin": {
    "ats": "portal",
-   "ok": false,
-   "error": "blocked: response status code 429 (blocked: use a proxy)"
+   "ok": true,
+   "fetched": 30,
+   "matched": 3,
+   "too_senior": 5
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3400,6 +3402,57 @@
  },
  "jobs": [
   {
+   "uid": "linkedin:li-4496454637",
+   "company": "HARMAN India",
+   "title": "Software Engineer- Dot Net Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4496454637",
+   "source": "linkedin",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T00:36:34+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4496456554",
+   "company": "HARMAN India",
+   "title": "Software Engineer - Python Developer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4496456554",
+   "source": "linkedin",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T00:36:34+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "linkedin:li-4504794788",
+   "company": "IDSign app",
+   "title": "Java Software Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.linkedin.com/jobs/view/4504794788",
+   "source": "linkedin",
+   "posted_at": "2026-12-28",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T00:36:34+00:00",
+   "group": "portal:linkedin",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "workday:thomsonreuters:Mexico City",
    "company": "Thomson Reuters",
    "title": "Contact Center Software Engineer",
@@ -3434,11 +3487,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010364906795",
-   "company": "Thomson Reuters",
-   "title": "Software Engineer, BI Platform",
+   "uid": "glassdoor:gd-1010365073465",
+   "company": "Kyndryl",
+   "title": "Embedded Software Engineer",
    "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364906795",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365073465",
    "source": "glassdoor",
    "posted_at": "2026-12-28",
    "remote": false,
@@ -3451,11 +3504,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010365073465",
-   "company": "Kyndryl",
-   "title": "Embedded Software Engineer",
+   "uid": "glassdoor:gd-1010364906795",
+   "company": "Thomson Reuters",
+   "title": "Software Engineer, BI Platform",
    "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365073465",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010364906795",
    "source": "glassdoor",
    "posted_at": "2026-12-28",
    "remote": false,
