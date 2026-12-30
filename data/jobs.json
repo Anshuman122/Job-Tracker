@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T07:55:53+00:00",
- "count": 349,
+ "updated_at": "2026-12-30T09:52:05+00:00",
+ "count": 353,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -87,7 +87,7 @@
   "Agilent": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 111,
    "matched": 0
   },
   "Agility Robotics": {
@@ -245,7 +245,7 @@
   "Applied Materials": {
    "ats": "workday",
    "ok": true,
-   "fetched": 142,
+   "fetched": 141,
    "matched": 0,
    "too_senior": 5
   },
@@ -326,7 +326,7 @@
   "BD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "matched": 0
   },
   "BMO": {
@@ -417,7 +417,7 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 115,
    "matched": 0
   },
   "Bolna": {
@@ -520,7 +520,7 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 134,
+   "fetched": 133,
    "matched": 0
   },
   "Cadence": {
@@ -662,7 +662,7 @@
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 289,
+   "fetched": 290,
    "matched": 0,
    "too_senior": 8
   },
@@ -795,7 +795,7 @@
   "CrowdStrike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 179,
+   "fetched": 183,
    "matched": 0
   },
   "Crusoe": {
@@ -1026,7 +1026,7 @@
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "matched": 0
   },
   "Experian": {
@@ -1165,7 +1165,7 @@
   "GE Aerospace": {
    "ats": "workday",
    "ok": true,
-   "fetched": 105,
+   "fetched": 106,
    "matched": 0
   },
   "GE HealthCare": {
@@ -1178,7 +1178,7 @@
   "GE Vernova": {
    "ats": "workday",
    "ok": true,
-   "fetched": 192,
+   "fetched": 191,
    "matched": 0,
    "too_senior": 3
   },
@@ -1191,7 +1191,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 98,
+   "fetched": 102,
    "matched": 0
   },
   "Gainsight": {
@@ -1319,7 +1319,7 @@
   "HPE (Hewlett Packard Enterprise)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 259,
+   "fetched": 260,
    "matched": 2,
    "too_senior": 21
   },
@@ -1508,7 +1508,7 @@
   "Jabil": {
    "ats": "workday",
    "ok": true,
-   "fetched": 177,
+   "fetched": 176,
    "matched": 0
   },
   "Johnson & Johnson": {
@@ -1725,7 +1725,7 @@
   "London Stock Exchange Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 190,
+   "fetched": 191,
    "matched": 1
   },
   "Loop Health": {
@@ -1737,7 +1737,7 @@
   "Lowe's": {
    "ats": "workday",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "matched": 0
   },
   "Lucid Software": {
@@ -1773,7 +1773,7 @@
   "MSD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 96,
+   "fetched": 97,
    "matched": 0
   },
   "MUFG": {
@@ -1842,7 +1842,7 @@
   "Medtronic": {
    "ats": "workday",
    "ok": true,
-   "fetched": 113,
+   "fetched": 112,
    "matched": 0
   },
   "Meesho": {
@@ -1940,7 +1940,7 @@
   "Morgan Stanley": {
    "ats": "workday",
    "ok": true,
-   "fetched": 127,
+   "fetched": 128,
    "matched": 0
   },
   "Motorola Solutions": {
@@ -2167,7 +2167,7 @@
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 135,
+   "fetched": 133,
    "matched": 0
   },
   "PagerDuty": {
@@ -2185,8 +2185,8 @@
   "PayPal": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
-   "matched": 3
+   "fetched": 126,
+   "matched": 5
   },
   "Payoneer": {
    "ats": "greenhouse",
@@ -2312,7 +2312,7 @@
   "Procter & Gamble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 97,
+   "fetched": 95,
    "matched": 1,
    "too_senior": 1
   },
@@ -2501,7 +2501,7 @@
   "SS&C": {
    "ats": "workday",
    "ok": true,
-   "fetched": 117,
+   "fetched": 116,
    "matched": 1
   },
   "Sabre": {
@@ -2520,8 +2520,9 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 242,
-   "matched": 0
+   "fetched": 246,
+   "matched": 0,
+   "too_senior": 1
   },
   "Salesloft": {
    "ats": "greenhouse",
@@ -2792,7 +2793,7 @@
   "Sun Life": {
    "ats": "workday",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "matched": 0
   },
   "Supabase": {
@@ -2892,7 +2893,7 @@
    "ats": "workday",
    "ok": true,
    "fetched": 52,
-   "matched": 2,
+   "matched": 1,
    "too_senior": 2
   },
   "Tines": {
@@ -3043,7 +3044,7 @@
   "Unisys": {
    "ats": "workday",
    "ok": true,
-   "fetched": 127,
+   "fetched": 124,
    "matched": 0
   },
   "Unstructured": {
@@ -3317,13 +3318,13 @@
    "ok": true,
    "fetched": 118,
    "matched": 0,
-   "too_senior": 5
+   "too_senior": 4
   },
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 98,
-   "matched": 23,
+   "fetched": 99,
+   "matched": 20,
    "too_senior": 4
   },
   "portal:indeed": {
@@ -3337,8 +3338,8 @@
    "ats": "portal",
    "ok": true,
    "fetched": 30,
-   "matched": 3,
-   "too_senior": 6
+   "matched": 2,
+   "too_senior": 5
   },
   "portal:naukri": {
    "ats": "portal",
@@ -3399,6 +3400,91 @@
   }
  },
  "jobs": [
+  {
+   "uid": "workday:paypal:R0138466",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
+   "source": "workday",
+   "posted_at": "2026-12-30",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-30T09:52:05+00:00",
+   "group": "PayPal",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "workday:paypal:R0139728",
+   "company": "PayPal",
+   "title": "Software Engineer - Fullstack",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer---Fullstack_R0139728",
+   "source": "workday",
+   "posted_at": "2026-12-30",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-30T09:52:05+00:00",
+   "group": "PayPal",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "glassdoor:gd-1010365714240",
+   "company": "Pitney Bowes India Pvt. Ltd.",
+   "title": "Software Engineer",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365714240",
+   "source": "glassdoor",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T09:39:38+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010366132225",
+   "company": "ADP Softech",
+   "title": "SFCC Backend Developer Consultant",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366132225",
+   "source": "glassdoor",
+   "posted_at": "2026-12-30",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-30T09:39:38+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010365845756",
+   "company": "Infor",
+   "title": "Software Engineer",
+   "location": "Hyderābād, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010365845756",
+   "source": "glassdoor",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T09:39:38+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "greenhouse:nice:5089523101",
    "company": "NICE",
@@ -3536,23 +3622,6 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010366123979",
-   "company": "Akhira Services Pvt Ltd",
-   "title": "Associate Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366123979",
-   "source": "glassdoor",
-   "posted_at": "2026-12-30",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-30T06:36:38+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
    "uid": "glassdoor:gd-1010365977879",
    "company": "Astra, Inc.",
    "title": "Backend Engineer",
@@ -3578,23 +3647,6 @@
    "source": "glassdoor",
    "posted_at": "2026-12-30",
    "remote": false,
-   "department": null,
-   "first_seen": "2026-12-30T06:36:38+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010366121131",
-   "company": "Cito Techno",
-   "title": "Salesforce Commerce Cloud (SFCC) Backend Developer",
-   "location": "",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366121131",
-   "source": "glassdoor",
-   "posted_at": "2026-12-30",
-   "remote": true,
    "department": null,
    "first_seen": "2026-12-30T06:36:38+00:00",
    "group": "portal:glassdoor",
@@ -3672,6 +3724,40 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "glassdoor:gd-1010366121131",
+   "company": "Cito Techno",
+   "title": "Salesforce Commerce Cloud (SFCC) Backend Developer",
+   "location": "",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366121131",
+   "source": "glassdoor",
+   "posted_at": "2026-12-30",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-30T06:36:38+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010366123979",
+   "company": "Akhira Services Pvt Ltd",
+   "title": "Associate Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366123979",
+   "source": "glassdoor",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T06:36:38+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
    "uid": "glassdoor:gd-1010365714241",
    "company": "Pitney Bowes India Pvt. Ltd.",
    "title": "Software Engineer",
@@ -3723,11 +3809,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "linkedin:li-4505063433",
-   "company": "Pilgrim",
-   "title": "Software Developer",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://www.linkedin.com/jobs/view/4505063433",
+   "uid": "linkedin:li-4506237374",
+   "company": "Moutups",
+   "title": "Backend Developer (Python DRF)",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://www.linkedin.com/jobs/view/4506237374",
    "source": "linkedin",
    "posted_at": "2026-12-29",
    "remote": false,
@@ -3740,11 +3826,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "linkedin:li-4506237374",
-   "company": "Moutups",
-   "title": "Backend Developer (Python DRF)",
-   "location": "Gurugram, Haryana, India",
-   "url": "https://www.linkedin.com/jobs/view/4506237374",
+   "uid": "linkedin:li-4505063433",
+   "company": "Pilgrim",
+   "title": "Software Developer",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://www.linkedin.com/jobs/view/4505063433",
    "source": "linkedin",
    "posted_at": "2026-12-29",
    "remote": false,
@@ -5421,23 +5507,6 @@
    "exp_min": 0,
    "exp_max": 1,
    "exp_source": "text"
-  },
-  {
-   "uid": "workday:thomsonreuters:Pyrmont",
-   "company": "Thomson Reuters",
-   "title": "Software Engineer, Legislation (1 Year Contrct)",
-   "location": "",
-   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Australia-Pyrmont-New-South-Wales/Software-Engineer--Legislation--1-Year-Contrct-_JREQ204282",
-   "source": "workday",
-   "posted_at": "2026-12-09",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-25T06:48:34+00:00",
-   "group": "Thomson Reuters",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "glassdoor:gd-1010362961152",
