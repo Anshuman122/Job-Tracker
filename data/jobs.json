@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T23:29:39+00:00",
- "count": 325,
+ "updated_at": "2026-12-30T06:06:07+00:00",
+ "count": 328,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3330,9 +3330,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 97,
-   "matched": 7,
-   "too_senior": 11
+   "fetched": 93,
+   "matched": 8,
+   "too_senior": 14
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3342,9 +3342,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 80,
-   "matched": 1,
-   "too_senior": 1
+   "fetched": 83,
+   "matched": 2,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3399,6 +3399,57 @@
  },
  "jobs": [
   {
+   "uid": "indeed:in-840e394a6dce88c2",
+   "company": "TestRight Nanosystems Private Limited",
+   "title": "Junior Software Developer",
+   "location": "UP, India",
+   "url": "https://in.indeed.com/viewjob?jk=840e394a6dce88c2",
+   "source": "indeed",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T06:06:07+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-301226010930",
+   "company": "Msquare Professionals",
+   "title": "Software Developer Trainee",
+   "location": "Gurugram(Sector 15), India",
+   "url": "https://www.naukri.com/job-listings-software-developer-trainee-msquare-professionals-gurugram-0-to-2-years-301226010930",
+   "source": "naukri",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T06:06:07+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-fcb8fc04cf4a9bf1",
+   "company": "Clann Staffing",
+   "title": "java backend developer",
+   "location": "TN, India",
+   "url": "https://clannstaffing.hiresome.ai/apply_form/java-backend-developer-6b337a36c724ed49aa12ba63",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T06:06:07+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "indeed:in-837809a1c11b0a66",
    "company": "Freshers",
    "title": "Software Engineer",
@@ -3433,23 +3484,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-efa7ba361becdac5",
-   "company": "Grace Renewable Energy",
-   "title": "Software Engineer",
-   "location": "Remote, India",
-   "url": "https://in.indeed.com/viewjob?jk=efa7ba361becdac5",
-   "source": "indeed",
-   "posted_at": "2026-12-29",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-29T17:55:46+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "indeed:in-7a1ea6af52bcc8aa",
    "company": "iSpider Software Solutions",
    "title": "Software Developer",
@@ -3467,11 +3501,11 @@
    "exp_source": "text"
   },
   {
-   "uid": "indeed:in-c8911ea81c2363fc",
-   "company": "Equifax",
-   "title": "Software Engineer I",
+   "uid": "indeed:in-2fd040c2e2e2f5d7",
+   "company": "Quest Innovative solutions Pvt ltd Kochi",
+   "title": "Junior Software Engineer",
    "location": "KL, India",
-   "url": "https://careers.equifax.com/en/jobs/j00180782/software-engineer-i/",
+   "url": "https://in.indeed.com/viewjob?jk=2fd040c2e2e2f5d7",
    "source": "indeed",
    "posted_at": "2026-12-29",
    "remote": false,
@@ -3479,8 +3513,8 @@
    "first_seen": "2026-12-29T17:55:46+00:00",
    "group": "portal:indeed",
    "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
+   "exp_min": 0.0,
+   "exp_max": 3.0,
    "exp_source": "text"
   },
   {
@@ -3501,6 +3535,23 @@
    "exp_source": "unknown"
   },
   {
+   "uid": "indeed:in-c8911ea81c2363fc",
+   "company": "Equifax",
+   "title": "Software Engineer I",
+   "location": "KL, India",
+   "url": "https://careers.equifax.com/en/jobs/j00180782/software-engineer-i/",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T17:55:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
    "uid": "naukri:nk-291226503561",
    "company": "Taphubs",
    "title": "Backend Developer",
@@ -3516,6 +3567,23 @@
    "exp_min": 1.0,
    "exp_max": 2.0,
    "exp_source": "range"
+  },
+  {
+   "uid": "indeed:in-efa7ba361becdac5",
+   "company": "Grace Renewable Energy",
+   "title": "Software Engineer",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=efa7ba361becdac5",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-29T17:55:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "indeed:in-f9a0763ea4a6c02d",
@@ -3549,23 +3617,6 @@
    "post_url": null,
    "exp_min": 0.0,
    "exp_max": 1.0,
-   "exp_source": "text"
-  },
-  {
-   "uid": "indeed:in-2fd040c2e2e2f5d7",
-   "company": "Quest Innovative solutions Pvt ltd Kochi",
-   "title": "Junior Software Engineer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=2fd040c2e2e2f5d7",
-   "source": "indeed",
-   "posted_at": "2026-12-29",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-29T17:55:46+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 3.0,
    "exp_source": "text"
   },
   {
