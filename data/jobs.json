@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T14:11:57+00:00",
- "count": 354,
+ "updated_at": "2026-12-30T22:00:45+00:00",
+ "count": 358,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3329,9 +3329,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 97,
-   "matched": 7,
-   "too_senior": 16
+   "fetched": 95,
+   "matched": 4,
+   "too_senior": 11
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3341,9 +3341,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 79,
-   "matched": 0,
-   "too_senior": 1
+   "fetched": 81,
+   "matched": 3,
+   "too_senior": 2
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3397,6 +3397,74 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-d7c505166968fbb6",
+   "company": "Cargill",
+   "title": "Software Engineer",
+   "location": "KA, India",
+   "url": "https://careers.cargill.com/en/job/-/-/23251/105213303840",
+   "source": "indeed",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T22:00:45+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-376ee8f7bef87dca",
+   "company": "LeadSense Media India PVT LTD",
+   "title": "Software Developer to BPO",
+   "location": "TN, India",
+   "url": "https://in.indeed.com/viewjob?jk=376ee8f7bef87dca",
+   "source": "indeed",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T22:00:45+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-301226028435",
+   "company": "Kshetrapati Industries",
+   "title": "Software Engineer",
+   "location": "Navi Mumbai, Pune, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-software-engineer-kshetrapati-industries-navi-mumbai-pune-mumbai-all-areas-0-to-0-years-301226028435",
+   "source": "naukri",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T22:00:45+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "range"
+  },
+  {
+   "uid": "naukri:nk-301226027735",
+   "company": "Nxtwave Disruptive Technologies",
+   "title": "SDE Mentor",
+   "location": "Hyderabad, India",
+   "url": "https://www.naukri.com/job-listings-sde-mentor-nxtwave-disruptive-technologies-hyderabad-1-to-3-years-301226027735",
+   "source": "naukri",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T22:00:45+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "range"
+  },
   {
    "uid": "indeed:in-74a7830bf2c6b992",
    "company": "Equifax",
