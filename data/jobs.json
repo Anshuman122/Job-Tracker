@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T12:48:42+00:00",
- "count": 353,
+ "updated_at": "2026-12-30T14:11:57+00:00",
+ "count": 354,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3329,9 +3329,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 93,
-   "matched": 8,
-   "too_senior": 14
+   "fetched": 97,
+   "matched": 7,
+   "too_senior": 16
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3341,9 +3341,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 83,
-   "matched": 2,
-   "too_senior": 6
+   "fetched": 79,
+   "matched": 0,
+   "too_senior": 1
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3397,6 +3397,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-74a7830bf2c6b992",
+   "company": "Equifax",
+   "title": "Software Engineer I",
+   "location": "KL, India",
+   "url": "https://careers.equifax.com/en/jobs/j00180778/software-engineer-i/",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-30T14:11:57+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
   {
    "uid": "glassdoor:gd-1010366188814",
    "company": "Global Education and Training Institute (GETI)",
@@ -3959,6 +3976,23 @@
    "exp_source": "text"
   },
   {
+   "uid": "indeed:in-c8911ea81c2363fc",
+   "company": "Equifax",
+   "title": "Software Engineer I",
+   "location": "KL, India",
+   "url": "https://careers.equifax.com/en/jobs/j00180782/software-engineer-i/",
+   "source": "indeed",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-29T17:55:46+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
    "uid": "indeed:in-37db7600ba86e5f5",
    "company": "Rezifi",
    "title": "Backend Developer Fresher",
@@ -4025,23 +4059,6 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-c8911ea81c2363fc",
-   "company": "Equifax",
-   "title": "Software Engineer I",
-   "location": "KL, India",
-   "url": "https://careers.equifax.com/en/jobs/j00180782/software-engineer-i/",
-   "source": "indeed",
-   "posted_at": "2026-12-29",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-29T17:55:46+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
   },
   {
    "uid": "naukri:nk-291226503561",
