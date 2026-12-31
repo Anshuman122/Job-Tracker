@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T09:48:20+00:00",
- "count": 364,
+ "updated_at": "2026-12-31T12:11:53+00:00",
+ "count": 365,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3328,9 +3328,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 95,
+   "fetched": 89,
    "matched": 4,
-   "too_senior": 11
+   "too_senior": 8
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3340,9 +3340,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 81,
-   "matched": 3,
-   "too_senior": 2
+   "fetched": 86,
+   "matched": 0,
+   "too_senior": 9
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3396,6 +3396,57 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-ee28816b44dc1996",
+   "company": "BuziBrains",
+   "title": "Software Developer SDLC SQL HTML",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=ee28816b44dc1996",
+   "source": "indeed",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T12:11:53+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-bf6d4bbf7011677f",
+   "company": "Constelli",
+   "title": "Application Software Engineer",
+   "location": "TS, India",
+   "url": "https://constelli.keka.com/careers/jobdetails/176036",
+   "source": "indeed",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T12:11:53+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-9afdef193c128052",
+   "company": "Talentica Software India",
+   "title": "Software Engineer – PHP",
+   "location": "MH, India",
+   "url": "https://www.talentica.com/jobdescription/software-engineer-php/",
+   "source": "indeed",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T12:11:53+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
   {
    "uid": "glassdoor:gd-1010366680868",
    "company": "AGORA Technologies LLC SPC",
@@ -3492,23 +3543,6 @@
    "remote": false,
    "department": null,
    "first_seen": "2026-12-31T06:36:08+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010366613008",
-   "company": "BuziBrAIns",
-   "title": "Software Developer SDLC SQL HTML",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366613008",
-   "source": "glassdoor",
-   "posted_at": "2026-12-31",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-31T04:55:06+00:00",
    "group": "portal:glassdoor",
    "post_url": null,
    "exp_min": null,
@@ -6183,23 +6217,6 @@
    "exp_min": null,
    "exp_max": null,
    "exp_source": "unknown"
-  },
-  {
-   "uid": "telegram:techuprise_updates/11375",
-   "company": "Cornerstone",
-   "title": "Associate AI Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11998?c=cornerstone&sq=Associate%20AI%20Engineer&lq=India&pl=ChIJkbeSa_BfYzARphNChaFPjNc&country=in&city=hyderabad&referralToken=3Ca_dG0QUECoxnkOLFcN_A",
-   "source": "telegram",
-   "posted_at": "2026-12-24T09:46:53+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-24T11:55:57+00:00",
-   "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11375",
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
   },
   {
    "uid": "glassdoor:gd-1010362735254",
