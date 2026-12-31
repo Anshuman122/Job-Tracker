@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T08:59:36+00:00",
- "count": 360,
+ "updated_at": "2026-12-31T09:48:20+00:00",
+ "count": 364,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -36,7 +36,7 @@
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 110,
+   "fetched": 109,
    "matched": 0
   },
   "Abbott": {
@@ -55,9 +55,9 @@
   "Accenture": {
    "ats": "workday",
    "ok": true,
-   "fetched": 460,
+   "fetched": 458,
    "matched": 11,
-   "too_senior": 265
+   "too_senior": 266
   },
   "Addepar": {
    "ats": "greenhouse",
@@ -69,7 +69,7 @@
   "Adobe": {
    "ats": "workday",
    "ok": true,
-   "fetched": 125,
+   "fetched": 124,
    "matched": 0
   },
   "Adyen": {
@@ -350,13 +350,13 @@
   "Baker Hughes": {
    "ats": "workday",
    "ok": true,
-   "fetched": 142,
+   "fetched": 143,
    "matched": 0
   },
   "Barclays": {
    "ats": "workday",
    "ok": true,
-   "fetched": 98,
+   "fetched": 100,
    "matched": 3,
    "too_senior": 5
   },
@@ -399,7 +399,7 @@
   "BlackRock": {
    "ats": "workday",
    "ok": true,
-   "fetched": 57,
+   "fetched": 56,
    "matched": 2
   },
   "Block (Square, Cash App)": {
@@ -465,7 +465,7 @@
   "Bristol Myers Squibb": {
    "ats": "workday",
    "ok": true,
-   "fetched": 109,
+   "fetched": 107,
    "matched": 0
   },
   "Broadcom": {
@@ -519,13 +519,13 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 106,
+   "fetched": 103,
    "matched": 0
   },
   "Cadence": {
    "ats": "workday",
    "ok": true,
-   "fetched": 175,
+   "fetched": 171,
    "matched": 0,
    "too_senior": 4
   },
@@ -562,7 +562,7 @@
   "Carrier": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 123,
    "matched": 0
   },
   "Cars24": {
@@ -654,14 +654,14 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 297,
+   "fetched": 289,
    "matched": 11,
-   "too_senior": 36
+   "too_senior": 35
   },
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 288,
+   "fetched": 287,
    "matched": 0,
    "too_senior": 8
   },
@@ -794,7 +794,7 @@
   "CrowdStrike": {
    "ats": "workday",
    "ok": true,
-   "fetched": 186,
+   "fetched": 185,
    "matched": 0
   },
   "Crusoe": {
@@ -860,7 +860,7 @@
   "Deutsche Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 116,
+   "fetched": 117,
    "matched": 0,
    "too_senior": 1
   },
@@ -1000,7 +1000,7 @@
   "Equifax": {
    "ats": "workday",
    "ok": true,
-   "fetched": 66,
+   "fetched": 65,
    "matched": 0,
    "too_senior": 2
   },
@@ -1025,7 +1025,7 @@
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 29,
+   "fetched": 24,
    "matched": 0
   },
   "Experian": {
@@ -1098,7 +1098,7 @@
   "Fiserv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 100,
+   "fetched": 99,
    "matched": 0
   },
   "Five9": {
@@ -1226,7 +1226,7 @@
   "Gilead": {
    "ats": "workday",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "matched": 0
   },
   "GitLab": {
@@ -1312,13 +1312,13 @@
   "HP": {
    "ats": "workday",
    "ok": true,
-   "fetched": 192,
+   "fetched": 191,
    "matched": 0
   },
   "HPE (Hewlett Packard Enterprise)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 261,
+   "fetched": 262,
    "matched": 2,
    "too_senior": 20
   },
@@ -1465,7 +1465,7 @@
   "Intel": {
    "ats": "workday",
    "ok": true,
-   "fetched": 157,
+   "fetched": 156,
    "matched": 0
   },
   "Intercom": {
@@ -1501,13 +1501,13 @@
   "JLL": {
    "ats": "workday",
    "ok": true,
-   "fetched": 134,
+   "fetched": 137,
    "matched": 0
   },
   "Jabil": {
    "ats": "workday",
    "ok": true,
-   "fetched": 177,
+   "fetched": 176,
    "matched": 0
   },
   "Johnson & Johnson": {
@@ -1712,7 +1712,7 @@
   "Lloyds Banking Group": {
    "ats": "workday",
    "ok": true,
-   "fetched": 14,
+   "fetched": 15,
    "matched": 0
   },
   "Logitech": {
@@ -1772,7 +1772,7 @@
   "MSD": {
    "ats": "workday",
    "ok": true,
-   "fetched": 76,
+   "fetched": 77,
    "matched": 0
   },
   "MUFG": {
@@ -2051,7 +2051,7 @@
   "Northern Trust": {
    "ats": "workday",
    "ok": true,
-   "fetched": 111,
+   "fetched": 113,
    "matched": 0,
    "too_senior": 1
   },
@@ -2166,7 +2166,7 @@
   "PTC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 135,
+   "fetched": 136,
    "matched": 0
   },
   "PagerDuty": {
@@ -2397,8 +2397,8 @@
   "Red Hat": {
    "ats": "workday",
    "ok": true,
-   "fetched": 75,
-   "matched": 1
+   "fetched": 73,
+   "matched": 0
   },
   "Reddit": {
    "ats": "greenhouse",
@@ -2427,7 +2427,7 @@
   "ResMed": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 64,
    "matched": 0
   },
   "Rev": {
@@ -2519,7 +2519,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 247,
+   "fetched": 248,
    "matched": 0
   },
   "Salesloft": {
@@ -2543,7 +2543,7 @@
   "Samsung": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 125,
    "matched": 0
   },
   "Sanity": {
@@ -2659,7 +2659,7 @@
   "Snap": {
    "ats": "workday",
    "ok": true,
-   "fetched": 88,
+   "fetched": 87,
    "matched": 0
   },
   "Snorkel AI": {
@@ -2883,7 +2883,7 @@
   "Thermo Fisher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 219,
+   "fetched": 218,
    "matched": 0,
    "too_senior": 3
   },
@@ -2946,13 +2946,13 @@
   "Trellix": {
    "ats": "workday",
    "ok": true,
-   "fetched": 26,
+   "fetched": 25,
    "matched": 0
   },
   "Trimble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 104,
+   "fetched": 102,
    "matched": 0
   },
   "Truecaller": {
@@ -3102,7 +3102,7 @@
   "Visa": {
    "ats": "workday",
    "ok": true,
-   "fetched": 184,
+   "fetched": 183,
    "matched": 0
   },
   "WalkMe": {
@@ -3186,7 +3186,7 @@
   "Wolters Kluwer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 147,
+   "fetched": 148,
    "matched": 0,
    "too_senior": 2
   },
@@ -3199,7 +3199,7 @@
   "Workday": {
    "ats": "workday",
    "ok": true,
-   "fetched": 128,
+   "fetched": 127,
    "matched": 0
   },
   "WorldQuant": {
@@ -3321,9 +3321,9 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 88,
-   "matched": 12,
-   "too_senior": 2
+   "fetched": 94,
+   "matched": 14,
+   "too_senior": 1
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3396,6 +3396,91 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010366680868",
+   "company": "AGORA Technologies LLC SPC",
+   "title": "Full Stack Software Developer",
+   "location": "",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366680868",
+   "source": "glassdoor",
+   "posted_at": "2026-12-31",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-31T09:36:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010366665712",
+   "company": "Deesha",
+   "title": "Junior Software Developer - Microsoft Power Platform",
+   "location": "",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366665712",
+   "source": "glassdoor",
+   "posted_at": "2026-12-31",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-31T09:36:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 2,
+   "exp_source": "title"
+  },
+  {
+   "uid": "glassdoor:gd-1010366664259",
+   "company": "Glatro Commerce Private Limited",
+   "title": "NodeJs Backend Developer",
+   "location": "",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366664259",
+   "source": "glassdoor",
+   "posted_at": "2026-12-31",
+   "remote": true,
+   "department": null,
+   "first_seen": "2026-12-31T09:36:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010366661378",
+   "company": "Cisco Systems",
+   "title": "Software Engineer â€“ AI/ML",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366661378",
+   "source": "glassdoor",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T09:36:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "glassdoor:gd-1010366679708",
+   "company": "Cohere Health",
+   "title": "Software Engineer",
+   "location": "Hyderābād, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366679708",
+   "source": "glassdoor",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T09:36:18+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "glassdoor:gd-1010366653154",
    "company": "Kasar credit and capital private limited",
@@ -8205,23 +8290,6 @@
    "post_url": null,
    "exp_min": 1.0,
    "exp_max": null,
-   "exp_source": "text"
-  },
-  {
-   "uid": "workday:redhat:R-061139",
-   "company": "Red Hat",
-   "title": "Apprentice - Associate Software Engineer",
-   "location": "Pune - Tower 6",
-   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "Red Hat",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 1,
    "exp_source": "text"
   },
   {
