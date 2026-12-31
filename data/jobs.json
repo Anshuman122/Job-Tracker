@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T15:42:26+00:00",
- "count": 366,
+ "updated_at": "2026-12-31T20:54:53+00:00",
+ "count": 369,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3328,9 +3328,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 89,
-   "matched": 4,
-   "too_senior": 8
+   "fetched": 92,
+   "matched": 5,
+   "too_senior": 9
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3340,8 +3340,8 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 86,
-   "matched": 0,
+   "fetched": 88,
+   "matched": 1,
    "too_senior": 9
   },
   "posts:hackernews": {
@@ -3397,6 +3397,57 @@
  },
  "jobs": [
   {
+   "uid": "indeed:in-1ecc5665f3ee1910",
+   "company": "Serideo AI",
+   "title": "Backend Engineer",
+   "location": "DL, India",
+   "url": "https://in.indeed.com/viewjob?jk=1ecc5665f3ee1910",
+   "source": "indeed",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T20:54:53+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-53d68aecdb929bbe",
+   "company": "Strings4u",
+   "title": "Saas software developer",
+   "location": "PB, India",
+   "url": "https://in.indeed.com/viewjob?jk=53d68aecdb929bbe",
+   "source": "indeed",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T20:54:53+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "naukri:nk-311226918522",
+   "company": "Forward Eye Technologies",
+   "title": "Backend Developer",
+   "location": "Noida, India",
+   "url": "https://www.naukri.com/job-listings-backend-developer-forward-eye-technologies-noida-0-to-2-years-311226918522",
+   "source": "naukri",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T20:54:53+00:00",
+   "group": "portal:naukri",
+   "post_url": null,
+   "exp_min": 0.0,
+   "exp_max": 2.0,
+   "exp_source": "range"
+  },
+  {
    "uid": "telegram:internfreak/5515",
    "company": "Red Hat",
    "title": "Apprentice - Associate Software Engineer",
@@ -3409,23 +3460,6 @@
    "first_seen": "2026-12-31T15:42:26+00:00",
    "group": "posts:telegram:internfreak",
    "post_url": "https://t.me/internfreak/5515",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
-  },
-  {
-   "uid": "indeed:in-ee28816b44dc1996",
-   "company": "BuziBrains",
-   "title": "Software Developer SDLC SQL HTML",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=ee28816b44dc1996",
-   "source": "indeed",
-   "posted_at": "2026-12-31",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-31T12:11:53+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
    "exp_min": 0,
    "exp_max": 1,
    "exp_source": "text"
@@ -3453,6 +3487,23 @@
    "title": "Software Engineer – PHP",
    "location": "MH, India",
    "url": "https://www.talentica.com/jobdescription/software-engineer-php/",
+   "source": "indeed",
+   "posted_at": "2026-12-31",
+   "remote": false,
+   "department": null,
+   "first_seen": "2026-12-31T12:11:53+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-ee28816b44dc1996",
+   "company": "BuziBrains",
+   "title": "Software Developer SDLC SQL HTML",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=ee28816b44dc1996",
    "source": "indeed",
    "posted_at": "2026-12-31",
    "remote": false,
