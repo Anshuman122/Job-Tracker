@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T12:11:53+00:00",
- "count": 365,
+ "updated_at": "2026-12-31T15:42:26+00:00",
+ "count": 366,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3354,33 +3354,33 @@
   "posts:telegram:TechUprise_Updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 5,
-   "matched": 4
+   "fetched": 4,
+   "matched": 2
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "matched": 4,
    "too_senior": 2
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 7,
+   "fetched": 8,
    "matched": 0
   },
   "posts:telegram:internfreak": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 8,
-   "matched": 1
+   "fetched": 7,
+   "matched": 2
   },
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 14,
-   "matched": 2
+   "fetched": 10,
+   "matched": 0
   },
   "posts:telegram:offcampus_phodenge": {
    "ats": "telegram",
@@ -3396,6 +3396,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:internfreak/5515",
+   "company": "Red Hat",
+   "title": "Apprentice - Associate Software Engineer",
+   "location": "",
+   "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Apprentice---Associate-Software-Engineer_R-061139",
+   "source": "telegram",
+   "posted_at": "2026-12-30T02:03:35+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-31T15:42:26+00:00",
+   "group": "posts:telegram:internfreak",
+   "post_url": "https://t.me/internfreak/5515",
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-ee28816b44dc1996",
    "company": "BuziBrains",
