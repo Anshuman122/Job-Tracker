@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T05:07:22+00:00",
- "count": 362,
+ "updated_at": "2026-12-31T06:48:11+00:00",
+ "count": 361,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -36,7 +36,7 @@
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 109,
+   "fetched": 110,
    "matched": 0
   },
   "Abbott": {
@@ -56,7 +56,7 @@
    "ats": "workday",
    "ok": true,
    "fetched": 460,
-   "matched": 12,
+   "matched": 11,
    "too_senior": 265
   },
   "Addepar": {
@@ -69,7 +69,7 @@
   "Adobe": {
    "ats": "workday",
    "ok": true,
-   "fetched": 126,
+   "fetched": 125,
    "matched": 0
   },
   "Adyen": {
@@ -296,7 +296,7 @@
   "AstraZeneca": {
    "ats": "workday",
    "ok": true,
-   "fetched": 71,
+   "fetched": 65,
    "matched": 0
   },
   "Astronomer": {
@@ -332,7 +332,7 @@
   "BMO": {
    "ats": "workday",
    "ok": true,
-   "fetched": 60,
+   "fetched": 47,
    "matched": 0
   },
   "Babbel": {
@@ -369,7 +369,7 @@
   "Baxter": {
    "ats": "workday",
    "ok": true,
-   "fetched": 58,
+   "fetched": 55,
    "matched": 0
   },
   "Benchling": {
@@ -399,7 +399,7 @@
   "BlackRock": {
    "ats": "workday",
    "ok": true,
-   "fetched": 66,
+   "fetched": 57,
    "matched": 2
   },
   "Block (Square, Cash App)": {
@@ -417,7 +417,7 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 116,
    "matched": 0
   },
   "Bolna": {
@@ -501,7 +501,7 @@
   "CIBC": {
    "ats": "workday",
    "ok": true,
-   "fetched": 38,
+   "fetched": 34,
    "matched": 0
   },
   "CME Group": {
@@ -519,13 +519,13 @@
   "CVS Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 129,
+   "fetched": 106,
    "matched": 0
   },
   "Cadence": {
    "ats": "workday",
    "ok": true,
-   "fetched": 179,
+   "fetched": 175,
    "matched": 0,
    "too_senior": 4
   },
@@ -562,7 +562,7 @@
   "Carrier": {
    "ats": "workday",
    "ok": true,
-   "fetched": 122,
+   "fetched": 124,
    "matched": 0
   },
   "Cars24": {
@@ -586,7 +586,7 @@
   "Caterpillar": {
    "ats": "workday",
    "ok": true,
-   "fetched": 133,
+   "fetched": 135,
    "matched": 0,
    "too_senior": 1
   },
@@ -599,7 +599,7 @@
   "Centene": {
    "ats": "workday",
    "ok": true,
-   "fetched": 20,
+   "fetched": 18,
    "matched": 0
   },
   "Cerebras": {
@@ -654,7 +654,7 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 298,
+   "fetched": 297,
    "matched": 11,
    "too_senior": 36
   },
@@ -860,14 +860,14 @@
   "Deutsche Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 117,
+   "fetched": 116,
    "matched": 0,
    "too_senior": 1
   },
   "Diageo": {
    "ats": "workday",
    "ok": true,
-   "fetched": 7,
+   "fetched": 6,
    "matched": 0
   },
   "Dialpad": {
@@ -915,7 +915,7 @@
   "Dow": {
    "ats": "workday",
    "ok": true,
-   "fetched": 30,
+   "fetched": 28,
    "matched": 0,
    "too_senior": 2
   },
@@ -982,7 +982,7 @@
   "Elevance Health": {
    "ats": "workday",
    "ok": true,
-   "fetched": 17,
+   "fetched": 12,
    "matched": 0
   },
   "ElevenLabs": {
@@ -1000,7 +1000,7 @@
   "Equifax": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "matched": 0,
    "too_senior": 2
   },
@@ -1025,7 +1025,7 @@
   "Expedia": {
    "ats": "workday",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "matched": 0
   },
   "Experian": {
@@ -1068,7 +1068,7 @@
   "Fidelity Investments": {
    "ats": "workday",
    "ok": true,
-   "fetched": 143,
+   "fetched": 141,
    "matched": 0
   },
   "Figma": {
@@ -1098,7 +1098,7 @@
   "Fiserv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 106,
+   "fetched": 100,
    "matched": 0
   },
   "Five9": {
@@ -1164,7 +1164,7 @@
   "GE Aerospace": {
    "ats": "workday",
    "ok": true,
-   "fetched": 106,
+   "fetched": 105,
    "matched": 0
   },
   "GE HealthCare": {
@@ -1177,7 +1177,7 @@
   "GE Vernova": {
    "ats": "workday",
    "ok": true,
-   "fetched": 191,
+   "fetched": 190,
    "matched": 0,
    "too_senior": 3
   },
@@ -1190,7 +1190,7 @@
   "GSK": {
    "ats": "workday",
    "ok": true,
-   "fetched": 92,
+   "fetched": 93,
    "matched": 0
   },
   "Gainsight": {
@@ -1220,7 +1220,7 @@
   "General Motors": {
    "ats": "workday",
    "ok": true,
-   "fetched": 166,
+   "fetched": 165,
    "matched": 0
   },
   "Gilead": {
@@ -1250,7 +1250,7 @@
   "Global Payments": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 113,
    "matched": 0,
    "too_senior": 3
   },
@@ -1386,7 +1386,7 @@
   "Home Depot": {
    "ats": "workday",
    "ok": true,
-   "fetched": 119,
+   "fetched": 118,
    "matched": 0
   },
   "Honeycomb": {
@@ -1501,7 +1501,7 @@
   "JLL": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 134,
    "matched": 0
   },
   "Jabil": {
@@ -1513,7 +1513,7 @@
   "Johnson & Johnson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 143,
+   "fetched": 141,
    "matched": 0
   },
   "Johnson Controls": {
@@ -1586,7 +1586,7 @@
   "Kraft Heinz": {
    "ats": "workday",
    "ok": true,
-   "fetched": 104,
+   "fetched": 103,
    "matched": 0
   },
   "Krafton": {
@@ -1778,7 +1778,7 @@
   "MUFG": {
    "ats": "workday",
    "ok": true,
-   "fetched": 152,
+   "fetched": 151,
    "matched": 0,
    "too_senior": 1
   },
@@ -1841,7 +1841,7 @@
   "Medtronic": {
    "ats": "workday",
    "ok": true,
-   "fetched": 112,
+   "fetched": 111,
    "matched": 0
   },
   "Meesho": {
@@ -2051,7 +2051,7 @@
   "Northern Trust": {
    "ats": "workday",
    "ok": true,
-   "fetched": 110,
+   "fetched": 111,
    "matched": 0,
    "too_senior": 1
   },
@@ -2184,8 +2184,8 @@
   "PayPal": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
-   "matched": 4
+   "fetched": 123,
+   "matched": 3
   },
   "Payoneer": {
    "ats": "greenhouse",
@@ -2543,7 +2543,7 @@
   "Samsung": {
    "ats": "workday",
    "ok": true,
-   "fetched": 128,
+   "fetched": 124,
    "matched": 0
   },
   "Sanity": {
@@ -2597,7 +2597,7 @@
   "Shell": {
    "ats": "workday",
    "ok": true,
-   "fetched": 8,
+   "fetched": 7,
    "matched": 0
   },
   "Sierra": {
@@ -2853,7 +2853,7 @@
   "Target": {
    "ats": "workday",
    "ok": true,
-   "fetched": 111,
+   "fetched": 107,
    "matched": 0
   },
   "TaskRabbit": {
@@ -2883,14 +2883,14 @@
   "Thermo Fisher": {
    "ats": "workday",
    "ok": true,
-   "fetched": 220,
+   "fetched": 219,
    "matched": 0,
    "too_senior": 3
   },
   "Thomson Reuters": {
    "ats": "workday",
    "ok": true,
-   "fetched": 52,
+   "fetched": 53,
    "matched": 1,
    "too_senior": 2
   },
@@ -3000,7 +3000,7 @@
   "US Bank": {
    "ats": "workday",
    "ok": true,
-   "fetched": 106,
+   "fetched": 105,
    "matched": 0
   },
   "Ubisoft": {
@@ -3030,7 +3030,7 @@
   "Unilever": {
    "ats": "workday",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "matched": 0
   },
   "Uniswap Labs": {
@@ -3066,7 +3066,7 @@
   "Vanguard": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 114,
    "matched": 0
   },
   "Vanta": {
@@ -3096,7 +3096,7 @@
   "Verizon": {
    "ats": "workday",
    "ok": true,
-   "fetched": 22,
+   "fetched": 20,
    "matched": 0
   },
   "Visa": {
@@ -3186,7 +3186,7 @@
   "Wolters Kluwer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 148,
+   "fetched": 147,
    "matched": 0,
    "too_senior": 2
   },
@@ -3321,8 +3321,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 94,
-   "matched": 13,
+   "fetched": 88,
+   "matched": 12,
    "too_senior": 2
   },
   "portal:indeed": {
@@ -3397,17 +3397,17 @@
  },
  "jobs": [
   {
-   "uid": "workday:accenture:14338212",
-   "company": "Accenture",
-   "title": "Custom Software Engineer Copy 01",
-   "location": "",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Custom-Software-Engineer-Copy-01_14338212",
-   "source": "workday",
-   "posted_at": "2026-12-01",
-   "remote": null,
+   "uid": "glassdoor:gd-1010366653154",
+   "company": "Kasar credit and capital private limited",
+   "title": "Software Engineer",
+   "location": "Pitampura, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366653154",
+   "source": "glassdoor",
+   "posted_at": "2026-12-31",
+   "remote": false,
    "department": null,
-   "first_seen": "2026-12-31T05:07:22+00:00",
-   "group": "Accenture",
+   "first_seen": "2026-12-31T06:36:08+00:00",
+   "group": "portal:glassdoor",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
@@ -3482,11 +3482,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010366255184",
-   "company": "Information Systems Associates",
-   "title": "Software Engineer - Sitecore",
-   "location": "Pune, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366255184",
+   "uid": "glassdoor:gd-1010366131020",
+   "company": "Scantech Laser Pvt Ltd",
+   "title": "Embedded Software Engineer",
+   "location": "Mahape, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366131020",
    "source": "glassdoor",
    "posted_at": "2026-12-30",
    "remote": false,
@@ -3499,11 +3499,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010366131020",
-   "company": "Scantech Laser Pvt Ltd",
-   "title": "Embedded Software Engineer",
-   "location": "Mahape, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366131020",
+   "uid": "glassdoor:gd-1010366255184",
+   "company": "Information Systems Associates",
+   "title": "Software Engineer - Sitecore",
+   "location": "Pune, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010366255184",
    "source": "glassdoor",
    "posted_at": "2026-12-30",
    "remote": false,
@@ -8225,23 +8225,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "workday:paypal:R0139494",
-   "company": "PayPal",
-   "title": "Software Engineer, iOS",
-   "location": "Bangalore, Karnataka, India | Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1",
-   "source": "workday",
-   "posted_at": "2026-12-16",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "PayPal",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": 3.0,
-   "exp_source": "text"
-  },
-  {
    "uid": "workday:kla:2637738",
    "company": "KLA",
    "title": "Software Engineer (Object Oriented | Java, C++, C# | System Integration)",
@@ -8650,23 +8633,6 @@
    "exp_source": "text"
   },
   {
-   "uid": "workday:hpe:1217738",
-   "company": "HPE (Hewlett Packard Enterprise)",
-   "title": "System Software Engineer",
-   "location": "Bengaluru, Karnātaka, India",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1217738-2",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "HPE (Hewlett Packard Enterprise)",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
    "uid": "workday:kla:2643047",
    "company": "KLA",
    "title": "Software Engineer",
@@ -8699,6 +8665,23 @@
    "exp_min": 0.0,
    "exp_max": null,
    "exp_source": "text"
+  },
+  {
+   "uid": "workday:hpe:1217738",
+   "company": "HPE (Hewlett Packard Enterprise)",
+   "title": "System Software Engineer",
+   "location": "Bengaluru, Karnātaka, India",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1217738-2",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "HPE (Hewlett Packard Enterprise)",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
   },
   {
    "uid": "workday:xylem:Tamil Nādu; Karnātaka",
