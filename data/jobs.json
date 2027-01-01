@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:54:53+00:00",
+ "updated_at": "2027-01-01T03:11:46+00:00",
  "count": 369,
  "companies": {
   "100ms": {
@@ -3367,7 +3367,7 @@
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 8,
+   "fetched": 7,
    "matched": 0
   },
   "posts:telegram:internfreak": {
@@ -3379,7 +3379,7 @@
   "posts:telegram:jobs_and_internships_updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 10,
+   "fetched": 11,
    "matched": 0
   },
   "posts:telegram:offcampus_phodenge": {
@@ -3460,8 +3460,8 @@
    "first_seen": "2026-12-31T15:42:26+00:00",
    "group": "posts:telegram:internfreak",
    "post_url": "https://t.me/internfreak/5515",
-   "exp_min": 0,
-   "exp_max": 1,
+   "exp_min": 1,
+   "exp_max": 2,
    "exp_source": "text"
   },
   {
