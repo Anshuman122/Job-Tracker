@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T03:11:46+00:00",
- "count": 369,
+ "updated_at": "2027-01-01T12:40:59+00:00",
+ "count": 372,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3328,9 +3328,9 @@
   "portal:indeed": {
    "ats": "portal",
    "ok": true,
-   "fetched": 92,
+   "fetched": 88,
    "matched": 5,
-   "too_senior": 9
+   "too_senior": 5
   },
   "portal:linkedin": {
    "ats": "portal",
@@ -3340,9 +3340,9 @@
   "portal:naukri": {
    "ats": "portal",
    "ok": true,
-   "fetched": 88,
-   "matched": 1,
-   "too_senior": 9
+   "fetched": 69,
+   "matched": 0,
+   "too_senior": 6
   },
   "posts:hackernews": {
    "ats": "hackernews",
@@ -3396,6 +3396,57 @@
   }
  },
  "jobs": [
+  {
+   "uid": "indeed:in-e54bfb7249f6fc7b",
+   "company": "Vantage",
+   "title": "Software Engineer",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=e54bfb7249f6fc7b",
+   "source": "indeed",
+   "posted_at": "2027-01-01",
+   "remote": false,
+   "department": null,
+   "first_seen": "2027-01-01T12:40:59+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
+   "uid": "indeed:in-3f2191007e865e30",
+   "company": "Ispier Tech Private Limited",
+   "title": "Software Developer",
+   "location": "PB, India",
+   "url": "https://in.indeed.com/viewjob?jk=3f2191007e865e30",
+   "source": "indeed",
+   "posted_at": "2027-01-01",
+   "remote": false,
+   "department": null,
+   "first_seen": "2027-01-01T12:40:59+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "indeed:in-42dc3459b0147d32",
+   "company": "Design Tokri",
+   "title": "SDE I",
+   "location": "Remote, India",
+   "url": "https://in.indeed.com/viewjob?jk=42dc3459b0147d32",
+   "source": "indeed",
+   "posted_at": "2027-01-01",
+   "remote": true,
+   "department": null,
+   "first_seen": "2027-01-01T12:40:59+00:00",
+   "group": "portal:indeed",
+   "post_url": null,
+   "exp_min": 0,
+   "exp_max": 1,
+   "exp_source": "title"
+  },
   {
    "uid": "indeed:in-1ecc5665f3ee1910",
    "company": "Serideo AI",
