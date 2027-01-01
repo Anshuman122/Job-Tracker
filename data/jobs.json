@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T12:40:59+00:00",
- "count": 372,
+ "updated_at": "2027-01-01T20:26:25+00:00",
+ "count": 375,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3354,20 +3354,20 @@
   "posts:telegram:TechUprise_Updates": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "matched": 2
   },
   "posts:telegram:dot_aware": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 16,
-   "matched": 4,
-   "too_senior": 2
+   "fetched": 31,
+   "matched": 7,
+   "too_senior": 4
   },
   "posts:telegram:gocareers": {
    "ats": "telegram",
    "ok": true,
-   "fetched": 7,
+   "fetched": 6,
    "matched": 0
   },
   "posts:telegram:internfreak": {
@@ -3396,6 +3396,57 @@
   }
  },
  "jobs": [
+  {
+   "uid": "telegram:dot_aware/15498",
+   "company": "Corpay",
+   "title": "Java Assoicate Software Engineer",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4506766626",
+   "source": "telegram",
+   "posted_at": "2027-01-01T14:47:26+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2027-01-01T20:26:25+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15498",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_source": "text"
+  },
+  {
+   "uid": "telegram:dot_aware/15494",
+   "company": "Vecmocon Technologies",
+   "title": "Embedded Software Engineer",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4506721473",
+   "source": "telegram",
+   "posted_at": "2027-01-01T14:47:00+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2027-01-01T20:26:25+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15494",
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
+  {
+   "uid": "telegram:dot_aware/15491",
+   "company": "GridShiled Technology",
+   "title": "Software Engineer (Linux Application)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4504783183",
+   "source": "telegram",
+   "posted_at": "2027-01-01T14:46:41+00:00",
+   "remote": null,
+   "department": null,
+   "first_seen": "2027-01-01T20:26:25+00:00",
+   "group": "posts:telegram:dot_aware",
+   "post_url": "https://t.me/dot_aware/15491",
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_source": "text"
+  },
   {
    "uid": "indeed:in-e54bfb7249f6fc7b",
    "company": "Vantage",
