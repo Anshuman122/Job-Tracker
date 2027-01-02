@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T06:36:07+00:00",
+ "updated_at": "2027-01-02T09:49:45+00:00",
  "count": 381,
  "companies": {
   "100ms": {
@@ -3321,9 +3321,8 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 76,
-   "matched": 4,
-   "too_senior": 3
+   "fetched": 68,
+   "matched": 4
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3396,6 +3395,23 @@
   }
  },
  "jobs": [
+  {
+   "uid": "glassdoor:gd-1010368219662",
+   "company": "CWI studio",
+   "title": "Software Developer Engineer",
+   "location": "",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010368219662",
+   "source": "glassdoor",
+   "posted_at": "2027-01-02",
+   "remote": true,
+   "department": null,
+   "first_seen": "2027-01-02T09:49:45+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
   {
    "uid": "glassdoor:gd-1010367893448",
    "company": "Société Générale",
@@ -5809,23 +5825,6 @@
    "exp_min": 0.0,
    "exp_max": 2.0,
    "exp_source": "range"
-  },
-  {
-   "uid": "telegram:techuprise_updates/11376",
-   "company": "𝐃𝐞𝐥𝐨𝐢𝐭𝐭𝐞",
-   "title": "Consultant - Business Analyst",
-   "location": "India",
-   "url": "https://southasiacareers.deloitte.com/job/Mumbai-Consultant-Business-Analyst-Mumbai-Operations%2C-Industry-&-Domain-Solutions/58888644/",
-   "source": "telegram",
-   "posted_at": "2026-12-26T05:15:40+00:00",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-26T09:00:33+00:00",
-   "group": "posts:telegram:TechUprise_Updates",
-   "post_url": "https://t.me/TechUprise_Updates/11376",
-   "exp_min": 0,
-   "exp_max": 1,
-   "exp_source": "text"
   },
   {
    "uid": "glassdoor:gd-1010364101015",
