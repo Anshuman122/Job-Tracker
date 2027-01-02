@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T05:14:18+00:00",
- "count": 380,
+ "updated_at": "2027-01-02T06:36:07+00:00",
+ "count": 381,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -3397,6 +3397,23 @@
  },
  "jobs": [
   {
+   "uid": "glassdoor:gd-1010367893448",
+   "company": "Société Générale",
+   "title": "Specialist Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010367893448",
+   "source": "glassdoor",
+   "posted_at": "2027-01-02",
+   "remote": false,
+   "department": null,
+   "first_seen": "2027-01-02T06:36:07+00:00",
+   "group": "portal:glassdoor",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "workday:barclays:JR-0000137598",
    "company": "Barclays",
    "title": "Software Engineer - AI",
@@ -3465,11 +3482,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010367893449",
+   "uid": "glassdoor:gd-1010368162607",
    "company": "Société Générale",
-   "title": "Specialist Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010367893449",
+   "title": "Specialist Software Engineer - .Net Developer",
+   "location": "India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010368162607",
    "source": "glassdoor",
    "posted_at": "2027-01-02",
    "remote": false,
@@ -3482,11 +3499,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010368162607",
+   "uid": "glassdoor:gd-1010367893449",
    "company": "Société Générale",
-   "title": "Specialist Software Engineer - .Net Developer",
-   "location": "India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010368162607",
+   "title": "Specialist Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010367893449",
    "source": "glassdoor",
    "posted_at": "2027-01-02",
    "remote": false,
