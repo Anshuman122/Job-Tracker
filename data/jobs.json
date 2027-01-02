@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T09:49:45+00:00",
- "count": 381,
+ "updated_at": "2027-01-02T12:47:54+00:00",
+ "count": 351,
  "companies": {
   "100ms": {
    "ats": "lever",
@@ -36,13 +36,13 @@
   "AT&T": {
    "ats": "workday",
    "ok": true,
-   "fetched": 109,
+   "fetched": 108,
    "matched": 0
   },
   "Abbott": {
    "ats": "workday",
    "ok": true,
-   "fetched": 144,
+   "fetched": 145,
    "matched": 0,
    "too_senior": 1
   },
@@ -350,7 +350,7 @@
   "Baker Hughes": {
    "ats": "workday",
    "ok": true,
-   "fetched": 144,
+   "fetched": 145,
    "matched": 0
   },
   "Barclays": {
@@ -417,7 +417,7 @@
   "Boeing": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 123,
    "matched": 0
   },
   "Bolna": {
@@ -586,7 +586,7 @@
   "Caterpillar": {
    "ats": "workday",
    "ok": true,
-   "fetched": 132,
+   "fetched": 134,
    "matched": 0,
    "too_senior": 1
   },
@@ -636,7 +636,7 @@
   "Cigna": {
    "ats": "workday",
    "ok": true,
-   "fetched": 114,
+   "fetched": 113,
    "matched": 0
   },
   "Circle": {
@@ -654,14 +654,14 @@
   "Cisco": {
    "ats": "workday",
    "ok": true,
-   "fetched": 285,
+   "fetched": 283,
    "matched": 11,
-   "too_senior": 33
+   "too_senior": 32
   },
   "Citi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 289,
+   "fetched": 292,
    "matched": 0,
    "too_senior": 8
   },
@@ -1098,7 +1098,7 @@
   "Fiserv": {
    "ats": "workday",
    "ok": true,
-   "fetched": 92,
+   "fetched": 93,
    "matched": 0
   },
   "Five9": {
@@ -1220,7 +1220,7 @@
   "General Motors": {
    "ats": "workday",
    "ok": true,
-   "fetched": 163,
+   "fetched": 162,
    "matched": 0
   },
   "Gilead": {
@@ -1257,7 +1257,7 @@
   "GlobalFoundries": {
    "ats": "workday",
    "ok": true,
-   "fetched": 140,
+   "fetched": 139,
    "matched": 1,
    "too_senior": 1
   },
@@ -1318,7 +1318,7 @@
   "HPE (Hewlett Packard Enterprise)": {
    "ats": "workday",
    "ok": true,
-   "fetched": 260,
+   "fetched": 261,
    "matched": 2,
    "too_senior": 20
   },
@@ -1379,7 +1379,7 @@
   "Hitachi": {
    "ats": "workday",
    "ok": true,
-   "fetched": 201,
+   "fetched": 202,
    "matched": 0,
    "too_senior": 2
   },
@@ -1465,7 +1465,7 @@
   "Intel": {
    "ats": "workday",
    "ok": true,
-   "fetched": 154,
+   "fetched": 155,
    "matched": 0
   },
   "Intercom": {
@@ -1531,7 +1531,7 @@
   "KLA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 156,
+   "fetched": 149,
    "matched": 7
   },
   "Kantar": {
@@ -1804,7 +1804,7 @@
   "Mars": {
    "ats": "workday",
    "ok": true,
-   "fetched": 30,
+   "fetched": 28,
    "matched": 0
   },
   "Marsh McLennan (Oliver Wyman, Mercer)": {
@@ -1835,7 +1835,7 @@
   "McKesson": {
    "ats": "workday",
    "ok": true,
-   "fetched": 146,
+   "fetched": 147,
    "matched": 0
   },
   "Medtronic": {
@@ -1945,7 +1945,7 @@
   "Motorola Solutions": {
    "ats": "workday",
    "ok": true,
-   "fetched": 52,
+   "fetched": 53,
    "matched": 0,
    "too_senior": 1
   },
@@ -1971,7 +1971,7 @@
   "NVIDIA": {
    "ats": "workday",
    "ok": true,
-   "fetched": 376,
+   "fetched": 375,
    "matched": 0,
    "too_senior": 4
   },
@@ -2184,7 +2184,7 @@
   "PayPal": {
    "ats": "workday",
    "ok": true,
-   "fetched": 123,
+   "fetched": 122,
    "matched": 3
   },
   "Payoneer": {
@@ -2220,7 +2220,7 @@
   "Pfizer": {
    "ats": "workday",
    "ok": true,
-   "fetched": 65,
+   "fetched": 64,
    "matched": 0
   },
   "Phantom": {
@@ -2494,13 +2494,13 @@
   "S&P Global": {
    "ats": "workday",
    "ok": true,
-   "fetched": 137,
+   "fetched": 138,
    "matched": 0
   },
   "SS&C": {
    "ats": "workday",
    "ok": true,
-   "fetched": 115,
+   "fetched": 116,
    "matched": 1
   },
   "Sabre": {
@@ -2519,7 +2519,7 @@
   "Salesforce": {
    "ats": "workday",
    "ok": true,
-   "fetched": 248,
+   "fetched": 247,
    "matched": 0
   },
   "Salesloft": {
@@ -2773,7 +2773,7 @@
   "Stryker": {
    "ats": "workday",
    "ok": true,
-   "fetched": 129,
+   "fetched": 128,
    "matched": 0
   },
   "SumUp": {
@@ -2823,7 +2823,7 @@
   "T-Mobile": {
    "ats": "workday",
    "ok": true,
-   "fetched": 124,
+   "fetched": 121,
    "matched": 0
   },
   "TD Bank": {
@@ -2853,7 +2853,7 @@
   "Target": {
    "ats": "workday",
    "ok": true,
-   "fetched": 107,
+   "fetched": 106,
    "matched": 0
   },
   "TaskRabbit": {
@@ -2952,7 +2952,7 @@
   "Trimble": {
    "ats": "workday",
    "ok": true,
-   "fetched": 93,
+   "fetched": 91,
    "matched": 0
   },
   "Truecaller": {
@@ -2964,7 +2964,7 @@
   "Truist": {
    "ats": "workday",
    "ok": true,
-   "fetched": 125,
+   "fetched": 126,
    "matched": 0
   },
   "Turing": {
@@ -3290,7 +3290,7 @@
   "Zoom": {
    "ats": "workday",
    "ok": true,
-   "fetched": 8,
+   "fetched": 7,
    "matched": 0
   },
   "ZoomInfo": {
@@ -3321,8 +3321,9 @@
   "portal:glassdoor": {
    "ats": "portal",
    "ok": true,
-   "fetched": 68,
-   "matched": 4
+   "fetched": 67,
+   "matched": 1,
+   "too_senior": 1
   },
   "portal:indeed": {
    "ats": "portal",
@@ -3481,11 +3482,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010367909662",
-   "company": "Newgen Software",
-   "title": "Software Engineer (Java)",
-   "location": "Mumbai, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010367909662",
+   "uid": "glassdoor:gd-1010368162607",
+   "company": "Société Générale",
+   "title": "Specialist Software Engineer - .Net Developer",
+   "location": "India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010368162607",
    "source": "glassdoor",
    "posted_at": "2027-01-02",
    "remote": false,
@@ -3498,11 +3499,11 @@
    "exp_source": "unknown"
   },
   {
-   "uid": "glassdoor:gd-1010368162607",
-   "company": "Société Générale",
-   "title": "Specialist Software Engineer - .Net Developer",
-   "location": "India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010368162607",
+   "uid": "glassdoor:gd-1010367909662",
+   "company": "Newgen Software",
+   "title": "Software Engineer (Java)",
+   "location": "Mumbai, India",
+   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010367909662",
    "source": "glassdoor",
    "posted_at": "2027-01-02",
    "remote": false,
@@ -8989,6 +8990,23 @@
    "exp_source": "text"
   },
   {
+   "uid": "workday:hpe:1217738",
+   "company": "HPE (Hewlett Packard Enterprise)",
+   "title": "System Software Engineer",
+   "location": "Bengaluru, Karnātaka, India",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1217738-2",
+   "source": "workday",
+   "posted_at": "2026-11-21",
+   "remote": null,
+   "department": null,
+   "first_seen": "2026-12-21T06:09:45+00:00",
+   "group": "HPE (Hewlett Packard Enterprise)",
+   "post_url": null,
+   "exp_min": null,
+   "exp_max": null,
+   "exp_source": "unknown"
+  },
+  {
    "uid": "workday:kla:2643047",
    "company": "KLA",
    "title": "Software Engineer",
@@ -9021,23 +9039,6 @@
    "exp_min": 0.0,
    "exp_max": null,
    "exp_source": "text"
-  },
-  {
-   "uid": "workday:hpe:1217738",
-   "company": "HPE (Hewlett Packard Enterprise)",
-   "title": "System Software Engineer",
-   "location": "Bengaluru, Karnātaka, India",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Software-Engineer_1217738-2",
-   "source": "workday",
-   "posted_at": "2026-11-21",
-   "remote": null,
-   "department": null,
-   "first_seen": "2026-12-21T06:09:45+00:00",
-   "group": "HPE (Hewlett Packard Enterprise)",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
   },
   {
    "uid": "workday:xylem:Tamil Nādu; Karnātaka",
@@ -9357,516 +9358,6 @@
    "department": null,
    "first_seen": "2026-12-19T12:46:26+00:00",
    "group": "Rubrik",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "linkedin:li-4477095214",
-   "company": "Infor",
-   "title": "Software Engineer (Java, WMS)",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.linkedin.com/jobs/view/4477095214",
-   "source": "linkedin",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "linkedin:li-4504134669",
-   "company": "Flight Centre Travel Group",
-   "title": "Junior Software Engineer - Fullstack",
-   "location": "Noida, Uttar Pradesh, India",
-   "url": "https://www.linkedin.com/jobs/view/4504134669",
-   "source": "linkedin",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
-   "uid": "linkedin:li-4414654409",
-   "company": "Alegeus",
-   "title": "Software Engineer - CDH Applications",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4414654409",
-   "source": "linkedin",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:39:34+00:00",
-   "group": "portal:linkedin",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226014030",
-   "company": "Infossel Soft Solutions",
-   "title": "Software Developer (PHP / Flutter - Forward Deployed Engineer)",
-   "location": "Coimbatore(Gandhipuram), India",
-   "url": "https://www.naukri.com/job-listings-software-developer-php-flutter-forward-deployed-engineer-infossel-soft-solutions-coimbatore-1-to-4-years-191226014030",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 1.0,
-   "exp_max": 4.0,
-   "exp_source": "range"
-  },
-  {
-   "uid": "naukri:nk-191226013794",
-   "company": "Mahesh Maruti Jadhav",
-   "title": "Software Developer",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-developer-m-tech-enterprises-hyderabad-pune-bengaluru-0-to-2-years-191226013794",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 2.0,
-   "exp_source": "range"
-  },
-  {
-   "uid": "indeed:in-7cc0e0e3cb571180",
-   "company": "Manikstu Agro Pvt Ltd",
-   "title": "Backend Engineer",
-   "location": "OR, India",
-   "url": "https://in.indeed.com/viewjob?jk=7cc0e0e3cb571180",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-a38278d26d657507",
-   "company": "Ksemya Infrastucture Pvt Ltd",
-   "title": "Software Engineer",
-   "location": "MP, India",
-   "url": "https://in.indeed.com/viewjob?jk=a38278d26d657507",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-524f7c494218718a",
-   "company": "TechB Energy LLp",
-   "title": "Software Developer",
-   "location": "MH, India",
-   "url": "https://in.indeed.com/viewjob?jk=524f7c494218718a",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-14a8d99a4ece0da3",
-   "company": "Dr Aravinds IVF Fertility centre",
-   "title": "Software Developer",
-   "location": "TN, India",
-   "url": "https://in.indeed.com/viewjob?jk=14a8d99a4ece0da3",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226010600",
-   "company": "Syntrex Technology",
-   "title": "Software Engineer &  Developer Programmer",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010600",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 0.0,
-   "exp_source": "range"
-  },
-  {
-   "uid": "indeed:in-d9f3603d90113ccb",
-   "company": "Stockizen Research",
-   "title": "AI-Enabled Software Developer / Full Stack Developer",
-   "location": "GJ, India",
-   "url": "https://in.indeed.com/viewjob?jk=d9f3603d90113ccb",
-   "source": "indeed",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "naukri:nk-191226015660",
-   "company": "Inquislab",
-   "title": "Forward Deployed Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-inquislab-hyderabad-0-to-2-years-191226015660",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 2.0,
-   "exp_source": "range"
-  },
-  {
-   "uid": "naukri:nk-191226010821",
-   "company": "Syntrex Technology",
-   "title": "Hiring For Python Software Developer & SQL Power BI",
-   "location": "Hyderabad, Pune, Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-hiring-for-python-software-developer-sql-power-bi-syntrex-technology-hyderabad-pune-bengaluru-0-to-0-years-191226010821",
-   "source": "naukri",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:naukri",
-   "post_url": null,
-   "exp_min": 0.0,
-   "exp_max": 0.0,
-   "exp_source": "range"
-  },
-  {
-   "uid": "glassdoor:gd-1010358150691",
-   "company": "Product and Technology",
-   "title": "Junior Software Engineer - Fullstack",
-   "location": "Noida, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358150691",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
-   "uid": "glassdoor:gd-1010358346772",
-   "company": "Cisco Systems",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358346772",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010358039338",
-   "company": "NetApp",
-   "title": "Software Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358039338",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "glassdoor:gd-1010358037721",
-   "company": "Paisso Technology Pvt Ltd",
-   "title": "Backend Developer AI Focus",
-   "location": "Mohali, India",
-   "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010358037721",
-   "source": "glassdoor",
-   "posted_at": "2026-12-19",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:glassdoor",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-85a74d9cfca3c103",
-   "company": "Queberry",
-   "title": "Associate Software Engineer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=85a74d9cfca3c103",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
-   "uid": "indeed:in-87d66d75b784c67f",
-   "company": "Hexagon",
-   "title": "Software Engineer",
-   "location": "TS, India",
-   "url": "https://careers.hchi.hexagon.com/job/Software-Engineer/3172-en_US",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-8bcf5d8397add28e",
-   "company": "Tantransh Solutions",
-   "title": "Frontend software Engineer-React/Next.js (immediate Joiner)",
-   "location": "MH, India",
-   "url": "https://www.tantranshsolutions.com/careerIndex#",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-a8d2f282952588d3",
-   "company": "Techprovision",
-   "title": "Backend Developer",
-   "location": "Remote, India",
-   "url": "https://in.indeed.com/viewjob?jk=a8d2f282952588d3",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-84df374dd83dba57",
-   "company": "TheKnowledgeHive",
-   "title": "SDE FULL STACK DEVELOPER",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=84df374dd83dba57",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-f4c419f6f987df69",
-   "company": "Harman",
-   "title": "Software Engineer: C#, ASP.NET, .NET Core/.NET 8,RESTful APIs",
-   "location": "KA, India",
-   "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-C-ASP-NET-NET-Core-NET-8-RESTful-APIs/33337",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-fbe49e30b4ebbd99",
-   "company": "Kotak Securities Ltd",
-   "title": "Software Developer Engineer 2_Digital Banking Kotak 811_0434__1042105",
-   "location": "KA, India",
-   "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/281396",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-c08cbae6986a5bc4",
-   "company": "Vestas",
-   "title": "Backend Engineer (.NET/C#)",
-   "location": "JK, India",
-   "url": "https://careers.vestas.com/job/Le%C3%A7a-do-Balio-Backend-Engineer-%28_NETC%29-Gran-4465-671/1459966833",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-bebee75223191327",
-   "company": "Radware",
-   "title": "Software Engineer",
-   "location": "KA, India",
-   "url": "https://radware.taleo.net/careersection/ex/jobdetail.ftl?job=55816",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-1d9357935e7f481a",
-   "company": "SigFig",
-   "title": "Software Engineer (Fullstack)",
-   "location": "Remote, India",
-   "url": "https://jobs.lever.co/tandems/c12742d8-053d-4735-b7bd-7d6a5c7dfb80?lever-source=Indeed",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": true,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-6d612cd6f0697bab",
-   "company": "Vinod medical systems pvt ltd.",
-   "title": "Software Developer",
-   "location": "CT, India",
-   "url": "https://in.indeed.com/viewjob?jk=6d612cd6f0697bab",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": null,
-   "exp_max": null,
-   "exp_source": "unknown"
-  },
-  {
-   "uid": "indeed:in-43a62fed82e9a15a",
-   "company": "Vistex Asia-Pacific Private Ltd.",
-   "title": "Associate Software Engineer GTMS",
-   "location": "TS, India",
-   "url": "https://recruiting2.ultipro.com/VIS1012VISX/JobBoard/23e64b4e-ff01-4579-9e5a-835480ac7a51/OpportunityDetail?opportunityId=786b5ac8-0dda-45da-9757-85615e4655e0&postingId=c16032e2-1ddc-42cf-aec5-d7b4bf7c8c32",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
-   "post_url": null,
-   "exp_min": 0,
-   "exp_max": 2,
-   "exp_source": "title"
-  },
-  {
-   "uid": "indeed:in-188a808cdc2b1955",
-   "company": "Lumea",
-   "title": "Backend Developer",
-   "location": "KL, India",
-   "url": "https://in.indeed.com/viewjob?jk=188a808cdc2b1955",
-   "source": "indeed",
-   "posted_at": "2026-12-18",
-   "remote": false,
-   "department": null,
-   "first_seen": "2026-12-19T12:11:49+00:00",
-   "group": "portal:indeed",
    "post_url": null,
    "exp_min": null,
    "exp_max": null,
